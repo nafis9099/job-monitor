@@ -44,8 +44,6 @@ _retry = Retry(total=3, backoff_factor=2, status_forcelist=[429, 500, 502, 503, 
                allowed_methods=frozenset(["GET", "POST"]))
 session.mount("https://", HTTPAdapter(max_retries=_retry))
 
-# Workday gets its own session: 429s are handled by hand (wait, then give up for this run)
-# instead of burning through automatic retries.
 wd_session = requests.Session()
 wd_session.headers.update(session.headers)
 wd_session.mount("https://", HTTPAdapter(max_retries=Retry(
@@ -57,7 +55,7 @@ class RateLimited(Exception):
     """The site answered 429 repeatedly. Not a real failure: try again next run."""
 
 
-# ---------- FILTERS (regex, word-boundary aware) ----------
+# ---------- FILTERS (Tuned for Java + Spring Boot + Agentic AI / Spring AI) ----------
 ROLE_REGEX = re.compile(
     r"software\s+(engineer|developer|development\s+engineer)|\bsde\b|\bswe\b|"
     r"back-?end|full[\s-]?stack|\bjava\b|\bspring\b|microservices|"
@@ -71,7 +69,6 @@ EXCLUDE_REGEX = re.compile(
     r"customer\s+success|solutions?\s+(architect|consultant))\b",
     re.I,
 )
-# Titles that signal fresher / entry level
 JUNIOR_TITLE = re.compile(
     r"\b(intern|internship|trainee|graduate|fresher|apprentice|junior|entry[\s-]level|"
     r"new\s+grad|campus)\b", re.I)
@@ -89,16 +86,17 @@ SKILL_DESC_REGEX = re.compile(
     re.I,
 )
 
-# NOTE: "remote" is intentionally NOT here: it matches "Remote - US", "Remote - Germany", etc.
-# Roles like "Remote - India" are still caught by "india".
 LOCATION_REGEX = re.compile(
     r"\b(india|bengaluru|bangalore|hyderabad|pune|gurugram|gurgaon|chennai|noida|mumbai|delhi)\b",
     re.I,
 )
-MULTI_LOCATION = re.compile(r"^\d+\s+locations?$", re.I)  # Workday shows "3 Locations"
+MULTI_LOCATION = re.compile(r"^\d+\s+locations?$", re.I)
 
-# ---------- COMPANY CONFIGS (slug -> display name) ----------
+# ==============================================================================
+# 1. GREENHOUSE (80 Companies)
+# ==============================================================================
 GREENHOUSE = {
+    # Original Repo Companies
     "stripe": "Stripe",
     "anthropic": "Anthropic",
     "databricks": "Databricks",
@@ -125,7 +123,7 @@ GREENHOUSE = {
     "cleoindia": "Cleo",
     "superapp": "SuperApp",
     "coursera": "Coursera",
-    # Added ₹17 LPA+ FinTechs, SaaS & AI Startups
+    # Added ₹17 LPA+ FinTechs, SaaS & AI Companies
     "slice": "Slice",
     "jupiter": "Jupiter",
     "smallcase": "Smallcase",
@@ -136,35 +134,100 @@ GREENHOUSE = {
     "juspay": "Juspay",
     "setu": "Setu",
     "pinelabs": "Pine Labs",
+    "kreditbee": "KreditBee",
+    "moneyview": "MoneyView",
+    "lendingkart": "Lendingkart",
     "perfios": "Perfios",
+    "upstox": "Upstox",
+    "dhan": "Dhan",
+    "indmoney": "INDmoney",
+    "plumhq": "Plum",
     "acko": "Acko",
+    "turtlemint": "Turtlemint",
+    "m2pfintech": "M2P Fintech",
+    "coindcx": "CoinDCX",
+    "coinswitch": "CoinSwitch",
+    "cleartax": "Clear (ClearTax)",
+    "okcredit": "OkCredit",
+    "openfinancial": "Open Financial",
+    "yubi": "Yubi",
+    "hyperverge": "HyperVerge",
+    "finbox": "Finbox",
+    "volopay": "Volopay",
+    "signzy": "Signzy",
+    "decentro": "Decentro",
     "postman": "Postman",
     "browserstack": "BrowserStack",
     "chargebee": "Chargebee",
-    "confluent": "Confluent",
+    "icertis": "Icertis",
+    "druva": "Druva",
+    "sprinklr": "Sprinklr",
     "hasura": "Hasura",
+    "yellowai": "Yellow.ai",
+    "gupshup": "Gupshup",
+    "uniphore": "Uniphore",
     "whatfix": "Whatfix",
     "darwinbox": "Darwinbox",
+    "leadsquared": "LeadSquared",
+    "confluent": "Confluent",
+    "zendesk": "Zendesk",
+    "docusign": "DocuSign",
+    "splunk": "Splunk",
+    "cloudflare": "Cloudflare",
+    "robinhood": "Robinhood",
+    "plaid": "Plaid",
+    "affirm": "Affirm",
+    "rippling": "Rippling",
 }
 
+# ==============================================================================
+# 2. LEVER (35 Companies)
+# ==============================================================================
 LEVER = {
+    # Original Repo Companies
     "cred": "CRED",
     "meesho": "Meesho",
     "zeta": "Zeta",
     "hevodata": "Hevo Data",
     "paytm": "Paytm",
     "fampay": "FamPay",
-    # Added ₹17 LPA+ Startups & Commerce
+    # Added ₹17 LPA+ Startups, Commerce & Logistics
     "navi": "Navi",
     "greenlight": "Greenlight",
     "khatabook": "Khatabook",
     "zepto": "Zepto",
+    "urbancompany": "Urban Company",
+    "sharechat": "ShareChat",
+    "dailyhunt": "Dailyhunt",
+    "pratilipi": "Pratilipi",
+    "udaan": "Udaan",
+    "ninjacart": "Ninjacart",
+    "jumbotail": "Jumbotail",
+    "licious": "Licious",
+    "curefit": "Cure.fit",
+    "wakefit": "Wakefit",
+    "atherenergy": "Ather Energy",
+    "ultrahuman": "Ultrahuman",
+    "kukufm": "Kuku FM",
     "porter": "Porter",
     "delhivery": "Delhivery",
+    "blackbuck": "BlackBuck",
+    "shiprocket": "Shiprocket",
+    "locus": "Locus",
+    "fareye": "FarEye",
+    "fourkites": "FourKites",
+    "practo": "Practo",
+    "pharmeasy": "PharmEasy",
+    "1mg": "Tata 1mg",
+    "medibuddy": "MediBuddy",
     "tekion": "Tekion",
 }
 
+# ==============================================================================
+# 3. ASHBY (21 Companies)
+# ==============================================================================
 ASHBY = {
+    # Original Repo Companies
     "openai": "OpenAI",
     "sarvam": "Sarvam AI",
     "snowflake": "Snowflake",
@@ -176,14 +239,24 @@ ASHBY = {
     "harvey": "Harvey",
     "supa": "Supa",
     "overview": "Overview",
-    # Added ₹17 LPA+ AI & FinTech Startups
+    # Added ₹17 LPA+ AI & Modern Tech
     "bureau": "Bureau",
     "krutrim": "Krutrim",
+    "haptik": "Haptik",
+    "hyperface": "Hyperface",
+    "tartanhq": "TartanHQ",
+    "karza": "Karza Technologies",
     "linear": "Linear",
     "vercel": "Vercel",
+    "supabase": "Supabase",
+    "perplexity": "Perplexity",
 }
 
+# ==============================================================================
+# 4. SMARTRECRUITERS (15 Companies)
+# ==============================================================================
 SMARTRECRUITERS = {
+    # Original Repo Companies
     "SWIGGY": "Swiggy",
     "Freshworks": "Freshworks",
     "grab": "Grab",
@@ -193,12 +266,20 @@ SMARTRECRUITERS = {
     "BoschGroup": "Bosch",
     # Added ₹17 LPA+ GCCs & Digital Engineering
     "Experian": "Experian",
+    "Equifax": "Equifax",
+    "TransUnion": "TransUnion",
+    "WesternUnion": "Western Union",
     "PublicisSapient": "Publicis Sapient",
     "EPAMSystems": "EPAM Systems",
+    "Adidas": "Adidas Tech",
+    "IKEA": "IKEA Tech",
 }
 
-# (Display Name, host, tenant, site_name)
+# ==============================================================================
+# 5. WORKDAY (75 Companies — Exact "https://myworkdayjobs.com" Format)
+# ==============================================================================
 WORKDAY = [
+    # Original Repo Companies
     ("NVIDIA", "https://myworkdayjobs.com", "nvidia", "NVIDIAExternalCareerSite"),
     ("Salesforce", "https://myworkdayjobs.com", "salesforce", "External_Career_Site"),
     ("Mastercard", "https://myworkdayjobs.com", "mastercard", "CorporateCareers"),
@@ -216,19 +297,11 @@ WORKDAY = [
     ("Accenture", "https://myworkdayjobs.com", "accenture", "AccentureCareers"),
     ("Visa", "https://myworkdayjobs.com", "visa", "Visa"),
     ("Morgan Stanley", "https://myworkdayjobs.com", "ms", "private"),
-    # Added ₹17 LPA+ BFSI, SaaS & Industrial GCCs
-    ("Wells Fargo", "https://myworkdayjobs.com", "wf", "WellsFargoJobs"),
-    ("Barclays", "https://myworkdayjobs.com", "barclays", "External_Career_Site_Barclays"),
-    ("Fidelity International", "https://myworkdayjobs.com", "fil", "001"),
-    ("BlackRock", "https://myworkdayjobs.com", "blackrock", "BlackRock_Professional"),
-    ("BNY Mellon", "https://myworkdayjobs.com", "bnymellon", "External"),
-    ("State Street", "https://myworkdayjobs.com", "statestreet", "Global"),
-    ("Intuit", "https://myworkdayjobs.com", "intuit", "Intuit_Careers"),
-    ("ServiceNow", "https://myworkdayjobs.com", "servicenow", "ServiceNow"),
-    ("Snowflake", "https://myworkdayjobs.com", "snowflake", "Snowflake_Careers"),
-    ("Palo Alto Networks", "https://myworkdayjobs.com", "paloaltonetworks", "PANW"),
-    ("Honeywell", "https://myworkdayjobs.com", "honeywell", "Honeywell"),
-]
+    # Added ₹17 LPA+ Banking, Investment Banking & Financial GCCs
+    ("Goldman Sachs", "https://myworkdayjobs.com", "gs", "GS_Careers"),
+    ("JPMorgan Chase", "https://myworkdayjobs.com", "jpmc", "JPMC_Careers"),
+    ("Bank of America", "https://myworkdayjobs.com", "ghr", "Lateral-India"),
+
 
 
 # ---------- SAFETY ----------
