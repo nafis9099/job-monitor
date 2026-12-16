@@ -2,9 +2,12 @@ import html
 import json
 import os
 import re
+import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
+from functools import partial
+from urllib.parse import urlparse
 
 import requests
 from requests.adapters import HTTPAdapter
@@ -28,6 +31,7 @@ RUN_BUDGET_SECONDS = 480     # after this, no new job-description downloads (res
 WORKDAY_BUDGET_SECONDS = 200 # max time spent listing Workday companies per run
 WORKDAY_PER_RUN = 10         # Workday companies fetched per run (oldest first, round-robin)
 WORKDAY_DELAY = 2.5          # seconds between Workday requests
+WORKDAY_SEARCH = "India"     # keyword sent to Workday, so the 200-job limit isn't used up abroad
 BACKFILL_EXISTING = True     # True: alert for matching roles that ALREADY exist when a company is
                              # first seen. False: silently record them, alert only on new postings.
 MAX_DESC_FETCHES_PER_RUN = 250  # cap on description downloads per run; the rest wait for the next run
@@ -48,6 +52,7 @@ wd_session = requests.Session()
 wd_session.headers.update(session.headers)
 wd_session.mount("https://", HTTPAdapter(max_retries=Retry(
     total=2, backoff_factor=2, status_forcelist=[500, 502, 503, 504],
+    respect_retry_after_header=False,
     allowed_methods=frozenset(["GET", "POST"]))))
 
 
@@ -93,7 +98,7 @@ LOCATION_REGEX = re.compile(
 MULTI_LOCATION = re.compile(r"^\d+\s+locations?$", re.I)
 
 # ==============================================================================
-# 1. GREENHOUSE (80 Companies)
+# 1. GREENHOUSE
 # ==============================================================================
 GREENHOUSE = {
     # Original Repo Companies
@@ -181,7 +186,7 @@ GREENHOUSE = {
 }
 
 # ==============================================================================
-# 2. LEVER (35 Companies)
+# 2. LEVER
 # ==============================================================================
 LEVER = {
     # Original Repo Companies
@@ -224,7 +229,7 @@ LEVER = {
 }
 
 # ==============================================================================
-# 3. ASHBY (21 Companies)
+# 3. ASHBY
 # ==============================================================================
 ASHBY = {
     # Original Repo Companies
@@ -253,7 +258,7 @@ ASHBY = {
 }
 
 # ==============================================================================
-# 4. SMARTRECRUITERS (15 Companies)
+# 4. SMARTRECRUITERS
 # ==============================================================================
 SMARTRECRUITERS = {
     # Original Repo Companies
@@ -276,32 +281,30 @@ SMARTRECRUITERS = {
 }
 
 # ==============================================================================
-# 5. WORKDAY (75 Companies — Exact "https://myworkdayjobs.com" Format)
+# 5. WORKDAY  (paste the careers page URL exactly as your browser shows it)
 # ==============================================================================
 WORKDAY = [
-    # Original Repo Companies
-    ("NVIDIA", "https://myworkdayjobs.com", "nvidia", "NVIDIAExternalCareerSite"),
-    ("Salesforce", "https://myworkdayjobs.com", "salesforce", "External_Career_Site"),
-    ("Mastercard", "https://myworkdayjobs.com", "mastercard", "CorporateCareers"),
-    ("Workday", "https://myworkdayjobs.com", "workday", "Workday"),
-    ("Walmart", "https://myworkdayjobs.com", "walmart", "WalmartExternal"),
-    ("Intel", "https://myworkdayjobs.com", "intel", "External"),
-    ("PayPal", "https://myworkdayjobs.com", "paypal", "jobs"),
-    ("Adobe", "https://myworkdayjobs.com", "adobe", "external_experienced"),
-    ("Target", "https://myworkdayjobs.com", "target", "targetcareers"),
-    ("Cisco", "https://myworkdayjobs.com", "cisco", "Cisco_Careers"),
-    ("JioStar", "https://myworkdayjobs.com", "jiostar", "JioStar"),
-    ("Sabre", "https://myworkdayjobs.com", "sabre", "confidential"),
-    ("BlackLine", "https://myworkdayjobs.com", "blackline", "blacklinecareers"),
-    ("Vertex", "https://myworkdayjobs.com", "vertexinc", "VertexInc"),
-    ("Accenture", "https://myworkdayjobs.com", "accenture", "AccentureCareers"),
-    ("Visa", "https://myworkdayjobs.com", "visa", "Visa"),
-    ("Morgan Stanley", "https://myworkdayjobs.com", "ms", "private"),
-    # Added ₹17 LPA+ Banking, Investment Banking & Financial GCCs
-    ("Goldman Sachs", "https://myworkdayjobs.com", "gs", "GS_Careers"),
-    ("JPMorgan Chase", "https://myworkdayjobs.com", "jpmc", "JPMC_Careers"),
-    ("Bank of America", "https://myworkdayjobs.com", "ghr", "Lateral-India"),
-
+    ("NVIDIA", "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"),
+    ("Salesforce", "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"),
+    ("Mastercard", "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"),
+    ("Workday", "https://workday.wd5.myworkdayjobs.com/Workday"),
+    ("Walmart", "https://walmart.wd504.myworkdayjobs.com/WalmartExternal"),
+    ("PayPal", "https://paypal.wd1.myworkdayjobs.com/jobs"),
+    ("Adobe", "https://adobe.wd5.myworkdayjobs.com/external_experienced"),
+    ("Target", "https://target.wd5.myworkdayjobs.com/targetcareers"),
+    ("Cisco", "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers"),
+    ("Accenture", "https://accenture.wd103.myworkdayjobs.com/AccentureCareers"),
+    ("Bank of America", "https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum"),
+    # Best guesses, not confirmed: run `python job_monitor.py --check`
+    ("Intel", "https://intel.wd1.myworkdayjobs.com/External"),
+    ("Visa", "https://visa.wd5.myworkdayjobs.com/Visa"),
+    ("Morgan Stanley", "https://ms.wd5.myworkdayjobs.com/External"),
+    # Addresses not found. Add the real URL, then remove the "#":
+    # ("JioStar", ""),
+    # ("Sabre", ""),
+    # ("BlackLine", ""),
+    # ("Vertex", ""),
+    # Goldman Sachs (higher.gs.com) and JPMorgan Chase (Oracle careers) are not on Workday.
 ]
 
 # ---------- SAFETY ----------
@@ -312,3 +315,379 @@ def redact(text: str) -> str:
 
 # ---------- TEXT HELPERS ----------
 def to_text(raw: str) -> str:
+    """Turn (possibly escaped) HTML into plain text, keeping line breaks."""
+    text = html.unescape(raw or "")
+    text = re.sub(r"(?i)<\s*(br|/p|/li|/div|/h\d|/ul|/ol)[^>]*>", "\n", text)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = html.unescape(text).replace("\xa0", " ")
+    text = re.sub(r"[ \t]+", " ", text)
+    return re.sub(r"\s*\n\s*", "\n", text).strip()
+
+
+YEARS_REGEX = re.compile(
+    r"(?<![\d.])(\d{1,2})(?:\.\d)?\s*(?:\+|plus)?\s*"
+    r"(?:(?:-|–|—|to)\s*(\d{1,2})(?:\.\d)?\s*\+?\s*)?"
+    r"(?:years?|yrs?)\b", re.I)
+EXPERIENCE_WORDS = re.compile(
+    r"experien|\bexp\b|hands[\s-]on|professional|industry|develop|engineering|building|"
+    r"working|programming|coding", re.I)
+COMPANY_HISTORY = re.compile(
+    r"\b(past|last|founded|history|for(\s+(over|more\s+than|nearly))?)\s*$", re.I)
+
+
+def experience_range(text):
+    """(low, high) of the most demanding experience statement, or None. high may be None."""
+    found = []
+    for match in YEARS_REGEX.finditer(text):
+        before = text[max(0, match.start() - 60):match.start()]
+        after = text[match.end():match.end() + 80].split("\n")[0]
+        if COMPANY_HISTORY.search(before) or re.match(r"\s*(ago|old\b|of\s+age)", after, re.I):
+            continue
+        low = int(match.group(1))
+        if low <= 20 and EXPERIENCE_WORDS.search(f"{before} {after}"):
+            high = int(match.group(2)) if match.group(2) else None
+            found.append((low, high))
+    return max(found, key=lambda item: item[0]) if found else None
+
+
+def experience_ok(years):
+    if years is None:
+        return ALLOW_UNKNOWN
+    low, high = years
+    return low <= MAX_YEARS and (high is None or high >= MIN_YEARS)
+
+
+def title_ok(title):
+    return bool(ROLE_REGEX.search(title)) and not (
+        EXCLUDE_REGEX.search(title) or JUNIOR_TITLE.search(title)
+        or TOO_SENIOR_TITLE.search(title))
+
+
+# ---------- FETCHERS ----------
+def get_json(url, **kwargs):
+    response = session.get(url, timeout=30, **kwargs)
+    response.raise_for_status()
+    return response.json()
+
+
+def wd_request(method, url, **kwargs):
+    for attempt in range(3):
+        time.sleep(WORKDAY_DELAY * (attempt + 1))
+        response = wd_session.request(method, url, timeout=30, **kwargs)
+        if response.status_code != 429:
+            response.raise_for_status()
+            return response.json()
+    raise RateLimited(url)
+
+
+def make_job(source, job_id, company, title, location, url, desc=None, fetch=None):
+    return {"id": f"{source}:{job_id}", "company": company, "title": title or "",
+            "location": location or "", "url": url, "desc": desc, "fetch": fetch}
+
+
+def greenhouse_jobs(slug, company):
+    base = f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs"
+
+    def detail(job_id):
+        return lambda: {"desc": to_text(get_json(f"{base}/{job_id}").get("content", ""))}
+
+    return [make_job(f"gh:{slug}", j["id"], company, j["title"],
+                     (j.get("location") or {}).get("name"), j["absolute_url"],
+                     fetch=detail(j["id"]))
+            for j in get_json(base)["jobs"]]
+
+
+def lever_jobs(slug, company):
+    jobs = []
+    for j in get_json(f"https://api.lever.co/v0/postings/{slug}", params={"mode": "json"}):
+        categories = j.get("categories") or {}
+        places = categories.get("allLocations") or [categories.get("location")]
+        parts = [j.get("descriptionPlain") or ""]
+        parts += [f"{item.get('text', '')}\n{to_text(item.get('content', ''))}"
+                  for item in j.get("lists") or []]
+        parts.append(j.get("additionalPlain") or "")
+        jobs.append(make_job(f"lv:{slug}", j["id"], company, j.get("text"),
+                             ", ".join(p for p in places if p), j["hostedUrl"],
+                             desc="\n".join(parts)))
+    return jobs
+
+
+def ashby_jobs(slug, company):
+    jobs = []
+    for j in get_json(f"https://api.ashbyhq.com/posting-api/job-board/{slug}")["jobs"]:
+        if not j.get("isListed", True):
+            continue
+        places = [j.get("location")]
+        places += [s.get("location") for s in j.get("secondaryLocations") or []]
+        address = (j.get("address") or {}).get("postalAddress") or {}
+        places.append(address.get("addressCountry"))
+        jobs.append(make_job(
+            f"as:{slug}", j["id"], company, j.get("title"),
+            ", ".join(dict.fromkeys(p for p in places if p)), j["jobUrl"],
+            desc=j.get("descriptionPlain") or to_text(j.get("descriptionHtml", ""))))
+    return jobs
+
+
+def smartrecruiters_jobs(slug, company):
+    base = f"https://api.smartrecruiters.com/v1/companies/{slug}/postings"
+
+    def detail(job_id):
+        def load():
+            ad = get_json(f"{base}/{job_id}").get("jobAd") or {}
+            sections = (ad.get("sections") or {}).values()
+            return {"desc": to_text("\n".join(s.get("text", "") for s in sections))}
+        return load
+
+    jobs, offset = [], 0
+    while True:
+        data = get_json(base, params={"country": "in", "limit": 100, "offset": offset})
+        for j in data.get("content", []):
+            city = (j.get("location") or {}).get("city")
+            jobs.append(make_job(
+                f"sr:{slug}", j["id"], company, j.get("name"),
+                f"{city}, India" if city else "India",
+                f"https://jobs.smartrecruiters.com/{slug}/{j['id']}", fetch=detail(j["id"])))
+        offset += 100
+        if not data.get("content") or offset >= data.get("totalFound", 0):
+            return jobs
+
+
+def parse_workday_url(url):
+    parsed = urlparse(url)
+    parts = [p for p in parsed.path.split("/")
+             if p and not re.fullmatch(r"[a-z]{2}-[A-Z]{2}", p)]  # drop "en-US"
+    if not parsed.netloc or not parts:
+        raise ValueError(f"Not a full Workday careers URL: {url!r}")
+    return f"{parsed.scheme}://{parsed.netloc}", parsed.netloc.split(".")[0], parts[0]
+
+
+def workday_jobs(company, careers_url, deadline):
+    host, tenant, site = parse_workday_url(careers_url)
+    api = f"{host}/wday/cxs/{tenant}/{site}"
+
+    def detail(path):
+        def load():
+            info = wd_request("GET", api + path)["jobPostingInfo"]
+            places = [info.get("location"), *(info.get("additionalLocations") or []),
+                      (info.get("country") or {}).get("descriptor")]
+            return {"desc": to_text(info.get("jobDescription", "")),
+                    "location": ", ".join(p for p in places if p)}
+        return load
+
+    jobs = []
+    for offset in range(0, WORKDAY_MAX_JOBS, 20):
+        body = {"appliedFacets": {}, "limit": 20, "offset": offset,
+                "searchText": WORKDAY_SEARCH}
+        page = wd_request("POST", f"{api}/jobs", json=body).get("jobPostings", [])
+        for posting in page:
+            path = posting.get("externalPath")
+            if path:
+                jobs.append(make_job(
+                    f"wd:{tenant}/{site}", path.rsplit("/", 1)[-1], company,
+                    posting.get("title"), posting.get("locationsText"),
+                    f"{host}/{site}{path}", fetch=detail(path)))
+        if len(page) < 20 or time.monotonic() > deadline:
+            break
+    return jobs
+
+
+def board_sources():
+    groups = (("gh", GREENHOUSE, greenhouse_jobs), ("lv", LEVER, lever_jobs),
+              ("as", ASHBY, ashby_jobs), ("sr", SMARTRECRUITERS, smartrecruiters_jobs))
+    return [(f"{prefix}:{slug}", company, partial(fetcher, slug, company))
+            for prefix, companies, fetcher in groups
+            for slug, company in companies.items()]
+
+
+def workday_sources(deadline):
+    return [(f"wd:{url}", company, partial(workday_jobs, company, url, deadline))
+            for company, url in WORKDAY]
+
+
+def safe_fetch(source):
+    key, company, fetch = source
+    try:
+        return key, company, fetch(), None
+    except Exception as error:  # one broken company must not stop the run
+        return key, company, [], error
+
+
+# ---------- STATE ----------
+def today():
+    return datetime.now(timezone.utc).date().isoformat()
+
+
+def load_state():
+    empty = {"seen": {}, "sources": {}, "retries": {}, "backfill": BACKFILL_EXISTING}
+    if not os.path.exists(STATE_FILE):
+        return empty
+    try:
+        with open(STATE_FILE, encoding="utf-8") as file:
+            data = json.load(file)
+        if not data:
+            return empty
+        if all(isinstance(data.get(k), dict) for k in ("seen", "sources", "retries")):
+            data.setdefault("backfill", BACKFILL_EXISTING)
+            return data
+    except (ValueError, AttributeError):
+        pass
+    # Unknown or damaged file: keep a copy and don't flood you with old jobs.
+    os.replace(STATE_FILE, STATE_FILE + ".bak")
+    print(f"{STATE_FILE} has an unknown format (saved as .bak). Recording current jobs silently.")
+    return {**empty, "backfill": False}
+
+
+def save_state(state):
+    with open(STATE_FILE + ".tmp", "w", encoding="utf-8") as file:
+        json.dump(state, file, indent=1, sort_keys=True)
+    os.replace(STATE_FILE + ".tmp", STATE_FILE)
+
+
+def prune(state):
+    cutoff = (date.fromisoformat(today()) - timedelta(days=PRUNE_AFTER_DAYS)).isoformat()
+    state["seen"] = {k: v for k, v in state["seen"].items() if v >= cutoff}
+
+
+# ---------- TELEGRAM ----------
+def send_telegram(message):
+    url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
+    payload = {"chat_id": TELEGRAM_CHAT_ID, "text": message[:4000], "parse_mode": "HTML",
+               "disable_web_page_preview": "true"}
+    try:
+        response = session.post(url, data=payload, timeout=30)
+        if response.ok:
+            return True
+        print(redact(f"Telegram error {response.status_code}: {response.text[:200]}"))
+    except requests.RequestException as error:
+        print(redact(f"Telegram error: {error}"))
+    return False
+
+
+def format_alert(job, years):
+    if years is None:
+        experience = "not stated"
+    else:
+        low, high = years
+        experience = f"{low}+ years" if high is None else f"{low}-{high} years"
+    return (f"🆕 <b>{html.escape(job['title'])}</b>\n"
+            f"🏢 {html.escape(job['company'])}\n"
+            f"📍 {html.escape(job['location'])}\n"
+            f"🧭 Experience: {experience}\n"
+            f"🔗 {html.escape(job['url'])}")
+
+
+# ---------- MAIN ----------
+def collect(state):
+    """List every board. Returns (unseen jobs, sources that just hit the failure limit)."""
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(pool.map(safe_fetch, board_sources()))
+
+    deadline = time.monotonic() + WORKDAY_BUDGET_SECONDS
+    queue = sorted(workday_sources(deadline),
+                   key=lambda s: state["sources"].get(s[0], {}).get("last_try", ""))
+    for source in queue[:WORKDAY_PER_RUN]:
+        if time.monotonic() > deadline:
+            break
+        results.append(safe_fetch(source))
+        info = state["sources"].setdefault(source[0], {})
+        info["last_try"] = datetime.now(timezone.utc).isoformat()
+
+    unseen, broken = [], []
+    for key, company, jobs, error in results:
+        info = state["sources"].setdefault(key, {})
+        if isinstance(error, RateLimited):
+            print(f"{company}: rate limited, will retry next run")
+            continue
+        if error:
+            info["fails"] = info.get("fails", 0) + 1
+            print(redact(f"{company} ({key}): {error}"))
+            if info["fails"] == FAIL_ALERT_AFTER:
+                broken.append(f"{company} ({key})")
+            continue
+        info["fails"] = 0
+        first_time = not info.get("initialized")
+        info["initialized"] = True
+        for job in jobs:
+            if job["id"] in state["seen"] or (first_time and not state["backfill"]):
+                state["seen"][job["id"]] = today()
+            else:
+                unseen.append(job)
+    return unseen, broken
+
+
+def process(jobs, state, started):
+    sent = downloads = 0
+    for job in jobs:
+        if sent >= MAX_ALERTS_PER_RUN:
+            break
+        if job["id"] in state["seen"] or not title_ok(job["title"]):
+            continue
+        # Workday often says only "3 Locations": the job page has the real list
+        unknown_place = job["fetch"] and (
+            not job["location"] or MULTI_LOCATION.match(job["location"].strip()))
+        if not unknown_place and not LOCATION_REGEX.search(job["location"]):
+            continue
+
+        if job["desc"] is None:
+            if (downloads >= MAX_DESC_FETCHES_PER_RUN
+                    or time.monotonic() - started > RUN_BUDGET_SECONDS):
+                continue
+            downloads += 1
+            try:
+                job.update(job["fetch"]())
+                if not job["desc"]:
+                    raise ValueError("empty description")
+            except RateLimited:
+                continue
+            except Exception as error:
+                tries = state["retries"].get(job["id"], 0) + 1
+                state["retries"][job["id"]] = tries
+                print(redact(f"{job['company']} - {job['title']}: {error}"))
+                if tries >= MAX_RETRIES:
+                    state["seen"][job["id"]] = today()
+                    del state["retries"][job["id"]]
+                continue
+
+        years = experience_range(job["desc"])
+        if (LOCATION_REGEX.search(job["location"]) and SKILL_DESC_REGEX.search(job["desc"])
+                and experience_ok(years)):
+            if not send_telegram(format_alert(job, years)):
+                continue  # not marked as seen, so it is retried next run
+            sent += 1
+            time.sleep(1.1)
+        state["seen"][job["id"]] = today()
+        state["retries"].pop(job["id"], None)
+    return sent
+
+
+def check():
+    """Test every company address. Sends nothing and changes nothing."""
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(pool.map(safe_fetch, board_sources()))
+    results += [safe_fetch(s) for s in workday_sources(deadline=0)]  # first page only
+    for key, company, jobs, error in results:
+        status = "FAIL " if error else "OK   " if jobs else "EMPTY"
+        detail = redact(error) if error else f"{len(jobs)} postings"
+        print(f"{status} {company:<22} {key}  ->  {detail}")
+    bad = sum(1 for r in results if r[3] or not r[2])
+    print(f"\n{len(results) - bad} working, {bad} failing or empty")
+
+
+def main():
+    started = time.monotonic()
+    state = load_state()
+    sent = 0
+    try:
+        jobs, broken = collect(state)
+        sent = process(jobs, state, started)
+        if broken:
+            names = "\n".join(html.escape(name) for name in broken)
+            send_telegram(f"⚠️ Failed {FAIL_ALERT_AFTER} runs in a row:\n{names}")
+        prune(state)
+    finally:
+        save_state(state)
+    print(f"Done: {sent} alerts sent.")
+
+
+if __name__ == "__main__":
+    check() if "--check" in sys.argv else main()
