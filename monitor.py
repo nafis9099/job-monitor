@@ -302,7 +302,7 @@ WORKDAY = [
     ("JPMorgan Chase", "https://myworkdayjobs.com", "jpmc", "JPMC_Careers"),
     ("Bank of America", "https://myworkdayjobs.com", "ghr", "Lateral-India"),
 
-
+]
 
 # ---------- SAFETY ----------
 def redact(text: str) -> str:
