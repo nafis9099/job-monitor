@@ -6568,6 +6568,7 @@
   "gh:ethoslife:8976819002": "2026-12-17",
   "gh:ethoslife:8977840002": "2026-12-17",
   "gh:ethoslife:8977843002": "2026-12-17",
+  "gh:ethoslife:8980529002": "2026-12-17",
   "gh:ethoslife:8981170002": "2026-12-17",
   "gh:ethoslife:8983832002": "2026-12-17",
   "gh:figma:5364702004": "2026-12-17",
@@ -8569,7 +8570,7 @@
   "gh:samsara:8431404": "2026-12-17",
   "gh:samsara:8433297": "2026-12-17",
   "gh:samsara:8433321": "2026-12-16",
-  "gh:samsara:8433469": "2026-12-16",
+  "gh:samsara:8433469": "2026-12-17",
   "gh:samsara:8435457": "2026-12-17",
   "gh:samsara:8438511": "2026-12-17",
   "gh:samsara:8439397": "2026-12-17",
@@ -9048,7 +9049,7 @@
   "gh:stripe:8201690": "2026-12-17",
   "gh:stripe:8201702": "2026-12-17",
   "gh:stripe:8202299": "2026-12-17",
-  "gh:stripe:8202831": "2026-12-16",
+  "gh:stripe:8202831": "2026-12-17",
   "gh:stripe:8203216": "2026-12-17",
   "gh:stripe:8203220": "2026-12-17",
   "gh:stripe:8203649": "2026-12-17",
@@ -9982,6 +9983,7 @@
   "lv:hevodata:277fa847-0d99-4565-a0fc-b2e6089f6cc4": "2026-12-17",
   "lv:hevodata:3058284b-babf-4764-a0b9-552501d6005a": "2026-12-17",
   "lv:hevodata:339545b3-8cbe-4630-966e-f5b852a2d3d1": "2026-12-17",
+  "lv:hevodata:3d380ee9-dc7e-4b84-ab18-6558eafd3f45": "2026-12-17",
   "lv:hevodata:3d8a647b-44f5-4615-8623-2f9142b34602": "2026-12-17",
   "lv:hevodata:3f239b8e-6773-456a-8da2-d992b927c65c": "2026-12-17",
   "lv:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe": "2026-12-17",
@@ -9991,6 +9993,7 @@
   "lv:hevodata:5a453311-2088-4916-812e-ec402e9c6a1c": "2026-12-17",
   "lv:hevodata:5e3fb7c5-94ae-4848-9068-a362bf103746": "2026-12-17",
   "lv:hevodata:6cbbe304-e065-4711-bf3e-756795d2bc2a": "2026-12-17",
+  "lv:hevodata:77fcac7b-da15-44a5-809f-48e78100e3e6": "2026-12-17",
   "lv:hevodata:78b3c3f9-6e0e-4e1b-9716-25bad2d5b532": "2026-12-17",
   "lv:hevodata:86fd190d-754d-45b6-9f04-59585dc6d15b": "2026-12-17",
   "lv:hevodata:8a0f0134-9781-457d-a588-ef9b0eacb184": "2026-12-17",
@@ -11224,6 +11227,9 @@
   "sr:PHONEPELIMITED:1000000000008710": "2026-12-17",
   "sr:PHONEPELIMITED:1000000000008718": "2026-12-17",
   "sr:PHONEPELIMITED:1000000000008763": "2026-12-17",
+  "sr:PHONEPELIMITED:1000000000008872": "2026-12-17",
+  "sr:PHONEPELIMITED:1000000000008878": "2026-12-17",
+  "sr:PHONEPELIMITED:1000000000008884": "2026-12-17",
   "sr:SWIGGY:6000000001292097": "2026-12-17",
   "sr:SWIGGY:6000000001295462": "2026-12-17",
   "sr:SWIGGY:6000000001295490": "2026-12-17",
@@ -11371,6 +11377,7 @@
   "sr:grab:744000166574077": "2026-12-17",
   "sr:grab:744000166824549": "2026-12-17",
   "sr:grab:744000167365872": "2026-12-17",
+  "sr:grab:744000167600669": "2026-12-17",
   "sr:unacademy:743999672726735": "2026-12-17",
   "sr:unacademy:743999710952745": "2026-12-17",
   "sr:unacademy:743999710953763": "2026-12-17",
@@ -11685,7 +11692,7 @@
   "wd:salesforce/External_Career_Site:Software-Engineering-AMTS--College-Grad-_JR368047-1": "2026-12-17",
   "wd:salesforce/External_Career_Site:Software-Engineering-AMTS_JR307116": "2026-12-16",
   "wd:salesforce/External_Career_Site:Software-Engineering-Architect---Digital-Marketing-Technology_JR365295": "2026-12-17",
-  "wd:salesforce/External_Career_Site:Software-Engineering-LMTS_JR338174": "2026-12-16",
+  "wd:salesforce/External_Career_Site:Software-Engineering-LMTS_JR338174": "2026-12-17",
   "wd:salesforce/External_Career_Site:Software-Engineering-PMTS--Full-Stack-_JR368588-1": "2026-12-16",
   "wd:salesforce/External_Career_Site:Software-Engineering-SMTS_JR365279": "2026-12-17",
   "wd:salesforce/External_Career_Site:Solution-Architect---Slack-exp-mandatory_JR367014": "2026-12-17",
@@ -11962,20 +11969,20 @@
    "initialized": true
   },
   "as:haptik": {
-   "fails": 4
+   "fails": 5
   },
   "as:harvey": {
    "fails": 0,
    "initialized": true
   },
   "as:hyperface": {
-   "fails": 4
+   "fails": 5
   },
   "as:karza": {
-   "fails": 4
+   "fails": 5
   },
   "as:krutrim": {
-   "fails": 4
+   "fails": 5
   },
   "as:linear": {
    "fails": 0,
@@ -12014,14 +12021,14 @@
    "initialized": true
   },
   "as:tartanhq": {
-   "fails": 4
+   "fails": 5
   },
   "as:vercel": {
    "fails": 0,
    "initialized": true
   },
   "gh:acko": {
-   "fails": 4
+   "fails": 5
   },
   "gh:affirm": {
    "fails": 0,
@@ -12040,16 +12047,16 @@
    "initialized": true
   },
   "gh:browserstack": {
-   "fails": 4
+   "fails": 5
   },
   "gh:cashfree": {
-   "fails": 4
+   "fails": 5
   },
   "gh:chargebee": {
-   "fails": 4
+   "fails": 5
   },
   "gh:cleartax": {
-   "fails": 4
+   "fails": 5
   },
   "gh:cleoindia": {
    "fails": 0,
@@ -12064,13 +12071,13 @@
    "initialized": true
   },
   "gh:coindcx": {
-   "fails": 4
+   "fails": 5
   },
   "gh:coinswitch": {
-   "fails": 4
+   "fails": 5
   },
   "gh:confluent": {
-   "fails": 4
+   "fails": 5
   },
   "gh:coupang": {
    "fails": 0,
@@ -12081,7 +12088,7 @@
    "initialized": true
   },
   "gh:darwinbox": {
-   "fails": 4
+   "fails": 5
   },
   "gh:databricks": {
    "fails": 0,
@@ -12092,13 +12099,13 @@
    "initialized": true
   },
   "gh:decentro": {
-   "fails": 4
+   "fails": 5
   },
   "gh:dhan": {
-   "fails": 4
+   "fails": 5
   },
   "gh:docusign": {
-   "fails": 4
+   "fails": 5
   },
   "gh:druva": {
    "fails": 0,
@@ -12109,7 +12116,7 @@
    "initialized": true
   },
   "gh:epifi": {
-   "fails": 4
+   "fails": 5
   },
   "gh:ethoslife": {
    "fails": 0,
@@ -12120,7 +12127,7 @@
    "initialized": true
   },
   "gh:finbox": {
-   "fails": 4
+   "fails": 5
   },
   "gh:gitlab": {
    "fails": 0,
@@ -12131,47 +12138,47 @@
    "initialized": true
   },
   "gh:gupshup": {
-   "fails": 4
+   "fails": 5
   },
   "gh:hasura": {
-   "fails": 4
+   "fails": 5
   },
   "gh:hyperverge": {
-   "fails": 4
+   "fails": 5
   },
   "gh:icertis": {
-   "fails": 4
+   "fails": 5
   },
   "gh:indmoney": {
-   "fails": 4
+   "fails": 5
   },
   "gh:jar": {
-   "fails": 4
+   "fails": 5
   },
   "gh:jupiter": {
-   "fails": 4
+   "fails": 5
   },
   "gh:juspay": {
-   "fails": 4
+   "fails": 5
   },
   "gh:kreditbee": {
-   "fails": 4
+   "fails": 5
   },
   "gh:leadsquared": {
-   "fails": 4
+   "fails": 5
   },
   "gh:legion": {
    "fails": 0,
    "initialized": true
   },
   "gh:lendingkart": {
-   "fails": 4
+   "fails": 5
   },
   "gh:m2pfintech": {
-   "fails": 4
+   "fails": 5
   },
   "gh:moneyview": {
-   "fails": 4
+   "fails": 5
   },
   "gh:mongodb": {
    "fails": 0,
@@ -12186,36 +12193,36 @@
    "initialized": true
   },
   "gh:okcredit": {
-   "fails": 4
+   "fails": 5
   },
   "gh:okta": {
    "fails": 0,
    "initialized": true
   },
   "gh:openfinancial": {
-   "fails": 4
+   "fails": 5
   },
   "gh:perfios": {
-   "fails": 4
+   "fails": 5
   },
   "gh:pinelabs": {
-   "fails": 4
+   "fails": 5
   },
   "gh:plaid": {
-   "fails": 4
+   "fails": 5
   },
   "gh:plumhq": {
-   "fails": 4
+   "fails": 5
   },
   "gh:postman": {
-   "fails": 4
+   "fails": 5
   },
   "gh:razorpaysoftwareprivatelimited": {
    "fails": 0,
    "initialized": true
   },
   "gh:rippling": {
-   "fails": 4
+   "fails": 5
   },
   "gh:robinhood": {
    "fails": 0,
@@ -12234,23 +12241,23 @@
    "initialized": true
   },
   "gh:setu": {
-   "fails": 4
+   "fails": 5
   },
   "gh:signzy": {
-   "fails": 4
+   "fails": 5
   },
   "gh:slice": {
    "fails": 0,
    "initialized": true
   },
   "gh:smallcase": {
-   "fails": 4
+   "fails": 5
   },
   "gh:splunk": {
-   "fails": 4
+   "fails": 5
   },
   "gh:sprinklr": {
-   "fails": 4
+   "fails": 5
   },
   "gh:stripe": {
    "fails": 0,
@@ -12261,68 +12268,68 @@
    "initialized": true
   },
   "gh:turtlemint": {
-   "fails": 4
+   "fails": 5
   },
   "gh:twilio": {
    "fails": 0,
    "initialized": true
   },
   "gh:uniphore": {
-   "fails": 4
+   "fails": 5
   },
   "gh:upstox": {
-   "fails": 4
+   "fails": 5
   },
   "gh:volopay": {
-   "fails": 4
+   "fails": 5
   },
   "gh:whatfix": {
-   "fails": 4
+   "fails": 5
   },
   "gh:yellowai": {
-   "fails": 4
+   "fails": 5
   },
   "gh:yubi": {
-   "fails": 4
+   "fails": 5
   },
   "gh:zendesk": {
-   "fails": 4
+   "fails": 5
   },
   "gh:zscaler": {
    "fails": 0,
    "initialized": true
   },
   "lv:1mg": {
-   "fails": 4
+   "fails": 5
   },
   "lv:atherenergy": {
-   "fails": 4
+   "fails": 5
   },
   "lv:blackbuck": {
-   "fails": 4
+   "fails": 5
   },
   "lv:cred": {
    "fails": 0,
    "initialized": true
   },
   "lv:curefit": {
-   "fails": 4
+   "fails": 5
   },
   "lv:dailyhunt": {
-   "fails": 4
+   "fails": 5
   },
   "lv:delhivery": {
-   "fails": 4
+   "fails": 5
   },
   "lv:fampay": {
    "fails": 0,
    "initialized": true
   },
   "lv:fareye": {
-   "fails": 4
+   "fails": 5
   },
   "lv:fourkites": {
-   "fails": 4
+   "fails": 5
   },
   "lv:greenlight": {
    "fails": 0,
@@ -12333,73 +12340,73 @@
    "initialized": true
   },
   "lv:jumbotail": {
-   "fails": 4
+   "fails": 5
   },
   "lv:khatabook": {
-   "fails": 4
+   "fails": 5
   },
   "lv:kukufm": {
-   "fails": 4
+   "fails": 5
   },
   "lv:licious": {
-   "fails": 4
+   "fails": 5
   },
   "lv:locus": {
-   "fails": 4
+   "fails": 5
   },
   "lv:medibuddy": {
-   "fails": 4
+   "fails": 5
   },
   "lv:meesho": {
    "fails": 0,
    "initialized": true
   },
   "lv:navi": {
-   "fails": 4
+   "fails": 5
   },
   "lv:ninjacart": {
-   "fails": 4
+   "fails": 5
   },
   "lv:paytm": {
    "fails": 0,
    "initialized": true
   },
   "lv:pharmeasy": {
-   "fails": 4
+   "fails": 5
   },
   "lv:porter": {
    "fails": 0,
    "initialized": true
   },
   "lv:practo": {
-   "fails": 4
+   "fails": 5
   },
   "lv:pratilipi": {
-   "fails": 4
+   "fails": 5
   },
   "lv:sharechat": {
-   "fails": 4
+   "fails": 5
   },
   "lv:shiprocket": {
-   "fails": 4
+   "fails": 5
   },
   "lv:tekion": {
-   "fails": 4
+   "fails": 5
   },
   "lv:udaan": {
-   "fails": 4
+   "fails": 5
   },
   "lv:ultrahuman": {
-   "fails": 4
+   "fails": 5
   },
   "lv:urbancompany": {
-   "fails": 4
+   "fails": 5
   },
   "lv:wakefit": {
-   "fails": 4
+   "fails": 5
   },
   "lv:zepto": {
-   "fails": 4
+   "fails": 5
   },
   "lv:zeta": {
    "fails": 0,
@@ -12469,7 +12476,7 @@
    "last_try": "2026-12-17T07:06:11.886754+00:00"
   },
   "wd:https://adobe.wd5.myworkdayjobs.com/external_experienced": {
-   "last_try": "2026-12-17T07:05:16.978992+00:00"
+   "last_try": "2026-12-17T14:33:25.932823+00:00"
   },
   "wd:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers": {
    "last_try": "2026-12-17T07:05:55.162584+00:00"
@@ -12481,41 +12488,41 @@
    "last_try": "2026-12-17T07:06:42.310237+00:00"
   },
   "wd:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
-   "last_try": "2026-12-17T07:03:53.720641+00:00"
+   "last_try": "2026-12-17T14:31:54.994299+00:00"
   },
   "wd:https://ms.wd5.myworkdayjobs.com/External": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-17T01:00:46.295592+00:00"
+   "last_try": "2026-12-17T14:30:51.999763+00:00"
   },
   "wd:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
-   "last_try": "2026-12-17T01:01:01.510972+00:00"
+   "last_try": "2026-12-17T14:31:07.308953+00:00"
   },
   "wd:https://paypal.wd1.myworkdayjobs.com/jobs": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-17T07:05:01.777986+00:00"
+   "last_try": "2026-12-17T14:33:10.604274+00:00"
   },
   "wd:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-17T01:01:32.550327+00:00"
+   "last_try": "2026-12-17T14:31:39.588551+00:00"
   },
   "wd:https://target.wd5.myworkdayjobs.com/targetcareers": {
-   "last_try": "2026-12-17T07:05:32.208230+00:00"
+   "last_try": "2026-12-17T14:33:41.247451+00:00"
   },
   "wd:https://visa.wd5.myworkdayjobs.com/Visa": {
-   "last_try": "2026-12-17T01:00:31.087500+00:00"
+   "last_try": "2026-12-17T14:30:36.684910+00:00"
   },
   "wd:https://walmart.wd504.myworkdayjobs.com/WalmartExternal": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-17T07:04:46.600463+00:00"
+   "last_try": "2026-12-17T14:32:55.178431+00:00"
   },
   "wd:https://workday.wd5.myworkdayjobs.com/Workday": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-17T07:04:11.015037+00:00"
+   "last_try": "2026-12-17T14:32:10.296456+00:00"
   }
  }
 }
