@@ -8534,7 +8534,7 @@
   "gh:samsara:8392903": "2026-12-19",
   "gh:samsara:8392962": "2026-12-19",
   "gh:samsara:8392967": "2026-12-17",
-  "gh:samsara:8392968": "2026-12-18",
+  "gh:samsara:8392968": "2026-12-19",
   "gh:samsara:8393354": "2026-12-19",
   "gh:samsara:8393540": "2026-12-19",
   "gh:samsara:8393592": "2026-12-19",
@@ -8574,7 +8574,7 @@
   "gh:samsara:8433469": "2026-12-19",
   "gh:samsara:8435457": "2026-12-19",
   "gh:samsara:8438511": "2026-12-19",
-  "gh:samsara:8439397": "2026-12-18",
+  "gh:samsara:8439397": "2026-12-19",
   "gh:samsara:8439709": "2026-12-19",
   "gh:samsara:8443384": "2026-12-19",
   "gh:samsara:8456052": "2026-12-19",
@@ -11789,6 +11789,205 @@
   "wd:salesforce/External_Career_Site:Training-Strategy-Senior-Manager_JR363903": "2026-12-16",
   "wd:salesforce/External_Career_Site:Training-and-Communications-Manager--Global-Ethics---Integrity_JR367124": "2026-12-17",
   "wd:salesforce/External_Career_Site:VP--AMERS-Sales-Hub-Leader_JR372486": "2026-12-19",
+  "wd:target/targetcareers:Analyst---Marketplace-Partner-Experience_R0000480707-1": "2026-12-19",
+  "wd:target/targetcareers:Apprentice---Retail-Ops_R0000483035": "2026-12-19",
+  "wd:target/targetcareers:Apprentice---Technology_R0000483032-1": "2026-12-19",
+  "wd:target/targetcareers:Assets-Protection-Specialist_R0000483753": "2026-12-19",
+  "wd:target/targetcareers:Beauty-Team-Leader---Carmel--IN_R0000483088": "2026-12-19",
+  "wd:target/targetcareers:Business-Insights-Partner_R0000447102": "2026-12-19",
+  "wd:target/targetcareers:Capability-Lead-Planning---Inventory-Management_R0000476430": "2026-12-19",
+  "wd:target/targetcareers:Data-Analyst_R0000429665": "2026-12-19",
+  "wd:target/targetcareers:Designer_R0000447543": "2026-12-19",
+  "wd:target/targetcareers:Director--Product-Management---Enterprise-Data-Platform_R0000479728": "2026-12-19",
+  "wd:target/targetcareers:Director-Engineering---Secrets-and-Cryptography_R0000481991": "2026-12-19",
+  "wd:target/targetcareers:Director-Product-Management_R0000483366": "2026-12-19",
+  "wd:target/targetcareers:Engineer---Target-India_R0000482679": "2026-12-19",
+  "wd:target/targetcareers:Executive-Team-Leader-Specialty-Sales--Assistant-Manager-Merchandising-and-Service----Charlotte--NC_R0000482392-1": "2026-12-19",
+  "wd:target/targetcareers:Food-Service-Team-Leader_R0000476451": "2026-12-19",
+  "wd:target/targetcareers:Food-and-Beverage---Food-Service--Starbucks--Deli--Bakery--T1350-_R0000464437": "2026-12-19",
+  "wd:target/targetcareers:Food-and-Beverage---Food-Service--Starbucks--Deli--Bakery--T1445-_R0000465638": "2026-12-19",
+  "wd:target/targetcareers:Food-and-Beverage---Starbucks--Deli--Bakery--T1364-_R0000464638": "2026-12-19",
+  "wd:target/targetcareers:Food-and-Beverage---Starbucks--Deli--Bakery--T1366-_R0000464665": "2026-12-19",
+  "wd:target/targetcareers:Food-and-Beverage---Starbucks--Deli--Bakery--T1762-_R0000466635": "2026-12-19",
+  "wd:target/targetcareers:Food-and-Beverage---Starbucks--Deli--Bakery--T1788-_R0000466871": "2026-12-19",
+  "wd:target/targetcareers:Food-and-Beverage---Starbucks--Deli--Bakery--T1789-_R0000466881": "2026-12-19",
+  "wd:target/targetcareers:Full-Time-Hourly-Warehouse-Operations-Openings--T0559-_R0000482756": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage----T0773-_R0000458023": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage----T1214-_R0000462798": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage----T2934-_R0000473871": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T0731-_R0000457638": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T0881-_R0000459144-1": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T1878-_R0000467648": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T1913-_R0000467940": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T2048-_R0000468877": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T2217-_R0000470208": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T2391-_R0000471561": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T2440-_R0000471892": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Starbucks---T0870-_R0000459009-1": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Starbucks---T1063-_R0000460997": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Starbucks---T1286-_R0000463644": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Starbucks---T1446-_R0000465655": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Starbucks---T1481-_R0000465986": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Starbucks---T1530-_R0000466376": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Starbucks---T1848-_R0000467373": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Starbucks---T1902-_R0000467847": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Starbucks---T1911-_R0000467722": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Starbucks---T1933-_R0000464248": "2026-12-19",
+  "wd:target/targetcareers:GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Starbucks---T2068-_R0000469004-1": "2026-12-19",
+  "wd:target/targetcareers:General-Merchandise--Closing--Fulfillment--T1350-_R0000464440-1": "2026-12-19",
+  "wd:target/targetcareers:General-Merchandise--Closing--Fulfillment--T1364-_R0000464641": "2026-12-19",
+  "wd:target/targetcareers:General-Merchandise--Closing--Fulfillment--T1366-_R0000464667": "2026-12-19",
+  "wd:target/targetcareers:General-Merchandise--Closing--Fulfillment--T1445-_R0000465640": "2026-12-19",
+  "wd:target/targetcareers:General-Merchandise--Closing--Fulfillment--T1762-_R0000466637": "2026-12-19",
+  "wd:target/targetcareers:General-Merchandise--Closing--Fulfillment--T1788-_R0000466873": "2026-12-19",
+  "wd:target/targetcareers:General-Merchandise--Closing--Fulfillment--T1789-_R0000466883": "2026-12-19",
+  "wd:target/targetcareers:General-Merchandise-Team-Leader---Carmel--IN_R0000482504": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---T3309-_R0000474380-1": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T0731-_R0000457641": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T0773-_R0000458026-1": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T0870-_R0000459013": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T0881-_R0000459147": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1063-_R0000460999": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1214-_R0000462801": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1286-_R0000463647": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1350-_R0000464443": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1364-_R0000464644": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1366-_R0000464670": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1445-_R0000465643": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1446-_R0000465659": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1481-_R0000465988": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1530-_R0000466378": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1762-_R0000466639": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1788-_R0000466875-1": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1789-_R0000466885": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1848-_R0000467375": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1878-_R0000467650": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1902-_R0000467849": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1911-_R0000467723": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1913-_R0000467942": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T1933-_R0000464251": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T2048-_R0000468879": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T2068-_R0000469006": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T2217-_R0000470210": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T2391-_R0000471563": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T2440-_R0000471894": "2026-12-19",
+  "wd:target/targetcareers:Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T2934-_R0000473873": "2026-12-19",
+  "wd:target/targetcareers:HR-Business-Partner---Regional-Distribution-Center---Indianapolis--IN_R0000479009": "2026-12-19",
+  "wd:target/targetcareers:Human-Resources-Expert_R0000477142": "2026-12-19",
+  "wd:target/targetcareers:Industrial-Engineer_R0000483719": "2026-12-19",
+  "wd:target/targetcareers:Labor-Planning-and-Optimization-Analyst_R0000483939": "2026-12-19",
+  "wd:target/targetcareers:Lead-Engineer---Target-India_R0000443184-1": "2026-12-19",
+  "wd:target/targetcareers:Lead-Engineer---Target-India_R0000476565-1": "2026-12-19",
+  "wd:target/targetcareers:Lead-Engineer---Target-India_R0000477452": "2026-12-19",
+  "wd:target/targetcareers:Lead-Engineer_R0000454384": "2026-12-19",
+  "wd:target/targetcareers:Lead-Specialist-Assets-Management-1_R0000483231": "2026-12-19",
+  "wd:target/targetcareers:Lead-Specialist-HR-Shared-Services--Target-India_R0000477737": "2026-12-19",
+  "wd:target/targetcareers:Lead-Specialist-Payroll-FinOps_R0000478624": "2026-12-19",
+  "wd:target/targetcareers:Lead-Specialist-Promo_R0000479555-1": "2026-12-19",
+  "wd:target/targetcareers:Manager-Monetization-and-Service-Development_R0000454037-1": "2026-12-19",
+  "wd:target/targetcareers:Marketplace-New-Business-Development-Associate-1_R0000481148": "2026-12-19",
+  "wd:target/targetcareers:Marketplace-Support---Capability-Development-Specialist_R0000476721": "2026-12-19",
+  "wd:target/targetcareers:Media-Analyst-TPA_R0000476014": "2026-12-19",
+  "wd:target/targetcareers:Media-Analyst_R0000478807-1": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T0731-_R0000457644": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T0870-_R0000459016": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T0881-_R0000459150": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1063-_R0000461003": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1214-_R0000462803": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1286-_R0000463650": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1350-_R0000464446": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1364-_R0000464647": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1366-_R0000464673": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1445-_R0000465646": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1446-_R0000465662": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1481-_R0000465990": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1530-_R0000466380": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1762-_R0000466641": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1788-_R0000466877": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1789-_R0000466887": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1848-_R0000467377": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1878-_R0000467652-1": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1902-_R0000467851": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1911-_R0000467725": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T1933-_R0000464254": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T2048-_R0000468881": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T2068-_R0000469008-1": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T2217-_R0000470212": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T2391-_R0000471565": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T2440-_R0000471896": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T2934-_R0000473875": "2026-12-19",
+  "wd:target/targetcareers:On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--T3309-_R0000474378": "2026-12-19",
+  "wd:target/targetcareers:Onsite-Representative---Returns-Center---Indianapolis--IN_R0000480510": "2026-12-19",
+  "wd:target/targetcareers:Operations-Manager---Regional-Distribution-Center---Indianapolis--IN_R0000482476": "2026-12-19",
+  "wd:target/targetcareers:Overnight-Inbound--Stocking---T1350-_R0000464449": "2026-12-19",
+  "wd:target/targetcareers:Overnight-Inbound--Stocking---T1366-_R0000464676": "2026-12-19",
+  "wd:target/targetcareers:Overnight-Inbound--Stocking---T1445-_R0000465649": "2026-12-19",
+  "wd:target/targetcareers:Principal-Engineer---Target-India_R0000475692-1": "2026-12-19",
+  "wd:target/targetcareers:Principal-Engineer---Target-India_R0000477714-1": "2026-12-19",
+  "wd:target/targetcareers:Principal-Engineer_R0000374071": "2026-12-19",
+  "wd:target/targetcareers:Principal-Engineer_R0000478195": "2026-12-19",
+  "wd:target/targetcareers:Product-Manager---Organic-Social_R0000481753": "2026-12-19",
+  "wd:target/targetcareers:Property-Management-Lead_R0000480594": "2026-12-19",
+  "wd:target/targetcareers:Senior-Data-Analyst_R0000479233": "2026-12-19",
+  "wd:target/targetcareers:Senior-Engineering-Manager---AdTech_R0000482222": "2026-12-19",
+  "wd:target/targetcareers:Senior-Marketplace-New-Business-Development-Manager_R0000481773-1": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T0870-_R0000459019": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T0881-_R0000459153": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T1063-_R0000461006-1": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T1214-_R0000462806": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T1286-_R0000463653": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T1350-_R0000464452": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T1446-_R0000465665": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T1530-_R0000466382": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T1762-_R0000466643-1": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T1788-_R0000466879": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T1848-_R0000467379": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T1878-_R0000467654": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T1902-_R0000467853-1": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T1911-_R0000467929": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T1933-_R0000464258": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T2217-_R0000470214": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T2391-_R0000471567": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T2440-_R0000471898": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty---T2934-_R0000473877": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty--Beauty-Studio---T1364-_R0000464650": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty--Beauty-Studio---T1366-_R0000464679": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty--Beauty-Studio---T1445-_R0000465652": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty--Beauty-Studio---T1481-_R0000465992": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty--Beauty-Studio---T1789-_R0000466889": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty--Beauty-Studio---T2048-_R0000468883": "2026-12-19",
+  "wd:target/targetcareers:Specialty-Sales--Style--Tech--Beauty--Beauty-Studio---T2068-_R0000469010-1": "2026-12-19",
+  "wd:target/targetcareers:Sr-Analyst-Performance---Insights_R0000476917": "2026-12-19",
+  "wd:target/targetcareers:Sr-Analyst-Performance---Insights_R0000481089": "2026-12-19",
+  "wd:target/targetcareers:Sr-Art-Director_R0000448009": "2026-12-19",
+  "wd:target/targetcareers:Sr-BP-Space---Presentation---Apparel---Accessories_R0000477470": "2026-12-19",
+  "wd:target/targetcareers:Sr-BP-Space---Presentation--Home_R0000482041": "2026-12-19",
+  "wd:target/targetcareers:Sr-Business-Partner-SPT--Seasonal-Collective_R0000482324": "2026-12-19",
+  "wd:target/targetcareers:Sr-Data-Scientist--Space-Presentation_R0000451877": "2026-12-19",
+  "wd:target/targetcareers:Sr-Engineer---Ad-Tech_R0000443600": "2026-12-19",
+  "wd:target/targetcareers:Sr-Engineer---Managed-Kubernetes_R0000453849": "2026-12-19",
+  "wd:target/targetcareers:Sr-Engineer-TP_R0000476594": "2026-12-19",
+  "wd:target/targetcareers:Sr-Engineer_R0000477032": "2026-12-19",
+  "wd:target/targetcareers:Sr-Engineering-Manager---Target-India_R0000442590": "2026-12-19",
+  "wd:target/targetcareers:Sr-Engineering-Manager---Target-India_R0000482434": "2026-12-19",
+  "wd:target/targetcareers:Sr-Engineering-Manager_R0000431693": "2026-12-19",
+  "wd:target/targetcareers:Sr-Engineering-Manager_R0000452216-1": "2026-12-19",
+  "wd:target/targetcareers:Sr-HROC-Specialist---Target-India_R0000476023": "2026-12-19",
+  "wd:target/targetcareers:Sr-Manager--Fixed-Assets-Accounting_R0000481663": "2026-12-19",
+  "wd:target/targetcareers:Sr-Manager-Campaign-Planning_R0000483839": "2026-12-19",
+  "wd:target/targetcareers:Sr-Manager-Internal-Audit_R0000479716": "2026-12-19",
+  "wd:target/targetcareers:Sr-Marketplace-Operations-Analyst_R0000481088": "2026-12-19",
+  "wd:target/targetcareers:Sr-Procurement-Ops-Professnl_R0000480084": "2026-12-19",
+  "wd:target/targetcareers:Sr-Product-Designer_R0000481755": "2026-12-19",
+  "wd:target/targetcareers:Sr-Product-manager_R0000480930": "2026-12-19",
+  "wd:target/targetcareers:Store-Director--Store-Manager----Evansville--IN_R0000482140": "2026-12-19",
+  "wd:target/targetcareers:Target-Security-Specialist_R0000478833": "2026-12-19",
+  "wd:target/targetcareers:Target-Security-Specialist_R0000479632": "2026-12-19",
+  "wd:target/targetcareers:Target-Security-Specialist_R0000479990": "2026-12-19",
+  "wd:target/targetcareers:Target-Security-Specialist_R0000481122": "2026-12-19",
+  "wd:target/targetcareers:Target-Security-Specialist_R0000483027": "2026-12-19",
+  "wd:target/targetcareers:Target-Security-Specialist_R0000483804": "2026-12-19",
+  "wd:target/targetcareers:UX-Designer_R0000482200": "2026-12-19",
   "wd:visa/Visa:Accountant_REF088429W": "2026-12-17",
   "wd:visa/Visa:Analyst--Workday-Time-tracking-and-Payroll_REF091125W": "2026-12-17",
   "wd:visa/Visa:Associate-Accountant_REF091460W": "2026-12-17",
@@ -12093,20 +12292,20 @@
    "initialized": true
   },
   "as:haptik": {
-   "fails": 15
+   "fails": 16
   },
   "as:harvey": {
    "fails": 0,
    "initialized": true
   },
   "as:hyperface": {
-   "fails": 15
+   "fails": 16
   },
   "as:karza": {
-   "fails": 15
+   "fails": 16
   },
   "as:krutrim": {
-   "fails": 15
+   "fails": 16
   },
   "as:linear": {
    "fails": 0,
@@ -12145,14 +12344,14 @@
    "initialized": true
   },
   "as:tartanhq": {
-   "fails": 15
+   "fails": 16
   },
   "as:vercel": {
    "fails": 0,
    "initialized": true
   },
   "gh:acko": {
-   "fails": 15
+   "fails": 16
   },
   "gh:affirm": {
    "fails": 0,
@@ -12171,16 +12370,16 @@
    "initialized": true
   },
   "gh:browserstack": {
-   "fails": 15
+   "fails": 16
   },
   "gh:cashfree": {
-   "fails": 15
+   "fails": 16
   },
   "gh:chargebee": {
-   "fails": 15
+   "fails": 16
   },
   "gh:cleartax": {
-   "fails": 15
+   "fails": 16
   },
   "gh:cleoindia": {
    "fails": 0,
@@ -12195,13 +12394,13 @@
    "initialized": true
   },
   "gh:coindcx": {
-   "fails": 15
+   "fails": 16
   },
   "gh:coinswitch": {
-   "fails": 15
+   "fails": 16
   },
   "gh:confluent": {
-   "fails": 15
+   "fails": 16
   },
   "gh:coupang": {
    "fails": 0,
@@ -12212,7 +12411,7 @@
    "initialized": true
   },
   "gh:darwinbox": {
-   "fails": 15
+   "fails": 16
   },
   "gh:databricks": {
    "fails": 0,
@@ -12223,13 +12422,13 @@
    "initialized": true
   },
   "gh:decentro": {
-   "fails": 15
+   "fails": 16
   },
   "gh:dhan": {
-   "fails": 15
+   "fails": 16
   },
   "gh:docusign": {
-   "fails": 15
+   "fails": 16
   },
   "gh:druva": {
    "fails": 0,
@@ -12240,7 +12439,7 @@
    "initialized": true
   },
   "gh:epifi": {
-   "fails": 15
+   "fails": 16
   },
   "gh:ethoslife": {
    "fails": 0,
@@ -12251,7 +12450,7 @@
    "initialized": true
   },
   "gh:finbox": {
-   "fails": 15
+   "fails": 16
   },
   "gh:gitlab": {
    "fails": 0,
@@ -12262,47 +12461,47 @@
    "initialized": true
   },
   "gh:gupshup": {
-   "fails": 15
+   "fails": 16
   },
   "gh:hasura": {
-   "fails": 15
+   "fails": 16
   },
   "gh:hyperverge": {
-   "fails": 15
+   "fails": 16
   },
   "gh:icertis": {
-   "fails": 15
+   "fails": 16
   },
   "gh:indmoney": {
-   "fails": 15
+   "fails": 16
   },
   "gh:jar": {
-   "fails": 15
+   "fails": 16
   },
   "gh:jupiter": {
-   "fails": 15
+   "fails": 16
   },
   "gh:juspay": {
-   "fails": 15
+   "fails": 16
   },
   "gh:kreditbee": {
-   "fails": 15
+   "fails": 16
   },
   "gh:leadsquared": {
-   "fails": 15
+   "fails": 16
   },
   "gh:legion": {
    "fails": 0,
    "initialized": true
   },
   "gh:lendingkart": {
-   "fails": 15
+   "fails": 16
   },
   "gh:m2pfintech": {
-   "fails": 15
+   "fails": 16
   },
   "gh:moneyview": {
-   "fails": 15
+   "fails": 16
   },
   "gh:mongodb": {
    "fails": 0,
@@ -12317,36 +12516,36 @@
    "initialized": true
   },
   "gh:okcredit": {
-   "fails": 15
+   "fails": 16
   },
   "gh:okta": {
    "fails": 0,
    "initialized": true
   },
   "gh:openfinancial": {
-   "fails": 15
+   "fails": 16
   },
   "gh:perfios": {
-   "fails": 15
+   "fails": 16
   },
   "gh:pinelabs": {
-   "fails": 15
+   "fails": 16
   },
   "gh:plaid": {
-   "fails": 15
+   "fails": 16
   },
   "gh:plumhq": {
-   "fails": 15
+   "fails": 16
   },
   "gh:postman": {
-   "fails": 15
+   "fails": 16
   },
   "gh:razorpaysoftwareprivatelimited": {
    "fails": 0,
    "initialized": true
   },
   "gh:rippling": {
-   "fails": 15
+   "fails": 16
   },
   "gh:robinhood": {
    "fails": 0,
@@ -12365,23 +12564,23 @@
    "initialized": true
   },
   "gh:setu": {
-   "fails": 15
+   "fails": 16
   },
   "gh:signzy": {
-   "fails": 15
+   "fails": 16
   },
   "gh:slice": {
    "fails": 0,
    "initialized": true
   },
   "gh:smallcase": {
-   "fails": 15
+   "fails": 16
   },
   "gh:splunk": {
-   "fails": 15
+   "fails": 16
   },
   "gh:sprinklr": {
-   "fails": 15
+   "fails": 16
   },
   "gh:stripe": {
    "fails": 0,
@@ -12392,68 +12591,68 @@
    "initialized": true
   },
   "gh:turtlemint": {
-   "fails": 15
+   "fails": 16
   },
   "gh:twilio": {
    "fails": 0,
    "initialized": true
   },
   "gh:uniphore": {
-   "fails": 15
+   "fails": 16
   },
   "gh:upstox": {
-   "fails": 15
+   "fails": 16
   },
   "gh:volopay": {
-   "fails": 15
+   "fails": 16
   },
   "gh:whatfix": {
-   "fails": 15
+   "fails": 16
   },
   "gh:yellowai": {
-   "fails": 15
+   "fails": 16
   },
   "gh:yubi": {
-   "fails": 15
+   "fails": 16
   },
   "gh:zendesk": {
-   "fails": 15
+   "fails": 16
   },
   "gh:zscaler": {
    "fails": 0,
    "initialized": true
   },
   "lv:1mg": {
-   "fails": 15
+   "fails": 16
   },
   "lv:atherenergy": {
-   "fails": 15
+   "fails": 16
   },
   "lv:blackbuck": {
-   "fails": 15
+   "fails": 16
   },
   "lv:cred": {
    "fails": 0,
    "initialized": true
   },
   "lv:curefit": {
-   "fails": 15
+   "fails": 16
   },
   "lv:dailyhunt": {
-   "fails": 15
+   "fails": 16
   },
   "lv:delhivery": {
-   "fails": 15
+   "fails": 16
   },
   "lv:fampay": {
    "fails": 0,
    "initialized": true
   },
   "lv:fareye": {
-   "fails": 15
+   "fails": 16
   },
   "lv:fourkites": {
-   "fails": 15
+   "fails": 16
   },
   "lv:greenlight": {
    "fails": 0,
@@ -12464,73 +12663,73 @@
    "initialized": true
   },
   "lv:jumbotail": {
-   "fails": 15
+   "fails": 16
   },
   "lv:khatabook": {
-   "fails": 15
+   "fails": 16
   },
   "lv:kukufm": {
-   "fails": 15
+   "fails": 16
   },
   "lv:licious": {
-   "fails": 15
+   "fails": 16
   },
   "lv:locus": {
-   "fails": 15
+   "fails": 16
   },
   "lv:medibuddy": {
-   "fails": 15
+   "fails": 16
   },
   "lv:meesho": {
    "fails": 0,
    "initialized": true
   },
   "lv:navi": {
-   "fails": 15
+   "fails": 16
   },
   "lv:ninjacart": {
-   "fails": 15
+   "fails": 16
   },
   "lv:paytm": {
    "fails": 0,
    "initialized": true
   },
   "lv:pharmeasy": {
-   "fails": 15
+   "fails": 16
   },
   "lv:porter": {
    "fails": 0,
    "initialized": true
   },
   "lv:practo": {
-   "fails": 15
+   "fails": 16
   },
   "lv:pratilipi": {
-   "fails": 15
+   "fails": 16
   },
   "lv:sharechat": {
-   "fails": 15
+   "fails": 16
   },
   "lv:shiprocket": {
-   "fails": 15
+   "fails": 16
   },
   "lv:tekion": {
-   "fails": 15
+   "fails": 16
   },
   "lv:udaan": {
-   "fails": 15
+   "fails": 16
   },
   "lv:ultrahuman": {
-   "fails": 15
+   "fails": 16
   },
   "lv:urbancompany": {
-   "fails": 15
+   "fails": 16
   },
   "lv:wakefit": {
-   "fails": 15
+   "fails": 16
   },
   "lv:zepto": {
-   "fails": 15
+   "fails": 16
   },
   "lv:zeta": {
    "fails": 0,
@@ -12597,7 +12796,7 @@
    "initialized": true
   },
   "wd:https://accenture.wd103.myworkdayjobs.com/AccentureCareers": {
-   "last_try": "2026-12-19T08:24:07.319324+00:00"
+   "last_try": "2026-12-19T18:42:36.983325+00:00"
   },
   "wd:https://adobe.wd5.myworkdayjobs.com/external_experienced": {
    "fails": 0,
@@ -12605,13 +12804,13 @@
    "last_try": "2026-12-19T14:28:47.411299+00:00"
   },
   "wd:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers": {
-   "last_try": "2026-12-19T08:23:50.604499+00:00"
+   "last_try": "2026-12-19T18:41:58.382091+00:00"
   },
   "wd:https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum": {
-   "last_try": "2026-12-19T08:24:22.449448+00:00"
+   "last_try": "2026-12-19T18:42:52.121725+00:00"
   },
   "wd:https://intel.wd1.myworkdayjobs.com/External": {
-   "last_try": "2026-12-19T14:25:47.896941+00:00"
+   "last_try": "2026-12-19T18:43:07.331768+00:00"
   },
   "wd:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
    "last_try": "2026-12-19T14:27:18.332682+00:00"
@@ -12619,10 +12818,10 @@
   "wd:https://ms.wd5.myworkdayjobs.com/External": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-19T14:26:18.186104+00:00"
+   "last_try": "2026-12-19T18:43:57.226133+00:00"
   },
   "wd:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
-   "last_try": "2026-12-19T14:26:33.315923+00:00"
+   "last_try": "2026-12-19T18:44:22.449772+00:00"
   },
   "wd:https://paypal.wd1.myworkdayjobs.com/jobs": {
    "fails": 0,
@@ -12635,12 +12834,14 @@
    "last_try": "2026-12-19T14:27:03.094374+00:00"
   },
   "wd:https://target.wd5.myworkdayjobs.com/targetcareers": {
-   "last_try": "2026-12-19T08:23:35.479972+00:00"
+   "fails": 0,
+   "initialized": true,
+   "last_try": "2026-12-19T18:41:43.234822+00:00"
   },
   "wd:https://visa.wd5.myworkdayjobs.com/Visa": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-19T14:26:03.041074+00:00"
+   "last_try": "2026-12-19T18:43:30.680714+00:00"
   },
   "wd:https://walmart.wd504.myworkdayjobs.com/WalmartExternal": {
    "fails": 0,
