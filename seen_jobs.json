@@ -12399,20 +12399,20 @@
    "initialized": true
   },
   "as:haptik": {
-   "fails": 18
+   "fails": 19
   },
   "as:harvey": {
    "fails": 0,
    "initialized": true
   },
   "as:hyperface": {
-   "fails": 18
+   "fails": 19
   },
   "as:karza": {
-   "fails": 18
+   "fails": 19
   },
   "as:krutrim": {
-   "fails": 18
+   "fails": 19
   },
   "as:linear": {
    "fails": 0,
@@ -12451,14 +12451,14 @@
    "initialized": true
   },
   "as:tartanhq": {
-   "fails": 18
+   "fails": 19
   },
   "as:vercel": {
    "fails": 0,
    "initialized": true
   },
   "gh:acko": {
-   "fails": 18
+   "fails": 19
   },
   "gh:affirm": {
    "fails": 0,
@@ -12477,16 +12477,16 @@
    "initialized": true
   },
   "gh:browserstack": {
-   "fails": 18
+   "fails": 19
   },
   "gh:cashfree": {
-   "fails": 18
+   "fails": 19
   },
   "gh:chargebee": {
-   "fails": 18
+   "fails": 19
   },
   "gh:cleartax": {
-   "fails": 18
+   "fails": 19
   },
   "gh:cleoindia": {
    "fails": 0,
@@ -12501,13 +12501,13 @@
    "initialized": true
   },
   "gh:coindcx": {
-   "fails": 18
+   "fails": 19
   },
   "gh:coinswitch": {
-   "fails": 18
+   "fails": 19
   },
   "gh:confluent": {
-   "fails": 18
+   "fails": 19
   },
   "gh:coupang": {
    "fails": 0,
@@ -12518,7 +12518,7 @@
    "initialized": true
   },
   "gh:darwinbox": {
-   "fails": 18
+   "fails": 19
   },
   "gh:databricks": {
    "fails": 0,
@@ -12529,13 +12529,13 @@
    "initialized": true
   },
   "gh:decentro": {
-   "fails": 18
+   "fails": 19
   },
   "gh:dhan": {
-   "fails": 18
+   "fails": 19
   },
   "gh:docusign": {
-   "fails": 18
+   "fails": 19
   },
   "gh:druva": {
    "fails": 0,
@@ -12546,7 +12546,7 @@
    "initialized": true
   },
   "gh:epifi": {
-   "fails": 18
+   "fails": 19
   },
   "gh:ethoslife": {
    "fails": 0,
@@ -12557,7 +12557,7 @@
    "initialized": true
   },
   "gh:finbox": {
-   "fails": 18
+   "fails": 19
   },
   "gh:gitlab": {
    "fails": 0,
@@ -12568,47 +12568,47 @@
    "initialized": true
   },
   "gh:gupshup": {
-   "fails": 18
+   "fails": 19
   },
   "gh:hasura": {
-   "fails": 18
+   "fails": 19
   },
   "gh:hyperverge": {
-   "fails": 18
+   "fails": 19
   },
   "gh:icertis": {
-   "fails": 18
+   "fails": 19
   },
   "gh:indmoney": {
-   "fails": 18
+   "fails": 19
   },
   "gh:jar": {
-   "fails": 18
+   "fails": 19
   },
   "gh:jupiter": {
-   "fails": 18
+   "fails": 19
   },
   "gh:juspay": {
-   "fails": 18
+   "fails": 19
   },
   "gh:kreditbee": {
-   "fails": 18
+   "fails": 19
   },
   "gh:leadsquared": {
-   "fails": 18
+   "fails": 19
   },
   "gh:legion": {
    "fails": 0,
    "initialized": true
   },
   "gh:lendingkart": {
-   "fails": 18
+   "fails": 19
   },
   "gh:m2pfintech": {
-   "fails": 18
+   "fails": 19
   },
   "gh:moneyview": {
-   "fails": 18
+   "fails": 19
   },
   "gh:mongodb": {
    "fails": 0,
@@ -12623,36 +12623,36 @@
    "initialized": true
   },
   "gh:okcredit": {
-   "fails": 18
+   "fails": 19
   },
   "gh:okta": {
    "fails": 0,
    "initialized": true
   },
   "gh:openfinancial": {
-   "fails": 18
+   "fails": 19
   },
   "gh:perfios": {
-   "fails": 18
+   "fails": 19
   },
   "gh:pinelabs": {
-   "fails": 18
+   "fails": 19
   },
   "gh:plaid": {
-   "fails": 18
+   "fails": 19
   },
   "gh:plumhq": {
-   "fails": 18
+   "fails": 19
   },
   "gh:postman": {
-   "fails": 18
+   "fails": 19
   },
   "gh:razorpaysoftwareprivatelimited": {
    "fails": 0,
    "initialized": true
   },
   "gh:rippling": {
-   "fails": 18
+   "fails": 19
   },
   "gh:robinhood": {
    "fails": 0,
@@ -12671,23 +12671,23 @@
    "initialized": true
   },
   "gh:setu": {
-   "fails": 18
+   "fails": 19
   },
   "gh:signzy": {
-   "fails": 18
+   "fails": 19
   },
   "gh:slice": {
    "fails": 0,
    "initialized": true
   },
   "gh:smallcase": {
-   "fails": 18
+   "fails": 19
   },
   "gh:splunk": {
-   "fails": 18
+   "fails": 19
   },
   "gh:sprinklr": {
-   "fails": 18
+   "fails": 19
   },
   "gh:stripe": {
    "fails": 0,
@@ -12698,68 +12698,68 @@
    "initialized": true
   },
   "gh:turtlemint": {
-   "fails": 18
+   "fails": 19
   },
   "gh:twilio": {
    "fails": 0,
    "initialized": true
   },
   "gh:uniphore": {
-   "fails": 18
+   "fails": 19
   },
   "gh:upstox": {
-   "fails": 18
+   "fails": 19
   },
   "gh:volopay": {
-   "fails": 18
+   "fails": 19
   },
   "gh:whatfix": {
-   "fails": 18
+   "fails": 19
   },
   "gh:yellowai": {
-   "fails": 18
+   "fails": 19
   },
   "gh:yubi": {
-   "fails": 18
+   "fails": 19
   },
   "gh:zendesk": {
-   "fails": 18
+   "fails": 19
   },
   "gh:zscaler": {
    "fails": 0,
    "initialized": true
   },
   "lv:1mg": {
-   "fails": 18
+   "fails": 19
   },
   "lv:atherenergy": {
-   "fails": 18
+   "fails": 19
   },
   "lv:blackbuck": {
-   "fails": 18
+   "fails": 19
   },
   "lv:cred": {
    "fails": 0,
    "initialized": true
   },
   "lv:curefit": {
-   "fails": 18
+   "fails": 19
   },
   "lv:dailyhunt": {
-   "fails": 18
+   "fails": 19
   },
   "lv:delhivery": {
-   "fails": 18
+   "fails": 19
   },
   "lv:fampay": {
    "fails": 0,
    "initialized": true
   },
   "lv:fareye": {
-   "fails": 18
+   "fails": 19
   },
   "lv:fourkites": {
-   "fails": 18
+   "fails": 19
   },
   "lv:greenlight": {
    "fails": 0,
@@ -12770,73 +12770,73 @@
    "initialized": true
   },
   "lv:jumbotail": {
-   "fails": 18
+   "fails": 19
   },
   "lv:khatabook": {
-   "fails": 18
+   "fails": 19
   },
   "lv:kukufm": {
-   "fails": 18
+   "fails": 19
   },
   "lv:licious": {
-   "fails": 18
+   "fails": 19
   },
   "lv:locus": {
-   "fails": 18
+   "fails": 19
   },
   "lv:medibuddy": {
-   "fails": 18
+   "fails": 19
   },
   "lv:meesho": {
    "fails": 0,
    "initialized": true
   },
   "lv:navi": {
-   "fails": 18
+   "fails": 19
   },
   "lv:ninjacart": {
-   "fails": 18
+   "fails": 19
   },
   "lv:paytm": {
    "fails": 0,
    "initialized": true
   },
   "lv:pharmeasy": {
-   "fails": 18
+   "fails": 19
   },
   "lv:porter": {
    "fails": 0,
    "initialized": true
   },
   "lv:practo": {
-   "fails": 18
+   "fails": 19
   },
   "lv:pratilipi": {
-   "fails": 18
+   "fails": 19
   },
   "lv:sharechat": {
-   "fails": 18
+   "fails": 19
   },
   "lv:shiprocket": {
-   "fails": 18
+   "fails": 19
   },
   "lv:tekion": {
-   "fails": 18
+   "fails": 19
   },
   "lv:udaan": {
-   "fails": 18
+   "fails": 19
   },
   "lv:ultrahuman": {
-   "fails": 18
+   "fails": 19
   },
   "lv:urbancompany": {
-   "fails": 18
+   "fails": 19
   },
   "lv:wakefit": {
-   "fails": 18
+   "fails": 19
   },
   "lv:zepto": {
-   "fails": 18
+   "fails": 19
   },
   "lv:zeta": {
    "fails": 0,
@@ -12903,7 +12903,7 @@
    "initialized": true
   },
   "wd:https://accenture.wd103.myworkdayjobs.com/AccentureCareers": {
-   "last_try": "2026-12-19T21:47:47.565488+00:00"
+   "last_try": "2026-12-20T05:24:23.580508+00:00"
   },
   "wd:https://adobe.wd5.myworkdayjobs.com/external_experienced": {
    "fails": 0,
@@ -12911,26 +12911,26 @@
    "last_try": "2026-12-20T00:12:09.455227+00:00"
   },
   "wd:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers": {
-   "last_try": "2026-12-19T21:47:30.828925+00:00"
+   "last_try": "2026-12-20T05:24:07.645876+00:00"
   },
   "wd:https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum": {
-   "last_try": "2026-12-19T21:48:02.690209+00:00"
+   "last_try": "2026-12-20T05:24:38.659018+00:00"
   },
   "wd:https://intel.wd1.myworkdayjobs.com/External": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-20T00:08:59.626430+00:00"
+   "last_try": "2026-12-20T05:24:57.000262+00:00"
   },
   "wd:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
-   "last_try": "2026-12-20T00:10:55.673234+00:00"
+   "last_try": "2026-12-20T05:26:44.015248+00:00"
   },
   "wd:https://ms.wd5.myworkdayjobs.com/External": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-20T00:09:44.867264+00:00"
+   "last_try": "2026-12-20T05:25:27.250775+00:00"
   },
   "wd:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
-   "last_try": "2026-12-20T00:10:00.073948+00:00"
+   "last_try": "2026-12-20T05:25:58.434541+00:00"
   },
   "wd:https://paypal.wd1.myworkdayjobs.com/jobs": {
    "fails": 0,
@@ -12940,17 +12940,17 @@
   "wd:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-20T00:10:30.523526+00:00"
+   "last_try": "2026-12-20T05:26:28.928875+00:00"
   },
   "wd:https://target.wd5.myworkdayjobs.com/targetcareers": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-19T21:47:15.712537+00:00"
+   "last_try": "2026-12-20T05:23:52.429795+00:00"
   },
   "wd:https://visa.wd5.myworkdayjobs.com/Visa": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-20T00:09:18.670166+00:00"
+   "last_try": "2026-12-20T05:25:12.107403+00:00"
   },
   "wd:https://walmart.wd504.myworkdayjobs.com/WalmartExternal": {
    "fails": 0,
