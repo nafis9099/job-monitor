@@ -7536,7 +7536,7 @@
   "gh:okta:8007091": "2026-12-21",
   "gh:okta:8022189": "2026-12-21",
   "gh:okta:8022950": "2026-12-21",
-  "gh:okta:8022979": "2026-12-18",
+  "gh:okta:8022979": "2026-12-21",
   "gh:okta:8036390": "2026-12-21",
   "gh:okta:8039085": "2026-12-21",
   "gh:okta:8039368": "2026-12-21",
@@ -7838,6 +7838,7 @@
   "gh:okta:8488025": "2026-12-21",
   "gh:okta:8488167": "2026-12-21",
   "gh:okta:8488176": "2026-12-21",
+  "gh:okta:8505863": "2026-12-21",
   "gh:razorpaysoftwareprivatelimited:4725604005": "2026-12-21",
   "gh:razorpaysoftwareprivatelimited:4727236005": "2026-12-21",
   "gh:razorpaysoftwareprivatelimited:4730552005": "2026-12-21",
@@ -10983,6 +10984,7 @@
   "sr:BoschGroup:744000167360549": "2026-12-21",
   "sr:BoschGroup:744000167363699": "2026-12-21",
   "sr:BoschGroup:744000167808616": "2026-12-21",
+  "sr:BoschGroup:744000168172274": "2026-12-21",
   "sr:Experian:744000159050969": "2026-12-21",
   "sr:Experian:744000159115439": "2026-12-21",
   "sr:Experian:744000159302941": "2026-12-21",
@@ -11530,6 +11532,96 @@
   "wd:intel/External:Supply-Chain-Technical-Analyst_JR0289657": "2026-12-20",
   "wd:intel/External:System-and-Hardware-Enabling-Engineer_JR0288890": "2026-12-20",
   "wd:intel/External:Systems-and-Solutions-Engineer_JR0289787": "2026-12-20",
+  "wd:mastercard/CorporateCareers:Creative-Data-Strategist--Associate-Managing-Consultant--1_R-294084": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Creative-Data-Strategist--Associate-Managing-Consultant--2_R-294085": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Creative-Director--Senior-Managing-Consultant-_R-292225": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Director---Agentic-AI-and-API--Product-Management-Technical_R-287016": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Director--North-American-B2B-Secular-Shift---B2C-Retail---Restaurants_R-281569": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Director--North-American-B2B-Secular-Shift---Construction---Trades_R-281568-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Director--North-American-B2B-Secular-Shift---Property---Casualty-Insurance_R-281567": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Director--Payments-Strategy---Execution--Consulting-Background-_R-293075": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Director--Product-Commercialization_R-296576-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Director--Product-Management_R-296398": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Director--Product-Management_R-296571": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Director--Software-Engineering_R-289050": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Director--Tax_R-291345": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Engineering-Manager---Software-Engineering_R-294541": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Graphic-Designer--Consultant--1_R-292223": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Job-Title-Software-Engineer-II_R-291718": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-AI-Ops-Engineer_R-292569-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Business-Analyst_R-288493-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Data-Engineer_R-291934": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Data-Engineer_R-292041-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Data-Engineer_R-292042": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Data-Scientist--AI-ML--Python--Langchain--GenAI--Pyspark--SQL-_R-293966": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Data-Scientist_R-293062": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Product-Manager--AI--1_R-292456": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Product-Manager_R-292350": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer---Java-Backend_R-278786": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer--Architect-_R-292058": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer--Connex-_R-295709": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-211836": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-274912": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-280781": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-288449": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-292040": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-293572": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-293851-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-294263": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-294383": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Software-Release-Manager_R-289583": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Manager--Account-Management_R-293575": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Manager--Accounting---PM_R-277330": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Manager--Accounting_R-296680": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Manager--Business-Administration_R-292708-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Manager--Data-Scientist_R-284573": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Manager--Risk-Management_R-288513": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Manager--Software-Engineering--Golang--gRPC--R-276612_R-295933": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Manager--Tax_R-291348": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Manager-Technology-Risk-Management_R-289181": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Middleware-Architect_R-295662": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Observability-Architect_R-296762": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Principal--Enterprise-Operations_R-288887": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Principal-AI-Engineer_R-293551-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Principal-Applied-AI-App-Engineer_R-282020": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Principal-Software-Engineer---Applications-Architect_R-292945": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Principal-Software-Engineer---Java-Architect--Microservices--Cloud--Springboot_R-274015": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-AI-Product-Ops_R-291924-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Accountant-1_R-292055": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Accountant-1_R-292419": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Accountant-2_R-292512": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Analyst--Financial-Planning---Analysis---Automation_R-294115-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Analyst--Financial-Planning---Analysis_R-293224-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Analyst_R-289206": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Business-Analysis_R-291870": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Data-Scientist--AI--ML--Pyspark--SQL-_R-293981": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Data-Scientist--AI--ML--Pyspark--SQL-_R-293984": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Data-Scientist_R-293061": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Motion-Designer--Associate-Managing-Consultant-_R-294070": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Platform-Engineer_R-292176": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Principal--AI-Platform-Engineering_R-296878": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Software-Engineer---Java-Full-Stack-React-Angular_R-294357": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Software-Engineer--Database-Developer-_R-289596": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Software-Engineer--Mainframe-Developer-_R-262303": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Software-Engineer-2_R-292981-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Software-Engineer_R-211837": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Software-Engineer_R-274374": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Software-Engineer_R-294358": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Specialist---Global-Product-Management---Data-Analytics-and-Agentic-AI_R-288650": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Specialist--HR-Services_R-286197": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Specialist--Strategy-Pricing---Interchange_R-292842": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Specialist-Product-Manager_R-290092": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Technical-Program-Manager_R-294376": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Software-Engineer--Database-Developer-_R-294983": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Software-Engineer-II--Mainframe-Developer-_R-274163": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Software-Engineer-II_R-208485": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Solution-Architect--Vmware--Platform-Engg--Network-Security-_R-282720": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Specialist--Implementation_R-292848": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Specialist-Product-Manager_R-290356": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Technical-Program-Manager-II_R-294375": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Vice-President--Product-Development--Switching-as-a-Service_R-286463-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Vice-President--Product-Management-Technical_R-295533": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Wintel-Senior-Engineer_R-296406": "2026-12-21",
   "wd:ms/External:AI-Concierge--Platforms--Associate--Wealth-Management_PT-JR047645-1": "2026-12-20",
   "wd:ms/External:Advanced-Analytics--AA-I--and-Innovation--Associate--Technical-Specialist_PT-JR045269": "2026-12-20",
   "wd:ms/External:Alternative-Product-Management--Investment-Solutions--Associate--Wealth-Management_PT-JR047472": "2026-12-20",
@@ -11849,10 +11941,13 @@
   "wd:salesforce/External_Career_Site:Service-Cloud-Readiness-Architect--Director_JR369355": "2026-12-21",
   "wd:salesforce/External_Career_Site:Service-Management---Analyst--Global-Public-Sector--Early-Talent_JR367113-1": "2026-12-21",
   "wd:salesforce/External_Career_Site:Software-Engineer--Customer-Centric-Engineering_JR368681": "2026-12-16",
+  "wd:salesforce/External_Career_Site:Software-Engineering--MTS--Backend---Infra-_JR350272": "2026-12-21",
   "wd:salesforce/External_Career_Site:Software-Engineering-AMTS--College-Grad-_JR368047-1": "2026-12-21",
   "wd:salesforce/External_Career_Site:Software-Engineering-AMTS_JR307116": "2026-12-16",
   "wd:salesforce/External_Career_Site:Software-Engineering-Architect---Digital-Marketing-Technology_JR365295": "2026-12-21",
   "wd:salesforce/External_Career_Site:Software-Engineering-LMTS_JR338174": "2026-12-18",
+  "wd:salesforce/External_Career_Site:Software-Engineering-MTS--Salesforce-Developer_JR366273": "2026-12-21",
+  "wd:salesforce/External_Career_Site:Software-Engineering-MTS_JR338172-1": "2026-12-21",
   "wd:salesforce/External_Career_Site:Software-Engineering-PMTS--Full-Stack-_JR368588-1": "2026-12-16",
   "wd:salesforce/External_Career_Site:Software-Engineering-SMTS_JR363326": "2026-12-21",
   "wd:salesforce/External_Career_Site:Software-Engineering-SMTS_JR365279": "2026-12-17",
@@ -12135,149 +12230,150 @@
   "wd:visa/Visa:Staff-ML-Engineer_REF090806W": "2026-12-20",
   "wd:visa/Visa:Staff-SW-Engineer--10-12-years--exp---Net-Core---Java---Python--RAG--MCP-_REF087081W-1": "2026-12-20",
   "wd:visa/Visa:Staff-Software-Engineer--7--years--Java--GenAI-_REF090926W": "2026-12-20",
-  "wd:walmart/WalmartExternal:Baker-and-Packager-Associate_R-231719-2": "2026-12-20",
-  "wd:walmart/WalmartExternal:Baker-and-Packager-Associate_R-232016-2": "2026-12-20",
-  "wd:walmart/WalmartExternal:Cafe-Associate_R-176700-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:Cafe-Associate_R-177246-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:DIRECTOR--CONTACT-CENTER_R-2701354": "2026-12-20",
-  "wd:walmart/WalmartExternal:DIRECTOR--SOFTWARE-ENGINEERING_R-2657061": "2026-12-20",
-  "wd:walmart/WalmartExternal:DISTINGUISHED--SOFTWARE-ENGINEER---WFS-ICC-Atlas-Platform_R-2658131": "2026-12-20",
-  "wd:walmart/WalmartExternal:DISTINGUISHED--SOFTWARE-ENGINEER_R-2434465-4": "2026-12-20",
-  "wd:walmart/WalmartExternal:DISTINGUISHED--SOFTWARE-ENGINEER_R-2656059": "2026-12-20",
-  "wd:walmart/WalmartExternal:DISTINGUISHED--SOFTWARE-ENGINEER_R-2657165-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:DISTINGUISHED--SOFTWARE-ENGINEER_R-2669661": "2026-12-20",
-  "wd:walmart/WalmartExternal:Director--Software-Engineering_R-2652451-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:Distinguished--Machine-Learning-Engineer_R-2698758": "2026-12-20",
-  "wd:walmart/WalmartExternal:Distinguished--Software-Engineer_R-2676662-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:Freezer--Cooler-and-Deli-Stocker-Associate_R-177444-2": "2026-12-20",
-  "wd:walmart/WalmartExternal:Freezer--Cooler-and-Deli-Stocker-Associate_R-177772-2": "2026-12-20",
-  "wd:walmart/WalmartExternal:Freight-Flow-Associate-2_R-2729431": "2026-12-20",
-  "wd:walmart/WalmartExternal:Fresh-Food-Associate_R-128775-2": "2026-12-20",
-  "wd:walmart/WalmartExternal:Fresh-Food-Associate_R-129959-2": "2026-12-20",
-  "wd:walmart/WalmartExternal:Independent-Optometrist---Walmart_R-2718080": "2026-12-20",
-  "wd:walmart/WalmartExternal:Intrusion-Analyst-III_R-2632756": "2026-12-20",
-  "wd:walmart/WalmartExternal:MANAGER--FINANCE_R-2720633": "2026-12-20",
-  "wd:walmart/WalmartExternal:MANAGER--SECURITY_R-2615952": "2026-12-20",
-  "wd:walmart/WalmartExternal:MANAGER--SECURITY_R-2617462": "2026-12-20",
-  "wd:walmart/WalmartExternal:MANAGER--SECURITY_R-2617464": "2026-12-20",
-  "wd:walmart/WalmartExternal:MANAGER--SECURITY_R-2617465": "2026-12-20",
-  "wd:walmart/WalmartExternal:Maintenance-Associate_R-128776-2": "2026-12-20",
-  "wd:walmart/WalmartExternal:Maintenance-Associate_R-129960-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:Member-Assist-Cart-Attendant_R-176699-2": "2026-12-20",
-  "wd:walmart/WalmartExternal:Member-Assist-Cart-Attendant_R-177773-2": "2026-12-20",
-  "wd:walmart/WalmartExternal:Merchandise-and-Stocking-Associate_R-128777-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:Merchandise-and-Stocking-Associate_R-129961": "2026-12-20",
-  "wd:walmart/WalmartExternal:Merchandising-Lead_R-2680651": "2026-12-20",
-  "wd:walmart/WalmartExternal:Operations-Manager_R-2739830-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:PRINCIPAL--DATA-ENGINEER_R-2657130": "2026-12-20",
-  "wd:walmart/WalmartExternal:PRINCIPAL--DATA-SCIENTIST_R-2656082": "2026-12-20",
-  "wd:walmart/WalmartExternal:PRINCIPAL--DATA-SCIENTIST_R-2664363": "2026-12-20",
-  "wd:walmart/WalmartExternal:PRINCIPAL--SOFTWARE-ENGINEER_R-2655418-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:PRINCIPAL--SOFTWARE-ENGINEER_R-2656792": "2026-12-20",
-  "wd:walmart/WalmartExternal:PRINCIPAL--SOFTWARE-ENGINEER_R-2657092": "2026-12-20",
-  "wd:walmart/WalmartExternal:PRINCIPAL--SOFTWARE-ENGINEER_R-2686758": "2026-12-20",
-  "wd:walmart/WalmartExternal:PRINCIPAL--SOFTWARE-ENGINEER_R-2693742": "2026-12-20",
-  "wd:walmart/WalmartExternal:PRINCIPAL--SOFTWARE-ENGINEER_R-2697284": "2026-12-20",
-  "wd:walmart/WalmartExternal:Pharmacy-Pre-Grad-Intern---WM_R-2601066": "2026-12-20",
-  "wd:walmart/WalmartExternal:Pharmacy-Pre-Grad-Intern---WM_R-2601074-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:Pharmacy-Pre-Grad-Intern---WM_R-2601079-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:Pharmacy-Tech-Certified-Sam-s_R-2654915": "2026-12-20",
-  "wd:walmart/WalmartExternal:Pharmacy-Tech-Sam-s_R-2725011": "2026-12-20",
-  "wd:walmart/WalmartExternal:Prepared-Meals-and-Rotisserie-Chicken-Associate_R-230515-2": "2026-12-20",
-  "wd:walmart/WalmartExternal:Prepared-Meals-and-Rotisserie-Chicken-Associate_R-230810-2": "2026-12-20",
-  "wd:walmart/WalmartExternal:Principal--Data-Engineer_R-2663493": "2026-12-20",
-  "wd:walmart/WalmartExternal:Principal--Software-Engineer_R-2631395-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:Principal--Software-Engineer_R-2658099": "2026-12-20",
-  "wd:walmart/WalmartExternal:Principal--Software-Engineer_R-2697239": "2026-12-20",
-  "wd:walmart/WalmartExternal:Principal--Software-Engineer_R-2697241": "2026-12-20",
-  "wd:walmart/WalmartExternal:Principal--Software-Engineer_R-2697242": "2026-12-20",
-  "wd:walmart/WalmartExternal:Produce-Associate_R-231114-2": "2026-12-20",
-  "wd:walmart/WalmartExternal:Produce-Associate_R-231412-2": "2026-12-20",
-  "wd:walmart/WalmartExternal:RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2387318": "2026-12-20",
-  "wd:walmart/WalmartExternal:RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2523485": "2026-12-20",
-  "wd:walmart/WalmartExternal:RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2704118": "2026-12-20",
-  "wd:walmart/WalmartExternal:SENIOR--DATA-ENGINEER_R-2668776": "2026-12-20",
+  "wd:walmart/WalmartExternal:Baker-and-Packager-Associate_R-231719-2": "2026-12-21",
+  "wd:walmart/WalmartExternal:Baker-and-Packager-Associate_R-232016-2": "2026-12-21",
+  "wd:walmart/WalmartExternal:Cafe-Associate_R-176700-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:Cafe-Associate_R-177246-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:DIRECTOR--CONTACT-CENTER_R-2701354": "2026-12-21",
+  "wd:walmart/WalmartExternal:DIRECTOR--SOFTWARE-ENGINEERING_R-2657061": "2026-12-21",
+  "wd:walmart/WalmartExternal:DISTINGUISHED--SOFTWARE-ENGINEER---WFS-ICC-Atlas-Platform_R-2658131": "2026-12-21",
+  "wd:walmart/WalmartExternal:DISTINGUISHED--SOFTWARE-ENGINEER_R-2434465-4": "2026-12-21",
+  "wd:walmart/WalmartExternal:DISTINGUISHED--SOFTWARE-ENGINEER_R-2656059": "2026-12-21",
+  "wd:walmart/WalmartExternal:DISTINGUISHED--SOFTWARE-ENGINEER_R-2657165-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:DISTINGUISHED--SOFTWARE-ENGINEER_R-2669661": "2026-12-21",
+  "wd:walmart/WalmartExternal:Director--Software-Engineering_R-2652451-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:Distinguished--Machine-Learning-Engineer_R-2698758": "2026-12-21",
+  "wd:walmart/WalmartExternal:Distinguished--Software-Engineer_R-2676662-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:Freezer--Cooler-and-Deli-Stocker-Associate_R-177444-2": "2026-12-21",
+  "wd:walmart/WalmartExternal:Freezer--Cooler-and-Deli-Stocker-Associate_R-177772-2": "2026-12-21",
+  "wd:walmart/WalmartExternal:Freight-Flow-Associate-2_R-2729431": "2026-12-21",
+  "wd:walmart/WalmartExternal:Fresh-Food-Associate_R-128775-2": "2026-12-21",
+  "wd:walmart/WalmartExternal:Fresh-Food-Associate_R-129959-2": "2026-12-21",
+  "wd:walmart/WalmartExternal:Independent-Optometrist---Walmart_R-2718080": "2026-12-21",
+  "wd:walmart/WalmartExternal:Intrusion-Analyst-III_R-2632756": "2026-12-21",
+  "wd:walmart/WalmartExternal:MANAGER--FINANCE_R-2720633": "2026-12-21",
+  "wd:walmart/WalmartExternal:MANAGER--SECURITY_R-2615952": "2026-12-21",
+  "wd:walmart/WalmartExternal:MANAGER--SECURITY_R-2617462": "2026-12-21",
+  "wd:walmart/WalmartExternal:MANAGER--SECURITY_R-2617464": "2026-12-21",
+  "wd:walmart/WalmartExternal:MANAGER--SECURITY_R-2617465": "2026-12-21",
+  "wd:walmart/WalmartExternal:Maintenance-Associate_R-128776-2": "2026-12-21",
+  "wd:walmart/WalmartExternal:Maintenance-Associate_R-129960-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:Member-Assist-Cart-Attendant_R-176699-2": "2026-12-21",
+  "wd:walmart/WalmartExternal:Member-Assist-Cart-Attendant_R-177773-2": "2026-12-21",
+  "wd:walmart/WalmartExternal:Merchandise-and-Stocking-Associate_R-128777-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:Merchandise-and-Stocking-Associate_R-129961": "2026-12-21",
+  "wd:walmart/WalmartExternal:Merchandising-Lead_R-2680651": "2026-12-21",
+  "wd:walmart/WalmartExternal:Operations-Manager_R-2739830-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:PRINCIPAL--DATA-ENGINEER_R-2657130": "2026-12-21",
+  "wd:walmart/WalmartExternal:PRINCIPAL--DATA-SCIENTIST_R-2656082": "2026-12-21",
+  "wd:walmart/WalmartExternal:PRINCIPAL--DATA-SCIENTIST_R-2664363": "2026-12-21",
+  "wd:walmart/WalmartExternal:PRINCIPAL--SOFTWARE-ENGINEER_R-2655418-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:PRINCIPAL--SOFTWARE-ENGINEER_R-2656792": "2026-12-21",
+  "wd:walmart/WalmartExternal:PRINCIPAL--SOFTWARE-ENGINEER_R-2657092": "2026-12-21",
+  "wd:walmart/WalmartExternal:PRINCIPAL--SOFTWARE-ENGINEER_R-2686758": "2026-12-21",
+  "wd:walmart/WalmartExternal:PRINCIPAL--SOFTWARE-ENGINEER_R-2693742": "2026-12-21",
+  "wd:walmart/WalmartExternal:PRINCIPAL--SOFTWARE-ENGINEER_R-2697284": "2026-12-21",
+  "wd:walmart/WalmartExternal:Pharmacy-Pre-Grad-Intern---WM_R-2601066": "2026-12-21",
+  "wd:walmart/WalmartExternal:Pharmacy-Pre-Grad-Intern---WM_R-2601074-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:Pharmacy-Pre-Grad-Intern---WM_R-2601079-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:Pharmacy-Tech-Certified-Sam-s_R-2654915": "2026-12-21",
+  "wd:walmart/WalmartExternal:Pharmacy-Tech-Sam-s_R-2725011": "2026-12-21",
+  "wd:walmart/WalmartExternal:Prepared-Meals-and-Rotisserie-Chicken-Associate_R-230515-2": "2026-12-21",
+  "wd:walmart/WalmartExternal:Prepared-Meals-and-Rotisserie-Chicken-Associate_R-230810-2": "2026-12-21",
+  "wd:walmart/WalmartExternal:Principal--Data-Engineer_R-2663493": "2026-12-21",
+  "wd:walmart/WalmartExternal:Principal--Software-Engineer_R-2631395-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:Principal--Software-Engineer_R-2658099": "2026-12-21",
+  "wd:walmart/WalmartExternal:Principal--Software-Engineer_R-2697239": "2026-12-21",
+  "wd:walmart/WalmartExternal:Principal--Software-Engineer_R-2697241": "2026-12-21",
+  "wd:walmart/WalmartExternal:Principal--Software-Engineer_R-2697242": "2026-12-21",
+  "wd:walmart/WalmartExternal:Produce-Associate_R-231114-2": "2026-12-21",
+  "wd:walmart/WalmartExternal:Produce-Associate_R-231412-2": "2026-12-21",
+  "wd:walmart/WalmartExternal:RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2387318": "2026-12-21",
+  "wd:walmart/WalmartExternal:RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2523485": "2026-12-21",
+  "wd:walmart/WalmartExternal:RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2704118": "2026-12-21",
+  "wd:walmart/WalmartExternal:SENIOR--DATA-ENGINEER_R-2668776": "2026-12-21",
   "wd:walmart/WalmartExternal:SENIOR--DATA-ENGINEER_R-2729259": "2026-12-19",
-  "wd:walmart/WalmartExternal:SENIOR--SOFTWARE-ENGINEER--Spark--Hive--BigQuery--Python-_R-2699088": "2026-12-20",
-  "wd:walmart/WalmartExternal:SENIOR--SOFTWARE-ENGINEER_R-2694949": "2026-12-20",
+  "wd:walmart/WalmartExternal:SENIOR--SOFTWARE-ENGINEER--Spark--Hive--BigQuery--Python-_R-2699088": "2026-12-21",
+  "wd:walmart/WalmartExternal:SENIOR--SOFTWARE-ENGINEER_R-2694949": "2026-12-21",
   "wd:walmart/WalmartExternal:SENIOR--SOFTWARE-ENGINEER_R-2698709-1": "2026-12-17",
-  "wd:walmart/WalmartExternal:SENIOR--SOFTWARE-ENGINEER_R-2699042": "2026-12-20",
+  "wd:walmart/WalmartExternal:SENIOR--SOFTWARE-ENGINEER_R-2699042": "2026-12-21",
   "wd:walmart/WalmartExternal:SENIOR--SOFTWARE-ENGINEER_R-2711112": "2026-12-19",
-  "wd:walmart/WalmartExternal:SENIOR-MANAGER--DATA-ENGINEERING_R-2629869": "2026-12-20",
-  "wd:walmart/WalmartExternal:SENIOR-MANAGER--DATA-SCIENCE_R-2688549": "2026-12-20",
-  "wd:walmart/WalmartExternal:SENIOR-MANAGER--LEGAL_R-2632748": "2026-12-20",
-  "wd:walmart/WalmartExternal:SENIOR-MANAGER--SOFTWARE-ENGINEERING_R-2634364": "2026-12-20",
-  "wd:walmart/WalmartExternal:SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2523484": "2026-12-20",
-  "wd:walmart/WalmartExternal:SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2704088": "2026-12-20",
+  "wd:walmart/WalmartExternal:SENIOR--SOFTWARE-ENGINEER_R-2719554": "2026-12-21",
+  "wd:walmart/WalmartExternal:SENIOR-MANAGER--DATA-ENGINEERING_R-2629869": "2026-12-21",
+  "wd:walmart/WalmartExternal:SENIOR-MANAGER--DATA-SCIENCE_R-2688549": "2026-12-21",
+  "wd:walmart/WalmartExternal:SENIOR-MANAGER--LEGAL_R-2632748": "2026-12-21",
+  "wd:walmart/WalmartExternal:SENIOR-MANAGER--SOFTWARE-ENGINEERING_R-2634364": "2026-12-21",
+  "wd:walmart/WalmartExternal:SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2523484": "2026-12-21",
+  "wd:walmart/WalmartExternal:SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2704088": "2026-12-21",
   "wd:walmart/WalmartExternal:SOFTWARE-ENGINEER-III--iOS-Engineer-_R-2604865": "2026-12-20",
   "wd:walmart/WalmartExternal:SOFTWARE-ENGINEER-III_R-2692575": "2026-12-19",
-  "wd:walmart/WalmartExternal:STAFF--APPLICATION-SECURITY-ENGINEER_R-2685563": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--DATA-ENGINEER_R-2662248": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--DATA-ENGINEER_R-2690211": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--DATA-ENGINEER_R-2694950": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--DATA-SCIENTIST_R-2713980": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--PRODUCT-MANAGER_R-2680131": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER---Full-Stack_R-2660505": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER--Fullstack-_R-2675777": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2550498": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2569444": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2628247": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2632796": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2656777": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2668080": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2668084-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2670807": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2670812": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2670843": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2679152": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2679217": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2679224": "2026-12-20",
+  "wd:walmart/WalmartExternal:STAFF--APPLICATION-SECURITY-ENGINEER_R-2685563": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--DATA-ENGINEER_R-2662248": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--DATA-ENGINEER_R-2690211": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--DATA-ENGINEER_R-2694950": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--DATA-SCIENTIST_R-2713980": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--PRODUCT-MANAGER_R-2680131": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER---Full-Stack_R-2660505": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER--Fullstack-_R-2675777": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2550498": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2569444": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2628247": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2632796": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2656777": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2668080": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2668084-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2670807": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2670812": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2670843": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2679152": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2679217": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2679224": "2026-12-21",
   "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2682694": "2026-12-17",
   "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2686771": "2026-12-16",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2691727": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2694951": "2026-12-20",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2691727": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2694951": "2026-12-21",
   "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2696013": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2696161": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2697713": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2698634": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2698704": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2700258": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2707446": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2714058": "2026-12-20",
-  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2719577": "2026-12-20",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2696161": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2697713": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2698634": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2698704": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2700258": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2707446": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2714058": "2026-12-21",
+  "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2719577": "2026-12-21",
   "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2724901-1": "2026-12-19",
   "wd:walmart/WalmartExternal:STAFF--SOFTWARE-ENGINEER_R-2724909": "2026-12-19",
-  "wd:walmart/WalmartExternal:STAFF--TECHNICAL-PROGRAM-MANAGER_R-2625851": "2026-12-20",
-  "wd:walmart/WalmartExternal:SYSTEMS-ADMINISTRATOR--TECHNOLOGY-SERVICES_R-2694458": "2026-12-20",
-  "wd:walmart/WalmartExternal:SYSTEMS-AND-INFRASTRUCTURE-ENGINEER-III--INFORMATION-SECURITY_R-2690210": "2026-12-20",
+  "wd:walmart/WalmartExternal:STAFF--TECHNICAL-PROGRAM-MANAGER_R-2625851": "2026-12-21",
+  "wd:walmart/WalmartExternal:SYSTEMS-ADMINISTRATOR--TECHNOLOGY-SERVICES_R-2694458": "2026-12-21",
+  "wd:walmart/WalmartExternal:SYSTEMS-AND-INFRASTRUCTURE-ENGINEER-III--INFORMATION-SECURITY_R-2690210": "2026-12-21",
   "wd:walmart/WalmartExternal:Senior--Data-Scientist_R-2698722": "2026-12-20",
-  "wd:walmart/WalmartExternal:Senior--Software-Engineer---Java-Fullstack_R-2096752": "2026-12-20",
-  "wd:walmart/WalmartExternal:Senior--Software-Engineer_R-2663393-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:Senior--Software-Engineer_R-2663441-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:Senior--Software-Engineer_R-2697285": "2026-12-20",
+  "wd:walmart/WalmartExternal:Senior--Software-Engineer---Java-Fullstack_R-2096752": "2026-12-21",
+  "wd:walmart/WalmartExternal:Senior--Software-Engineer_R-2663393-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:Senior--Software-Engineer_R-2663441-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:Senior--Software-Engineer_R-2697285": "2026-12-21",
   "wd:walmart/WalmartExternal:Senior--Software-Engineer_R-2712667": "2026-12-17",
   "wd:walmart/WalmartExternal:Senior--Software-Engineer_R-2731665": "2026-12-19",
-  "wd:walmart/WalmartExternal:Senior-Analyst--Administrative-Support_R-2578022": "2026-12-20",
-  "wd:walmart/WalmartExternal:Senior-Intrusion-Analyst_R-2705250": "2026-12-20",
-  "wd:walmart/WalmartExternal:Senior-Manager--Software-Engineering_R-2680072": "2026-12-20",
-  "wd:walmart/WalmartExternal:Senior-Manager--Software-Engineering_R-2697677": "2026-12-20",
-  "wd:walmart/WalmartExternal:Senior-Resolution-Coordinator--Contact-Center_R-2352807": "2026-12-20",
-  "wd:walmart/WalmartExternal:Senior-Software-Engineer---Java-Backend_R-2133488": "2026-12-20",
-  "wd:walmart/WalmartExternal:Senior-Software-Engineer---Java_R-1642453": "2026-12-20",
-  "wd:walmart/WalmartExternal:Software-Engineer---III---Java_R-1671744": "2026-12-20",
-  "wd:walmart/WalmartExternal:Software-Engineer-III---Java-Full-Stack_R-2096751": "2026-12-20",
-  "wd:walmart/WalmartExternal:Software-Engineer-III--BigData-_R-2639895": "2026-12-20",
-  "wd:walmart/WalmartExternal:Software-Engineer-III_R-2653928-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:Staff--Data-Engineer_R-2697219": "2026-12-20",
-  "wd:walmart/WalmartExternal:Staff--Data-Scientist---AI-Agent-Platform_R-2696006": "2026-12-20",
+  "wd:walmart/WalmartExternal:Senior-Analyst--Administrative-Support_R-2578022": "2026-12-21",
+  "wd:walmart/WalmartExternal:Senior-Intrusion-Analyst_R-2705250": "2026-12-21",
+  "wd:walmart/WalmartExternal:Senior-Manager--Software-Engineering_R-2680072": "2026-12-21",
+  "wd:walmart/WalmartExternal:Senior-Manager--Software-Engineering_R-2697677": "2026-12-21",
+  "wd:walmart/WalmartExternal:Senior-Resolution-Coordinator--Contact-Center_R-2352807": "2026-12-21",
+  "wd:walmart/WalmartExternal:Senior-Software-Engineer---Java-Backend_R-2133488": "2026-12-21",
+  "wd:walmart/WalmartExternal:Senior-Software-Engineer---Java_R-1642453": "2026-12-21",
+  "wd:walmart/WalmartExternal:Software-Engineer---III---Java_R-1671744": "2026-12-21",
+  "wd:walmart/WalmartExternal:Software-Engineer-III---Java-Full-Stack_R-2096751": "2026-12-21",
+  "wd:walmart/WalmartExternal:Software-Engineer-III--BigData-_R-2639895": "2026-12-21",
+  "wd:walmart/WalmartExternal:Software-Engineer-III_R-2653928-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:Staff--Data-Engineer_R-2697219": "2026-12-21",
+  "wd:walmart/WalmartExternal:Staff--Data-Scientist---AI-Agent-Platform_R-2696006": "2026-12-21",
   "wd:walmart/WalmartExternal:Staff--Machine-Learning-Engineer_R-2727716": "2026-12-19",
-  "wd:walmart/WalmartExternal:Staff--Product-Manager_R-2660500-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:Staff--Software-Engineer---BE_R-2564293": "2026-12-20",
-  "wd:walmart/WalmartExternal:Staff--Software-Engineer_R-2656841": "2026-12-20",
-  "wd:walmart/WalmartExternal:Staff--Software-Engineer_R-2680094": "2026-12-20",
-  "wd:walmart/WalmartExternal:Staff--Software-Engineer_R-2688571": "2026-12-20",
-  "wd:walmart/WalmartExternal:Staff--Software-Engineer_R-2697257": "2026-12-20",
-  "wd:walmart/WalmartExternal:Staff--Software-Engineer_R-2697259": "2026-12-20",
+  "wd:walmart/WalmartExternal:Staff--Product-Manager_R-2660500-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:Staff--Software-Engineer---BE_R-2564293": "2026-12-21",
+  "wd:walmart/WalmartExternal:Staff--Software-Engineer_R-2656841": "2026-12-21",
+  "wd:walmart/WalmartExternal:Staff--Software-Engineer_R-2680094": "2026-12-21",
+  "wd:walmart/WalmartExternal:Staff--Software-Engineer_R-2688571": "2026-12-21",
+  "wd:walmart/WalmartExternal:Staff--Software-Engineer_R-2697257": "2026-12-21",
+  "wd:walmart/WalmartExternal:Staff--Software-Engineer_R-2697259": "2026-12-21",
   "wd:walmart/WalmartExternal:Staff--Software-Engineer_R-2697278": "2026-12-16",
   "wd:walmart/WalmartExternal:Staff--Software-Engineer_R-2701331": "2026-12-19",
   "wd:walmart/WalmartExternal:Staff--Software-Engineer_R-2701334-1": "2026-12-19",
@@ -12287,77 +12383,77 @@
   "wd:walmart/WalmartExternal:Staff--Software-Engineer_R-2731650": "2026-12-19",
   "wd:walmart/WalmartExternal:Staff--Software-Engineer_R-2731656": "2026-12-19",
   "wd:walmart/WalmartExternal:Staff--Software-engineer_R-2720617": "2026-12-19",
-  "wd:walmart/WalmartExternal:Staff-Pharmacist--hourly-_R-2738355-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:Staff-Pharmacist_R-2715558": "2026-12-20",
-  "wd:walmart/WalmartExternal:Staff-Pharmacist_R-2738361-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:Staff-Software-Engineer---Backend_R-2444083": "2026-12-20",
-  "wd:walmart/WalmartExternal:Staff-Software-Engineer_R-1899086": "2026-12-20",
-  "wd:walmart/WalmartExternal:Systems-and-Infrastructure-Engineer-III_R-2706376": "2026-12-20",
-  "wd:walmart/WalmartExternal:Systems-and-Infrastructure-Engineer-III_R-2706380": "2026-12-20",
-  "wd:walmart/WalmartExternal:Team-Leader--Contact-Center_R-2720649": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--DISTINGUISHED--SOFTWARE-ENGINEER_R-2594766-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--DISTINGUISHED--SOFTWARE-ENGINEER_R-2653891": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--DISTINGUISHED--SOFTWARE-ENGINEER_R-2719420-1": "2026-12-20",
+  "wd:walmart/WalmartExternal:Staff-Pharmacist--hourly-_R-2738355-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:Staff-Pharmacist_R-2715558": "2026-12-21",
+  "wd:walmart/WalmartExternal:Staff-Pharmacist_R-2738361-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:Staff-Software-Engineer---Backend_R-2444083": "2026-12-21",
+  "wd:walmart/WalmartExternal:Staff-Software-Engineer_R-1899086": "2026-12-21",
+  "wd:walmart/WalmartExternal:Systems-and-Infrastructure-Engineer-III_R-2706376": "2026-12-21",
+  "wd:walmart/WalmartExternal:Systems-and-Infrastructure-Engineer-III_R-2706380": "2026-12-21",
+  "wd:walmart/WalmartExternal:Team-Leader--Contact-Center_R-2720649": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--DISTINGUISHED--SOFTWARE-ENGINEER_R-2594766-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--DISTINGUISHED--SOFTWARE-ENGINEER_R-2653891": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--DISTINGUISHED--SOFTWARE-ENGINEER_R-2719420-1": "2026-12-21",
   "wd:walmart/WalmartExternal:XMLNAME--IND--Director--Software-Engineering_R-2708585": "2026-12-17",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--Manager--Administrative-Support_R-2606240": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2370470": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2632784": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2650514": "2026-12-20",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--Manager--Administrative-Support_R-2606240": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2370470": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2632784": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2650514": "2026-12-21",
   "wd:walmart/WalmartExternal:XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2677809": "2026-12-17",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2700012": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--Principal--Software-Engineer_R-2663144": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2515742": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2636013": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2707494": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--SENIOR-MANAGER--SOFTWARE-ENGINEERING_R-2623188": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--SENIOR-MANAGER--SOFTWARE-ENGINEERING_R-2690254": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--SENIOR-MANAGER--SOFTWARE-ENGINEERING_R-2701348": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--DATA-ENGINEER_R-2688971-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--DATA-ENGINEER_R-2690219": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER-SAP-ABAP-_R-2676213-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2370464": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2408449": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2558008": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2597765": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2611442": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2623189": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2629806": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2632795": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2646910": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2647632": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2656781": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2656784": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2658118": "2026-12-20",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2700012": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--Principal--Software-Engineer_R-2663144": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2515742": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2636013": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2707494": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--SENIOR-MANAGER--SOFTWARE-ENGINEERING_R-2623188": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--SENIOR-MANAGER--SOFTWARE-ENGINEERING_R-2690254": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--SENIOR-MANAGER--SOFTWARE-ENGINEERING_R-2701348": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--DATA-ENGINEER_R-2688971-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--DATA-ENGINEER_R-2690219": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER-SAP-ABAP-_R-2676213-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2370464": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2408449": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2558008": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2597765": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2611442": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2623189": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2629806": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2632795": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2646910": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2647632": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2656781": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2656784": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2658118": "2026-12-21",
   "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2677806": "2026-12-17",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2711086": "2026-12-19",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2711086": "2026-12-21",
   "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2711187": "2026-12-19",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2725924": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--Software-Engineer-III_R-2542979": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--Software-Engineer-II_R-2533616": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--TEAM-LEADER--CONTACT-CENTER_R-2711108": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND--Technology-Services-Engineer-III_R-2693886": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--IND-STAFF--SOFTWARE-ENGINEER_R-2707443-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Co-Manager_R-2732525-2": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Digital-Coach_R-2723289-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Freight-Flow-Associate_R-2713545-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Freight-Flow-Associate_R-2738509": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--GM-Coach_R-2703868-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Member-Specialist_R-2697502": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Member-Specialist_R-2722137": "2026-12-20",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2725924": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--Software-Engineer-III_R-2542979": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--Software-Engineer-II_R-2533616": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--TEAM-LEADER--CONTACT-CENTER_R-2711108": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND--Technology-Services-Engineer-III_R-2693886": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--IND-STAFF--SOFTWARE-ENGINEER_R-2707443-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Co-Manager_R-2732525-2": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Digital-Coach_R-2723289-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Freight-Flow-Associate_R-2713545-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Freight-Flow-Associate_R-2738509": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--GM-Coach_R-2703868-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Member-Specialist_R-2697502": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Member-Specialist_R-2722137": "2026-12-21",
   "wd:walmart/WalmartExternal:XMLNAME--USA--Operations-Manager--Non-Complex-_R-2715429-1": "2026-12-17",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Personal-Shopper---Sam-s_R-2693348": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Personal-Shopper---Sam-s_R-2704467": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Realty-Project-Coach_R-2642458": "2026-12-20",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Personal-Shopper---Sam-s_R-2693348": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Personal-Shopper---Sam-s_R-2704467": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Realty-Project-Coach_R-2642458": "2026-12-21",
   "wd:walmart/WalmartExternal:XMLNAME--USA--Realty-Project-Coach_R-2716332": "2026-12-17",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Senior-Meat-Cutter_R-2738492": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Senior-Technician--Facility-Services--HVAC-Refrigeration_R-2702252-1": "2026-12-20",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Senior-Meat-Cutter_R-2738492": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Senior-Technician--Facility-Services--HVAC-Refrigeration_R-2702252-1": "2026-12-21",
   "wd:walmart/WalmartExternal:XMLNAME--USA--Technician--Facility-Services--HVAC-Refrigeration_R-2702202": "2026-12-16",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Technician--Facility-Services-General-Maintenance_R-2702261-1": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Technician--Facility-Services-General-Maintenance_R-2721197": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Tire---Battery-Technician---Automotive_R-2626106": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Tire---Battery-Technician---Automotive_R-2721791": "2026-12-20",
-  "wd:walmart/WalmartExternal:XMLNAME--USA--Tire-and-Battery-Service-Advisor_R-2721067": "2026-12-20",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Technician--Facility-Services-General-Maintenance_R-2702261-1": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Technician--Facility-Services-General-Maintenance_R-2721197": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Tire---Battery-Technician---Automotive_R-2626106": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Tire---Battery-Technician---Automotive_R-2721791": "2026-12-21",
+  "wd:walmart/WalmartExternal:XMLNAME--USA--Tire-and-Battery-Service-Advisor_R-2721067": "2026-12-21",
   "wd:workday/Workday:Adaptive-Planning-Consultant---Workday-Success-Plans_JR-0109485": "2026-12-20",
   "wd:workday/Workday:Adaptive-Planning-Sales-Specialist_JR-0111950-1": "2026-12-20",
   "wd:workday/Workday:Distinguished-Enterprise-Technology-Architect_JR-0111115-2": "2026-12-20",
@@ -12399,20 +12495,20 @@
    "initialized": true
   },
   "as:haptik": {
-   "fails": 24
+   "fails": 25
   },
   "as:harvey": {
    "fails": 0,
    "initialized": true
   },
   "as:hyperface": {
-   "fails": 24
+   "fails": 25
   },
   "as:karza": {
-   "fails": 24
+   "fails": 25
   },
   "as:krutrim": {
-   "fails": 24
+   "fails": 25
   },
   "as:linear": {
    "fails": 0,
@@ -12451,14 +12547,14 @@
    "initialized": true
   },
   "as:tartanhq": {
-   "fails": 24
+   "fails": 25
   },
   "as:vercel": {
    "fails": 0,
    "initialized": true
   },
   "gh:acko": {
-   "fails": 24
+   "fails": 25
   },
   "gh:affirm": {
    "fails": 0,
@@ -12477,16 +12573,16 @@
    "initialized": true
   },
   "gh:browserstack": {
-   "fails": 24
+   "fails": 25
   },
   "gh:cashfree": {
-   "fails": 24
+   "fails": 25
   },
   "gh:chargebee": {
-   "fails": 24
+   "fails": 25
   },
   "gh:cleartax": {
-   "fails": 24
+   "fails": 25
   },
   "gh:cleoindia": {
    "fails": 0,
@@ -12501,13 +12597,13 @@
    "initialized": true
   },
   "gh:coindcx": {
-   "fails": 24
+   "fails": 25
   },
   "gh:coinswitch": {
-   "fails": 24
+   "fails": 25
   },
   "gh:confluent": {
-   "fails": 24
+   "fails": 25
   },
   "gh:coupang": {
    "fails": 0,
@@ -12518,7 +12614,7 @@
    "initialized": true
   },
   "gh:darwinbox": {
-   "fails": 24
+   "fails": 25
   },
   "gh:databricks": {
    "fails": 0,
@@ -12529,13 +12625,13 @@
    "initialized": true
   },
   "gh:decentro": {
-   "fails": 24
+   "fails": 25
   },
   "gh:dhan": {
-   "fails": 24
+   "fails": 25
   },
   "gh:docusign": {
-   "fails": 24
+   "fails": 25
   },
   "gh:druva": {
    "fails": 0,
@@ -12546,7 +12642,7 @@
    "initialized": true
   },
   "gh:epifi": {
-   "fails": 24
+   "fails": 25
   },
   "gh:ethoslife": {
    "fails": 0,
@@ -12557,7 +12653,7 @@
    "initialized": true
   },
   "gh:finbox": {
-   "fails": 24
+   "fails": 25
   },
   "gh:gitlab": {
    "fails": 0,
@@ -12568,47 +12664,47 @@
    "initialized": true
   },
   "gh:gupshup": {
-   "fails": 24
+   "fails": 25
   },
   "gh:hasura": {
-   "fails": 24
+   "fails": 25
   },
   "gh:hyperverge": {
-   "fails": 24
+   "fails": 25
   },
   "gh:icertis": {
-   "fails": 24
+   "fails": 25
   },
   "gh:indmoney": {
-   "fails": 24
+   "fails": 25
   },
   "gh:jar": {
-   "fails": 24
+   "fails": 25
   },
   "gh:jupiter": {
-   "fails": 24
+   "fails": 25
   },
   "gh:juspay": {
-   "fails": 24
+   "fails": 25
   },
   "gh:kreditbee": {
-   "fails": 24
+   "fails": 25
   },
   "gh:leadsquared": {
-   "fails": 24
+   "fails": 25
   },
   "gh:legion": {
    "fails": 0,
    "initialized": true
   },
   "gh:lendingkart": {
-   "fails": 24
+   "fails": 25
   },
   "gh:m2pfintech": {
-   "fails": 24
+   "fails": 25
   },
   "gh:moneyview": {
-   "fails": 24
+   "fails": 25
   },
   "gh:mongodb": {
    "fails": 0,
@@ -12623,36 +12719,36 @@
    "initialized": true
   },
   "gh:okcredit": {
-   "fails": 24
+   "fails": 25
   },
   "gh:okta": {
    "fails": 0,
    "initialized": true
   },
   "gh:openfinancial": {
-   "fails": 24
+   "fails": 25
   },
   "gh:perfios": {
-   "fails": 24
+   "fails": 25
   },
   "gh:pinelabs": {
-   "fails": 24
+   "fails": 25
   },
   "gh:plaid": {
-   "fails": 24
+   "fails": 25
   },
   "gh:plumhq": {
-   "fails": 24
+   "fails": 25
   },
   "gh:postman": {
-   "fails": 24
+   "fails": 25
   },
   "gh:razorpaysoftwareprivatelimited": {
    "fails": 0,
    "initialized": true
   },
   "gh:rippling": {
-   "fails": 24
+   "fails": 25
   },
   "gh:robinhood": {
    "fails": 0,
@@ -12671,23 +12767,23 @@
    "initialized": true
   },
   "gh:setu": {
-   "fails": 24
+   "fails": 25
   },
   "gh:signzy": {
-   "fails": 24
+   "fails": 25
   },
   "gh:slice": {
    "fails": 0,
    "initialized": true
   },
   "gh:smallcase": {
-   "fails": 24
+   "fails": 25
   },
   "gh:splunk": {
-   "fails": 24
+   "fails": 25
   },
   "gh:sprinklr": {
-   "fails": 24
+   "fails": 25
   },
   "gh:stripe": {
    "fails": 0,
@@ -12698,68 +12794,68 @@
    "initialized": true
   },
   "gh:turtlemint": {
-   "fails": 24
+   "fails": 25
   },
   "gh:twilio": {
    "fails": 0,
    "initialized": true
   },
   "gh:uniphore": {
-   "fails": 24
+   "fails": 25
   },
   "gh:upstox": {
-   "fails": 24
+   "fails": 25
   },
   "gh:volopay": {
-   "fails": 24
+   "fails": 25
   },
   "gh:whatfix": {
-   "fails": 24
+   "fails": 25
   },
   "gh:yellowai": {
-   "fails": 24
+   "fails": 25
   },
   "gh:yubi": {
-   "fails": 24
+   "fails": 25
   },
   "gh:zendesk": {
-   "fails": 24
+   "fails": 25
   },
   "gh:zscaler": {
    "fails": 0,
    "initialized": true
   },
   "lv:1mg": {
-   "fails": 24
+   "fails": 25
   },
   "lv:atherenergy": {
-   "fails": 24
+   "fails": 25
   },
   "lv:blackbuck": {
-   "fails": 24
+   "fails": 25
   },
   "lv:cred": {
    "fails": 0,
    "initialized": true
   },
   "lv:curefit": {
-   "fails": 24
+   "fails": 25
   },
   "lv:dailyhunt": {
-   "fails": 24
+   "fails": 25
   },
   "lv:delhivery": {
-   "fails": 24
+   "fails": 25
   },
   "lv:fampay": {
    "fails": 0,
    "initialized": true
   },
   "lv:fareye": {
-   "fails": 24
+   "fails": 25
   },
   "lv:fourkites": {
-   "fails": 24
+   "fails": 25
   },
   "lv:greenlight": {
    "fails": 0,
@@ -12770,73 +12866,73 @@
    "initialized": true
   },
   "lv:jumbotail": {
-   "fails": 24
+   "fails": 25
   },
   "lv:khatabook": {
-   "fails": 24
+   "fails": 25
   },
   "lv:kukufm": {
-   "fails": 24
+   "fails": 25
   },
   "lv:licious": {
-   "fails": 24
+   "fails": 25
   },
   "lv:locus": {
-   "fails": 24
+   "fails": 25
   },
   "lv:medibuddy": {
-   "fails": 24
+   "fails": 25
   },
   "lv:meesho": {
    "fails": 0,
    "initialized": true
   },
   "lv:navi": {
-   "fails": 24
+   "fails": 25
   },
   "lv:ninjacart": {
-   "fails": 24
+   "fails": 25
   },
   "lv:paytm": {
    "fails": 0,
    "initialized": true
   },
   "lv:pharmeasy": {
-   "fails": 24
+   "fails": 25
   },
   "lv:porter": {
    "fails": 0,
    "initialized": true
   },
   "lv:practo": {
-   "fails": 24
+   "fails": 25
   },
   "lv:pratilipi": {
-   "fails": 24
+   "fails": 25
   },
   "lv:sharechat": {
-   "fails": 24
+   "fails": 25
   },
   "lv:shiprocket": {
-   "fails": 24
+   "fails": 25
   },
   "lv:tekion": {
-   "fails": 24
+   "fails": 25
   },
   "lv:udaan": {
-   "fails": 24
+   "fails": 25
   },
   "lv:ultrahuman": {
-   "fails": 24
+   "fails": 25
   },
   "lv:urbancompany": {
-   "fails": 24
+   "fails": 25
   },
   "lv:wakefit": {
-   "fails": 24
+   "fails": 25
   },
   "lv:zepto": {
-   "fails": 24
+   "fails": 25
   },
   "lv:zeta": {
    "fails": 0,
@@ -12908,7 +13004,7 @@
   "wd:https://adobe.wd5.myworkdayjobs.com/external_experienced": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-21T02:46:38.222414+00:00"
+   "last_try": "2026-12-21T09:50:17.302223+00:00"
   },
   "wd:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers": {
    "last_try": "2026-12-21T02:47:08.512582+00:00"
@@ -12919,28 +13015,30 @@
   "wd:https://intel.wd1.myworkdayjobs.com/External": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-20T23:45:33.755697+00:00"
+   "last_try": "2026-12-21T09:47:08.729435+00:00"
   },
   "wd:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
-   "last_try": "2026-12-21T02:45:37.633494+00:00"
+   "fails": 0,
+   "initialized": true,
+   "last_try": "2026-12-21T09:48:55.558555+00:00"
   },
   "wd:https://ms.wd5.myworkdayjobs.com/External": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-20T23:46:04.048051+00:00"
+   "last_try": "2026-12-21T09:47:47.458251+00:00"
   },
   "wd:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
-   "last_try": "2026-12-20T23:46:19.229029+00:00"
+   "last_try": "2026-12-21T09:48:02.630179+00:00"
   },
   "wd:https://paypal.wd1.myworkdayjobs.com/jobs": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-21T02:46:23.091737+00:00"
+   "last_try": "2026-12-21T09:50:02.065694+00:00"
   },
   "wd:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-21T02:45:22.497571+00:00"
+   "last_try": "2026-12-21T09:48:33.370080+00:00"
   },
   "wd:https://target.wd5.myworkdayjobs.com/targetcareers": {
    "fails": 0,
@@ -12950,17 +13048,17 @@
   "wd:https://visa.wd5.myworkdayjobs.com/Visa": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-20T23:45:48.912878+00:00"
+   "last_try": "2026-12-21T09:47:23.918682+00:00"
   },
   "wd:https://walmart.wd504.myworkdayjobs.com/WalmartExternal": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-21T02:46:07.917903+00:00"
+   "last_try": "2026-12-21T09:49:46.807908+00:00"
   },
   "wd:https://workday.wd5.myworkdayjobs.com/Workday": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-21T02:45:52.764929+00:00"
+   "last_try": "2026-12-21T09:49:10.738693+00:00"
   }
  }
 }
