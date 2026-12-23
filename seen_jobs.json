@@ -7639,7 +7639,7 @@
   "gh:okta:8258366": "2026-12-23",
   "gh:okta:8258402": "2026-12-23",
   "gh:okta:8260950": "2026-12-21",
-  "gh:okta:8260972": "2026-12-17",
+  "gh:okta:8260972": "2026-12-23",
   "gh:okta:8262963": "2026-12-23",
   "gh:okta:8264443": "2026-12-23",
   "gh:okta:8266577": "2026-12-23",
@@ -10987,6 +10987,7 @@
   "sr:BoschGroup:744000167363699": "2026-12-23",
   "sr:BoschGroup:744000167808616": "2026-12-23",
   "sr:BoschGroup:744000168172274": "2026-12-23",
+  "sr:BoschGroup:744000168678530": "2026-12-23",
   "sr:Experian:744000159050969": "2026-12-23",
   "sr:Experian:744000159115439": "2026-12-23",
   "sr:Experian:744000159302941": "2026-12-23",
@@ -11615,96 +11616,96 @@
   "wd:intel/External:Supply-Chain-Technical-Analyst_JR0289657": "2026-12-20",
   "wd:intel/External:System-and-Hardware-Enabling-Engineer_JR0288890": "2026-12-20",
   "wd:intel/External:Systems-and-Solutions-Engineer_JR0289787": "2026-12-20",
-  "wd:mastercard/CorporateCareers:Creative-Data-Strategist--Associate-Managing-Consultant--1_R-294084": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Creative-Data-Strategist--Associate-Managing-Consultant--1_R-294084": "2026-12-23",
   "wd:mastercard/CorporateCareers:Creative-Data-Strategist--Associate-Managing-Consultant--2_R-294085": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Creative-Director--Senior-Managing-Consultant-_R-292225": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Director---Agentic-AI-and-API--Product-Management-Technical_R-287016": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Director--North-American-B2B-Secular-Shift---B2C-Retail---Restaurants_R-281569": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Director--North-American-B2B-Secular-Shift---Construction---Trades_R-281568-1": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Director--North-American-B2B-Secular-Shift---Property---Casualty-Insurance_R-281567": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Director--Payments-Strategy---Execution--Consulting-Background-_R-293075": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Director--Product-Commercialization_R-296576-1": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Director--Product-Management_R-296398": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Director--Product-Management_R-296571": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Director--Software-Engineering_R-289050": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Director--Tax_R-291345": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Engineering-Manager---Software-Engineering_R-294541": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Graphic-Designer--Consultant--1_R-292223": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Job-Title-Software-Engineer-II_R-291718": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-AI-Ops-Engineer_R-292569-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Creative-Director--Senior-Managing-Consultant-_R-292225": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Director---Agentic-AI-and-API--Product-Management-Technical_R-287016": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Director--North-American-B2B-Secular-Shift---B2C-Retail---Restaurants_R-281569": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Director--North-American-B2B-Secular-Shift---Construction---Trades_R-281568-1": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Director--North-American-B2B-Secular-Shift---Property---Casualty-Insurance_R-281567": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Director--Payments-Strategy---Execution--Consulting-Background-_R-293075": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Director--Product-Commercialization_R-296576-1": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Director--Product-Management_R-296398": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Director--Product-Management_R-296571": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Director--Software-Engineering_R-289050": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Director--Tax_R-291345": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Engineering-Manager---Software-Engineering_R-294541": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Graphic-Designer--Consultant--1_R-292223": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Job-Title-Software-Engineer-II_R-291718": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-AI-Ops-Engineer_R-292569-1": "2026-12-23",
   "wd:mastercard/CorporateCareers:Lead-Business-Analyst_R-288493-1": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Data-Engineer_R-291934": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Data-Engineer_R-292041-1": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Data-Engineer_R-292042": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Data-Scientist--AI-ML--Python--Langchain--GenAI--Pyspark--SQL-_R-293966": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Data-Scientist_R-293062": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Product-Manager--AI--1_R-292456": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Product-Manager_R-292350": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Software-Engineer---Java-Backend_R-278786": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Software-Engineer--Architect-_R-292058": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Software-Engineer--Connex-_R-295709": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-211836": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-274912": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-280781": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-288449": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Data-Engineer_R-291934": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Data-Engineer_R-292041-1": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Data-Engineer_R-292042": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Data-Scientist--AI-ML--Python--Langchain--GenAI--Pyspark--SQL-_R-293966": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Data-Scientist_R-293062": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Product-Manager--AI--1_R-292456": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Product-Manager_R-292350": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer---Java-Backend_R-278786": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer--Architect-_R-292058": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer--Connex-_R-295709": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-211836": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-274912": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-280781": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-288449": "2026-12-23",
   "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-292040": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-293572": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-293851-1": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-294263": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-294383": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Lead-Software-Release-Manager_R-289583": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Manager--Account-Management_R-293575": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Manager--Accounting---PM_R-277330": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Manager--Accounting_R-296680": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Manager--Business-Administration_R-292708-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-293572": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-293851-1": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-294263": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Software-Engineer_R-294383": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Lead-Software-Release-Manager_R-289583": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Manager--Account-Management_R-293575": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Manager--Accounting---PM_R-277330": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Manager--Accounting_R-296680": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Manager--Business-Administration_R-292708-1": "2026-12-23",
   "wd:mastercard/CorporateCareers:Manager--Data-Scientist_R-284573": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Manager--Risk-Management_R-288513": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Manager--Software-Engineering--Golang--gRPC--R-276612_R-295933": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Manager--Tax_R-291348": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Manager-Technology-Risk-Management_R-289181": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Middleware-Architect_R-295662": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Observability-Architect_R-296762": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Manager--Risk-Management_R-288513": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Manager--Software-Engineering--Golang--gRPC--R-276612_R-295933": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Manager--Tax_R-291348": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Manager-Technology-Risk-Management_R-289181": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Middleware-Architect_R-295662": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Observability-Architect_R-296762": "2026-12-23",
   "wd:mastercard/CorporateCareers:Principal--Enterprise-Operations_R-288887": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Principal-AI-Engineer_R-293551-1": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Principal-Applied-AI-App-Engineer_R-282020": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Principal-AI-Engineer_R-293551-1": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Principal-Applied-AI-App-Engineer_R-282020": "2026-12-23",
   "wd:mastercard/CorporateCareers:Principal-Software-Engineer---Applications-Architect_R-292945": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Principal-Software-Engineer---Java-Architect--Microservices--Cloud--Springboot_R-274015": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-AI-Product-Ops_R-291924-1": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Principal-Software-Engineer---Java-Architect--Microservices--Cloud--Springboot_R-274015": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-AI-Product-Ops_R-291924-1": "2026-12-23",
   "wd:mastercard/CorporateCareers:Senior-Accountant-1_R-292055": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Accountant-1_R-292419": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Accountant-2_R-292512": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Analyst--Financial-Planning---Analysis---Automation_R-294115-1": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Analyst--Financial-Planning---Analysis_R-293224-1": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Analyst_R-289206": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Business-Analysis_R-291870": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Data-Scientist--AI--ML--Pyspark--SQL-_R-293981": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Data-Scientist--AI--ML--Pyspark--SQL-_R-293984": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Data-Scientist_R-293061": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Motion-Designer--Associate-Managing-Consultant-_R-294070": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Platform-Engineer_R-292176": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Principal--AI-Platform-Engineering_R-296878": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Software-Engineer---Java-Full-Stack-React-Angular_R-294357": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Software-Engineer--Database-Developer-_R-289596": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Software-Engineer--Mainframe-Developer-_R-262303": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Software-Engineer-2_R-292981-1": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Software-Engineer_R-211837": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Software-Engineer_R-274374": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Software-Engineer_R-294358": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Specialist---Global-Product-Management---Data-Analytics-and-Agentic-AI_R-288650": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Specialist--HR-Services_R-286197": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Specialist--Strategy-Pricing---Interchange_R-292842": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Specialist-Product-Manager_R-290092": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Senior-Technical-Program-Manager_R-294376": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Software-Engineer--Database-Developer-_R-294983": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Software-Engineer-II--Mainframe-Developer-_R-274163": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Software-Engineer-II_R-208485": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Solution-Architect--Vmware--Platform-Engg--Network-Security-_R-282720": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Specialist--Implementation_R-292848": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Specialist-Product-Manager_R-290356": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Technical-Program-Manager-II_R-294375": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Vice-President--Product-Development--Switching-as-a-Service_R-286463-1": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Vice-President--Product-Management-Technical_R-295533": "2026-12-21",
-  "wd:mastercard/CorporateCareers:Wintel-Senior-Engineer_R-296406": "2026-12-21",
+  "wd:mastercard/CorporateCareers:Senior-Accountant-1_R-292419": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Accountant-2_R-292512": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Analyst--Financial-Planning---Analysis---Automation_R-294115-1": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Analyst--Financial-Planning---Analysis_R-293224-1": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Analyst_R-289206": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Business-Analysis_R-291870": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Data-Scientist--AI--ML--Pyspark--SQL-_R-293981": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Data-Scientist--AI--ML--Pyspark--SQL-_R-293984": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Data-Scientist_R-293061": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Motion-Designer--Associate-Managing-Consultant-_R-294070": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Platform-Engineer_R-292176": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Principal--AI-Platform-Engineering_R-296878": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Software-Engineer---Java-Full-Stack-React-Angular_R-294357": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Software-Engineer--Database-Developer-_R-289596": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Software-Engineer--Mainframe-Developer-_R-262303": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Software-Engineer-2_R-292981-1": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Software-Engineer_R-211837": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Software-Engineer_R-274374": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Software-Engineer_R-294358": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Specialist---Global-Product-Management---Data-Analytics-and-Agentic-AI_R-288650": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Specialist--HR-Services_R-286197": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Specialist--Strategy-Pricing---Interchange_R-292842": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Specialist-Product-Manager_R-290092": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Senior-Technical-Program-Manager_R-294376": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Software-Engineer--Database-Developer-_R-294983": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Software-Engineer-II--Mainframe-Developer-_R-274163": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Software-Engineer-II_R-208485": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Solution-Architect--Vmware--Platform-Engg--Network-Security-_R-282720": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Specialist--Implementation_R-292848": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Specialist-Product-Manager_R-290356": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Technical-Program-Manager-II_R-294375": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Vice-President--Product-Development--Switching-as-a-Service_R-286463-1": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Vice-President--Product-Management-Technical_R-295533": "2026-12-23",
+  "wd:mastercard/CorporateCareers:Wintel-Senior-Engineer_R-296406": "2026-12-23",
   "wd:ms/External:AI-Concierge--Platforms--Associate--Wealth-Management_PT-JR047645-1": "2026-12-20",
   "wd:ms/External:Advanced-Analytics--AA-I--and-Innovation--Associate--Technical-Specialist_PT-JR045269": "2026-12-20",
   "wd:ms/External:Alternative-Product-Management--Investment-Solutions--Associate--Wealth-Management_PT-JR047472": "2026-12-20",
@@ -12033,6 +12034,7 @@
   "wd:salesforce/External_Career_Site:Software-Engineering-MTS--Salesforce-Developer_JR366273": "2026-12-22",
   "wd:salesforce/External_Career_Site:Software-Engineering-MTS_JR338172-1": "2026-12-21",
   "wd:salesforce/External_Career_Site:Software-Engineering-PMTS--Full-Stack-_JR368588-1": "2026-12-16",
+  "wd:salesforce/External_Career_Site:Software-Engineering-SMTS-SDET_JR372520": "2026-12-23",
   "wd:salesforce/External_Career_Site:Software-Engineering-SMTS_JR363326": "2026-12-23",
   "wd:salesforce/External_Career_Site:Software-Engineering-SMTS_JR365279": "2026-12-17",
   "wd:salesforce/External_Career_Site:Solution-Architect---Slack-exp-mandatory_JR367014": "2026-12-23",
@@ -12061,7 +12063,7 @@
   "wd:salesforce/External_Career_Site:Technical-Architect---Tableau-Next_JR351729": "2026-12-23",
   "wd:salesforce/External_Career_Site:Technical-Writer--Critical-Incident-Communications_JR352053": "2026-12-21",
   "wd:salesforce/External_Career_Site:Territory-Account-Executive---IT-ITES_JR342430": "2026-12-21",
-  "wd:salesforce/External_Career_Site:Territory-Account-Executive---Travel--Transportation---Hospitality_JR371844": "2026-12-22",
+  "wd:salesforce/External_Career_Site:Territory-Account-Executive---Travel--Transportation---Hospitality_JR371844": "2026-12-23",
   "wd:salesforce/External_Career_Site:Territory-Account-Executive_JR368335": "2026-12-22",
   "wd:salesforce/External_Career_Site:Training-Strategy-Senior-Manager_JR363903": "2026-12-16",
   "wd:salesforce/External_Career_Site:Training-and-Communications-Manager--Global-Ethics---Integrity_JR367124": "2026-12-17",
@@ -12265,55 +12267,61 @@
   "wd:target/targetcareers:Target-Security-Specialist_R0000483027": "2026-12-22",
   "wd:target/targetcareers:Target-Security-Specialist_R0000483804": "2026-12-22",
   "wd:target/targetcareers:UX-Designer_R0000482200": "2026-12-22",
-  "wd:visa/Visa:Accountant_REF088429W": "2026-12-20",
-  "wd:visa/Visa:Analyst--Workday-Time-tracking-and-Payroll_REF091125W": "2026-12-20",
-  "wd:visa/Visa:Associate-Accountant_REF091460W": "2026-12-20",
-  "wd:visa/Visa:Audit-Manager--Internal-Auditing-exp-mandate-_REF091099W": "2026-12-20",
-  "wd:visa/Visa:Data-Engineer--06-months---24-months-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF090671W": "2026-12-20",
-  "wd:visa/Visa:Data-Engineer--1---2-years-of-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF087958W": "2026-12-20",
-  "wd:visa/Visa:Data-Engineer-Sr-Consultant-level_REF089057W-1": "2026-12-20",
+  "wd:visa/Visa:Accountant_REF088429W": "2026-12-23",
+  "wd:visa/Visa:Analyst--Workday-Time-tracking-and-Payroll_REF091125W": "2026-12-23",
+  "wd:visa/Visa:Associate-Accountant_REF091460W": "2026-12-23",
+  "wd:visa/Visa:Audit-Manager--Internal-Auditing-exp-mandate-_REF091099W": "2026-12-23",
+  "wd:visa/Visa:Data-Engineer--06-months---24-months-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF090671W": "2026-12-23",
+  "wd:visa/Visa:Data-Engineer--1---2-years-of-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF087958W": "2026-12-23",
+  "wd:visa/Visa:Data-Engineer-Sr-Consultant-level_REF089057W-1": "2026-12-23",
   "wd:visa/Visa:Data-Engineer_REF091478W": "2026-12-20",
   "wd:visa/Visa:Data-Scientist--Python--ML-Scientist--Statistical-Modelling--End-to-End-Model-Development---3-5-years-_REF090789W": "2026-12-17",
-  "wd:visa/Visa:Director---Specialist-Consulting--VCA-X--Visa-Consulting---Analytics_REF088850W-1": "2026-12-20",
-  "wd:visa/Visa:Director-Data-Analytics-Delivery---AI---VCA-X_REF088852W-1": "2026-12-20",
-  "wd:visa/Visa:Finance-Analyst--Accounts-Receivable--Billing--Cash-Application--Pricing---3-5-years-_REF091527W": "2026-12-20",
+  "wd:visa/Visa:Director---Specialist-Consulting--VCA-X--Visa-Consulting---Analytics_REF088850W-1": "2026-12-23",
+  "wd:visa/Visa:Director-Data-Analytics-Delivery---AI---VCA-X_REF088852W-1": "2026-12-23",
+  "wd:visa/Visa:Finance-Analyst--Accounts-Receivable--Billing--Cash-Application--Pricing---3-5-years-_REF091527W": "2026-12-23",
   "wd:visa/Visa:Financial-Analyst_REF090623W": "2026-12-20",
-  "wd:visa/Visa:Financial-Analyst_REF090735W-1": "2026-12-20",
-  "wd:visa/Visa:Manager---Card-Portfolio-Optimization-Consulting--VCA-X_REF090510W-1": "2026-12-20",
-  "wd:visa/Visa:Manager---Data-Engineering--VCA-X_REF088859W": "2026-12-20",
-  "wd:visa/Visa:Manager--Product-Management---AI-ML---Generative-AI-Platforms_REF091152W-1": "2026-12-20",
-  "wd:visa/Visa:Portfolio-Specialist_REF089167W": "2026-12-20",
-  "wd:visa/Visa:Practice-Management-Lead_REF091568W": "2026-12-20",
+  "wd:visa/Visa:Financial-Analyst_REF090735W-1": "2026-12-23",
+  "wd:visa/Visa:Job-Profile-Sr-SW-Engineer--Software-Engineering--Devops_REF092028W": "2026-12-23",
+  "wd:visa/Visa:Manager---Card-Portfolio-Optimization-Consulting--VCA-X_REF090510W-1": "2026-12-23",
+  "wd:visa/Visa:Manager---Data-Engineering--VCA-X_REF088859W": "2026-12-23",
+  "wd:visa/Visa:Manager--Product-Management---AI-ML---Generative-AI-Platforms_REF091152W-1": "2026-12-23",
+  "wd:visa/Visa:Portfolio-Specialist_REF089167W": "2026-12-23",
+  "wd:visa/Visa:Practice-Management-Lead_REF091568W": "2026-12-23",
   "wd:visa/Visa:SW-Engineer-SW-Engineer--1---2-years-of-exp-as-Full-Stack-Developers-Python---Java---Angular---React-and-GenAI-_REF090566W": "2026-12-20",
-  "wd:visa/Visa:Senior-Director--Co-brands--Merchants-Conglomerates-and-Digital-Partnerships_REF091263W-1": "2026-12-20",
+  "wd:visa/Visa:Senior-Director--Co-brands--Merchants-Conglomerates-and-Digital-Partnerships_REF091263W-1": "2026-12-23",
   "wd:visa/Visa:Senior-Financial-Analyst_REF091377W": "2026-12-20",
-  "wd:visa/Visa:Senior-Manager---Card-Portfolio-Optimization-Consulting--VCA-X_REF090508W-1": "2026-12-20",
-  "wd:visa/Visa:Senior-Manager--Deal-Excellence_REF091001W": "2026-12-20",
-  "wd:visa/Visa:Senior-Manager--Infrastructure---Platform-Operations_REF090228W": "2026-12-20",
+  "wd:visa/Visa:Senior-Manager---Card-Portfolio-Optimization-Consulting--VCA-X_REF090508W-1": "2026-12-23",
+  "wd:visa/Visa:Senior-Manager--Deal-Excellence_REF091001W": "2026-12-23",
+  "wd:visa/Visa:Senior-Manager--Infrastructure---Platform-Operations_REF090228W": "2026-12-23",
+  "wd:visa/Visa:Software-Developer---Senior-Consultant-level--Middleware-Reliability-Engineering_REF059465W": "2026-12-23",
   "wd:visa/Visa:Software-Engineer---Sr-Consultant-Level--10--years--Big-Data--Architecture--Design-_REF089254W": "2026-12-20",
-  "wd:visa/Visa:Software-Engineer---Sr-Consultant-level--10---13-years-of-exp-in-Python--strong-GenAI-solution-development--Azure-OpenAI--Azure-AI-Foundry--Azure-AI-Search-_REF091451W-1": "2026-12-20",
-  "wd:visa/Visa:Software-Engineer---Sr-Consultant-level--10--Yrs--AI-ML--Java-Python--RAG-_REF091301W-1": "2026-12-20",
+  "wd:visa/Visa:Software-Engineer---Sr-Consultant-level--10---13-years-of-exp-in-Python--strong-GenAI-solution-development--Azure-OpenAI--Azure-AI-Foundry--Azure-AI-Search-_REF091451W-1": "2026-12-23",
+  "wd:visa/Visa:Software-Engineer---Sr-Consultant-level--10--Yrs--AI-ML--Java-Python--RAG-_REF091301W-1": "2026-12-23",
   "wd:visa/Visa:Software-Engineer---Sr-Consultant-level-4_REF072167W": "2026-12-20",
-  "wd:visa/Visa:Sr-Accounting-Analyst-Contract-Revenue-Accounting-with-CA-CPA-ICWA-is-a-must-_REF091445W": "2026-12-20",
-  "wd:visa/Visa:Sr-Business-Development-Manager_REF091119W": "2026-12-20",
-  "wd:visa/Visa:Sr-Consultant--Technical-Product-Management--8-to-12-years--Card-Issuance-_REF090961W": "2026-12-20",
-  "wd:visa/Visa:Sr-Consultant-Data-platform-EngineerJava-Scala-Distributed-Systems---Data-Platforms-12-yrs-15yrs_REF091153W-1": "2026-12-20",
-  "wd:visa/Visa:Sr-Data-Engineer---3---5-years-of-exp-in-Java---Python---Go--Kafka--Flink--Hadoop--Pyspark-_REF090672W": "2026-12-20",
+  "wd:visa/Visa:Software-Engineer---Sr-Consultant-level-Mainframe-12-yrs_REF091941W": "2026-12-23",
+  "wd:visa/Visa:Sr-Accounting-Analyst-Contract-Revenue-Accounting-with-CA-CPA-ICWA-is-a-must-_REF091445W": "2026-12-23",
+  "wd:visa/Visa:Sr-Business-Development-Manager_REF091119W": "2026-12-23",
+  "wd:visa/Visa:Sr-Consultant--Technical-Product-Management--8-to-12-years--Card-Issuance-_REF090961W": "2026-12-23",
+  "wd:visa/Visa:Sr-Consultant-Data-platform-EngineerJava-Scala-Distributed-Systems---Data-Platforms-12-yrs-15yrs_REF091153W-1": "2026-12-23",
+  "wd:visa/Visa:Sr-Data-Engineer---3---5-years-of-exp-in-Java---Python---Go--Kafka--Flink--Hadoop--Pyspark-_REF090672W": "2026-12-23",
   "wd:visa/Visa:Sr-Data-Engineer-Hadoop-Hive-Spark-Trino--Star-Rocks--Clickhouse-Data-engineering-3-yrs-AI-exposure_REF089928W": "2026-12-20",
-  "wd:visa/Visa:Sr-Data-Engineer-Metadata-Management---Data-Lineage---Data-Catalog---Governance-Tools--3-yrs--6-yrs--Open-_REF091008W": "2026-12-20",
-  "wd:visa/Visa:Sr-Data-Engineer-Metadata-Management---Data-Lineage---Data-Catalog---Governance-Tools--3-yrs--6-yrs_REF091006W": "2026-12-20",
-  "wd:visa/Visa:Sr-Finance-Analyst--Accounts-Receivable--Billing--Pricing--Cash-Application---6-12-years-_REF091567W": "2026-12-20",
-  "wd:visa/Visa:Sr-Fraud-Analyst--payments-fraud--data-compromise--payment-security---6-12-years-_REF090348W-1": "2026-12-20",
-  "wd:visa/Visa:Sr-ML-Engineer_REF088732W": "2026-12-20",
-  "wd:visa/Visa:Sr-Manager---Data-Platform-Engineering_REF088269W": "2026-12-20",
-  "wd:visa/Visa:Sr-SW-Engineer--3---5-years-of-exp-in-Python--AI---Agentic-Automation-_REF089273W-1": "2026-12-20",
-  "wd:visa/Visa:Sr-Software-Engineer--3---6-years-of-experience-in-Oracle-EBS--R12-development-_REF083128W": "2026-12-20",
-  "wd:visa/Visa:Sr-Systems-Analyst_REF088843W": "2026-12-20",
-  "wd:visa/Visa:Sr-Systems-Engineer_REF088348W": "2026-12-20",
-  "wd:visa/Visa:Staff-Data-Engineer_REF089058W": "2026-12-20",
-  "wd:visa/Visa:Staff-ML-Engineer_REF090806W": "2026-12-20",
-  "wd:visa/Visa:Staff-SW-Engineer--10-12-years--exp---Net-Core---Java---Python--RAG--MCP-_REF087081W-1": "2026-12-20",
-  "wd:visa/Visa:Staff-Software-Engineer--7--years--Java--GenAI-_REF090926W": "2026-12-20",
+  "wd:visa/Visa:Sr-Data-Engineer-Metadata-Management---Data-Lineage---Data-Catalog---Governance-Tools--3-yrs--6-yrs--Open-_REF091008W": "2026-12-23",
+  "wd:visa/Visa:Sr-Data-Engineer-Metadata-Management---Data-Lineage---Data-Catalog---Governance-Tools--3-yrs--6-yrs_REF091006W": "2026-12-23",
+  "wd:visa/Visa:Sr-Finance-Analyst--Accounts-Receivable--Billing--Pricing--Cash-Application---6-12-years-_REF091567W": "2026-12-23",
+  "wd:visa/Visa:Sr-Fraud-Analyst--payments-fraud--data-compromise--payment-security---6-12-years-_REF090348W-1": "2026-12-23",
+  "wd:visa/Visa:Sr-ML-Engineer_REF088732W": "2026-12-23",
+  "wd:visa/Visa:Sr-Manager---Data-Platform-Engineering_REF088269W": "2026-12-23",
+  "wd:visa/Visa:Sr-SW-Engineer---3---5-years-of-exp-in-Java--Spring-Boot--Microservices--Angular---React--GenAI-_REF091845W": "2026-12-23",
+  "wd:visa/Visa:Sr-SW-Engineer--3---5-years-of-exp-in-Python--AI---Agentic-Automation-_REF089273W-1": "2026-12-23",
+  "wd:visa/Visa:Sr-Software-Engineer--3---6-years-of-experience-in-Oracle-EBS--R12-development-_REF083128W": "2026-12-23",
+  "wd:visa/Visa:Sr-Systems-Analyst--Semantic-Data-Modeling--Databricks---dbt--Data-Governance--Financial-Analysis---6-9-years-_REF091617W": "2026-12-23",
+  "wd:visa/Visa:Sr-Systems-Analyst_REF088843W": "2026-12-23",
+  "wd:visa/Visa:Sr-Systems-Engineer_REF088348W": "2026-12-23",
+  "wd:visa/Visa:Staff-Data-Engineer_REF089058W": "2026-12-23",
+  "wd:visa/Visa:Staff-ML-Engineer_REF090806W": "2026-12-23",
+  "wd:visa/Visa:Staff-SW-Engineer--10-12-years--exp---Net-Core---Java---Python--RAG--MCP-_REF087081W-1": "2026-12-23",
+  "wd:visa/Visa:Staff-SW-Engineer--Software-Engineering--JAVA-FULLSTACK_REF092062W": "2026-12-23",
+  "wd:visa/Visa:Staff-Software-Engineer--7--years--Java--GenAI-_REF090926W": "2026-12-23",
   "wd:walmart/WalmartExternal:Baker-and-Packager-Associate_R-231719-2": "2026-12-22",
   "wd:walmart/WalmartExternal:Baker-and-Packager-Associate_R-232016-2": "2026-12-22",
   "wd:walmart/WalmartExternal:Cafe-Associate_R-176700-1": "2026-12-22",
@@ -12582,20 +12590,20 @@
    "initialized": true
   },
   "as:haptik": {
-   "fails": 31
+   "fails": 32
   },
   "as:harvey": {
    "fails": 0,
    "initialized": true
   },
   "as:hyperface": {
-   "fails": 31
+   "fails": 32
   },
   "as:karza": {
-   "fails": 31
+   "fails": 32
   },
   "as:krutrim": {
-   "fails": 31
+   "fails": 32
   },
   "as:linear": {
    "fails": 0,
@@ -12634,14 +12642,14 @@
    "initialized": true
   },
   "as:tartanhq": {
-   "fails": 31
+   "fails": 32
   },
   "as:vercel": {
    "fails": 0,
    "initialized": true
   },
   "gh:acko": {
-   "fails": 31
+   "fails": 32
   },
   "gh:affirm": {
    "fails": 0,
@@ -12660,16 +12668,16 @@
    "initialized": true
   },
   "gh:browserstack": {
-   "fails": 31
+   "fails": 32
   },
   "gh:cashfree": {
-   "fails": 31
+   "fails": 32
   },
   "gh:chargebee": {
-   "fails": 31
+   "fails": 32
   },
   "gh:cleartax": {
-   "fails": 31
+   "fails": 32
   },
   "gh:cleoindia": {
    "fails": 0,
@@ -12684,13 +12692,13 @@
    "initialized": true
   },
   "gh:coindcx": {
-   "fails": 31
+   "fails": 32
   },
   "gh:coinswitch": {
-   "fails": 31
+   "fails": 32
   },
   "gh:confluent": {
-   "fails": 31
+   "fails": 32
   },
   "gh:coupang": {
    "fails": 0,
@@ -12701,7 +12709,7 @@
    "initialized": true
   },
   "gh:darwinbox": {
-   "fails": 31
+   "fails": 32
   },
   "gh:databricks": {
    "fails": 0,
@@ -12712,13 +12720,13 @@
    "initialized": true
   },
   "gh:decentro": {
-   "fails": 31
+   "fails": 32
   },
   "gh:dhan": {
-   "fails": 31
+   "fails": 32
   },
   "gh:docusign": {
-   "fails": 31
+   "fails": 32
   },
   "gh:druva": {
    "fails": 0,
@@ -12729,7 +12737,7 @@
    "initialized": true
   },
   "gh:epifi": {
-   "fails": 31
+   "fails": 32
   },
   "gh:ethoslife": {
    "fails": 0,
@@ -12740,7 +12748,7 @@
    "initialized": true
   },
   "gh:finbox": {
-   "fails": 31
+   "fails": 32
   },
   "gh:gitlab": {
    "fails": 0,
@@ -12751,47 +12759,47 @@
    "initialized": true
   },
   "gh:gupshup": {
-   "fails": 31
+   "fails": 32
   },
   "gh:hasura": {
-   "fails": 31
+   "fails": 32
   },
   "gh:hyperverge": {
-   "fails": 31
+   "fails": 32
   },
   "gh:icertis": {
-   "fails": 31
+   "fails": 32
   },
   "gh:indmoney": {
-   "fails": 31
+   "fails": 32
   },
   "gh:jar": {
-   "fails": 31
+   "fails": 32
   },
   "gh:jupiter": {
-   "fails": 31
+   "fails": 32
   },
   "gh:juspay": {
-   "fails": 31
+   "fails": 32
   },
   "gh:kreditbee": {
-   "fails": 31
+   "fails": 32
   },
   "gh:leadsquared": {
-   "fails": 31
+   "fails": 32
   },
   "gh:legion": {
    "fails": 0,
    "initialized": true
   },
   "gh:lendingkart": {
-   "fails": 31
+   "fails": 32
   },
   "gh:m2pfintech": {
-   "fails": 31
+   "fails": 32
   },
   "gh:moneyview": {
-   "fails": 31
+   "fails": 32
   },
   "gh:mongodb": {
    "fails": 0,
@@ -12806,36 +12814,36 @@
    "initialized": true
   },
   "gh:okcredit": {
-   "fails": 31
+   "fails": 32
   },
   "gh:okta": {
    "fails": 0,
    "initialized": true
   },
   "gh:openfinancial": {
-   "fails": 31
+   "fails": 32
   },
   "gh:perfios": {
-   "fails": 31
+   "fails": 32
   },
   "gh:pinelabs": {
-   "fails": 31
+   "fails": 32
   },
   "gh:plaid": {
-   "fails": 31
+   "fails": 32
   },
   "gh:plumhq": {
-   "fails": 31
+   "fails": 32
   },
   "gh:postman": {
-   "fails": 31
+   "fails": 32
   },
   "gh:razorpaysoftwareprivatelimited": {
    "fails": 0,
    "initialized": true
   },
   "gh:rippling": {
-   "fails": 31
+   "fails": 32
   },
   "gh:robinhood": {
    "fails": 0,
@@ -12854,23 +12862,23 @@
    "initialized": true
   },
   "gh:setu": {
-   "fails": 31
+   "fails": 32
   },
   "gh:signzy": {
-   "fails": 31
+   "fails": 32
   },
   "gh:slice": {
    "fails": 0,
    "initialized": true
   },
   "gh:smallcase": {
-   "fails": 31
+   "fails": 32
   },
   "gh:splunk": {
-   "fails": 31
+   "fails": 32
   },
   "gh:sprinklr": {
-   "fails": 31
+   "fails": 32
   },
   "gh:stripe": {
    "fails": 0,
@@ -12881,68 +12889,68 @@
    "initialized": true
   },
   "gh:turtlemint": {
-   "fails": 31
+   "fails": 32
   },
   "gh:twilio": {
    "fails": 0,
    "initialized": true
   },
   "gh:uniphore": {
-   "fails": 31
+   "fails": 32
   },
   "gh:upstox": {
-   "fails": 31
+   "fails": 32
   },
   "gh:volopay": {
-   "fails": 31
+   "fails": 32
   },
   "gh:whatfix": {
-   "fails": 31
+   "fails": 32
   },
   "gh:yellowai": {
-   "fails": 31
+   "fails": 32
   },
   "gh:yubi": {
-   "fails": 31
+   "fails": 32
   },
   "gh:zendesk": {
-   "fails": 31
+   "fails": 32
   },
   "gh:zscaler": {
    "fails": 0,
    "initialized": true
   },
   "lv:1mg": {
-   "fails": 31
+   "fails": 32
   },
   "lv:atherenergy": {
-   "fails": 31
+   "fails": 32
   },
   "lv:blackbuck": {
-   "fails": 31
+   "fails": 32
   },
   "lv:cred": {
    "fails": 0,
    "initialized": true
   },
   "lv:curefit": {
-   "fails": 31
+   "fails": 32
   },
   "lv:dailyhunt": {
-   "fails": 31
+   "fails": 32
   },
   "lv:delhivery": {
-   "fails": 31
+   "fails": 32
   },
   "lv:fampay": {
    "fails": 0,
    "initialized": true
   },
   "lv:fareye": {
-   "fails": 31
+   "fails": 32
   },
   "lv:fourkites": {
-   "fails": 31
+   "fails": 32
   },
   "lv:greenlight": {
    "fails": 0,
@@ -12953,73 +12961,73 @@
    "initialized": true
   },
   "lv:jumbotail": {
-   "fails": 31
+   "fails": 32
   },
   "lv:khatabook": {
-   "fails": 31
+   "fails": 32
   },
   "lv:kukufm": {
-   "fails": 31
+   "fails": 32
   },
   "lv:licious": {
-   "fails": 31
+   "fails": 32
   },
   "lv:locus": {
-   "fails": 31
+   "fails": 32
   },
   "lv:medibuddy": {
-   "fails": 31
+   "fails": 32
   },
   "lv:meesho": {
    "fails": 0,
    "initialized": true
   },
   "lv:navi": {
-   "fails": 31
+   "fails": 32
   },
   "lv:ninjacart": {
-   "fails": 31
+   "fails": 32
   },
   "lv:paytm": {
    "fails": 0,
    "initialized": true
   },
   "lv:pharmeasy": {
-   "fails": 31
+   "fails": 32
   },
   "lv:porter": {
    "fails": 0,
    "initialized": true
   },
   "lv:practo": {
-   "fails": 31
+   "fails": 32
   },
   "lv:pratilipi": {
-   "fails": 31
+   "fails": 32
   },
   "lv:sharechat": {
-   "fails": 31
+   "fails": 32
   },
   "lv:shiprocket": {
-   "fails": 31
+   "fails": 32
   },
   "lv:tekion": {
-   "fails": 31
+   "fails": 32
   },
   "lv:udaan": {
-   "fails": 31
+   "fails": 32
   },
   "lv:ultrahuman": {
-   "fails": 31
+   "fails": 32
   },
   "lv:urbancompany": {
-   "fails": 31
+   "fails": 32
   },
   "lv:wakefit": {
-   "fails": 31
+   "fails": 32
   },
   "lv:zepto": {
-   "fails": 31
+   "fails": 32
   },
   "lv:zeta": {
    "fails": 0,
@@ -13088,7 +13096,7 @@
   "wd:https://accenture.wd103.myworkdayjobs.com/AccentureCareers": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-22T21:38:45.793253+00:00"
+   "last_try": "2026-12-23T07:57:01.884719+00:00"
   },
   "wd:https://adobe.wd5.myworkdayjobs.com/external_experienced": {
    "fails": 0,
@@ -13096,28 +13104,28 @@
    "last_try": "2026-12-23T01:51:21.215173+00:00"
   },
   "wd:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers": {
-   "last_try": "2026-12-22T21:38:29.751221+00:00"
+   "last_try": "2026-12-23T07:56:45.539363+00:00"
   },
   "wd:https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum": {
-   "last_try": "2026-12-22T21:39:00.928135+00:00"
+   "last_try": "2026-12-23T07:57:20.009436+00:00"
   },
   "wd:https://intel.wd1.myworkdayjobs.com/External": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-22T21:39:16.041475+00:00"
+   "last_try": "2026-12-23T07:57:35.259242+00:00"
   },
   "wd:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-23T01:50:11.754168+00:00"
+   "last_try": "2026-12-23T07:59:47.021784+00:00"
   },
   "wd:https://ms.wd5.myworkdayjobs.com/External": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-23T01:49:13.334901+00:00"
+   "last_try": "2026-12-23T07:58:47.295408+00:00"
   },
   "wd:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
-   "last_try": "2026-12-23T01:49:28.654774+00:00"
+   "last_try": "2026-12-23T07:59:02.506754+00:00"
   },
   "wd:https://paypal.wd1.myworkdayjobs.com/jobs": {
    "fails": 0,
@@ -13127,7 +13135,7 @@
   "wd:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-23T01:49:56.575276+00:00"
+   "last_try": "2026-12-23T07:59:30.254004+00:00"
   },
   "wd:https://target.wd5.myworkdayjobs.com/targetcareers": {
    "fails": 0,
@@ -13137,7 +13145,7 @@
   "wd:https://visa.wd5.myworkdayjobs.com/Visa": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-23T01:48:58.014135+00:00"
+   "last_try": "2026-12-23T07:57:59.717212+00:00"
   },
   "wd:https://walmart.wd504.myworkdayjobs.com/WalmartExternal": {
    "fails": 0,
