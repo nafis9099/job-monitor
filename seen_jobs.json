@@ -8408,7 +8408,7 @@
   "gh:samsara:8282635": "2026-12-25",
   "gh:samsara:8288474": "2026-12-25",
   "gh:samsara:8289005": "2026-12-25",
-  "gh:samsara:8300535": "2026-12-24",
+  "gh:samsara:8300535": "2026-12-25",
   "gh:samsara:8300580": "2026-12-25",
   "gh:samsara:8300773": "2026-12-25",
   "gh:samsara:8302148": "2026-12-25",
@@ -8566,9 +8566,9 @@
   "gh:samsara:8415782": "2026-12-25",
   "gh:samsara:8417005": "2026-12-24",
   "gh:samsara:8417008": "2026-12-24",
-  "gh:samsara:8417295": "2026-12-24",
-  "gh:samsara:8417297": "2026-12-24",
-  "gh:samsara:8417306": "2026-12-24",
+  "gh:samsara:8417295": "2026-12-25",
+  "gh:samsara:8417297": "2026-12-25",
+  "gh:samsara:8417306": "2026-12-25",
   "gh:samsara:8417333": "2026-12-24",
   "gh:samsara:8417647": "2026-12-25",
   "gh:samsara:8429141": "2026-12-25",
@@ -11475,64 +11475,64 @@
   "wd:accenture/AccentureCareers:XMLNAME--ACN-S-C-Global-Network---AI--Song-Analyst_R00287230-1": "2026-12-22",
   "wd:accenture/AccentureCareers:XMLNAME--ACN-S-C-Global-Network---AI--Song-Analyst_R00287240": "2026-12-22",
   "wd:accenture/AccentureCareers:XMLNAME--ACN-S-C-Global-Network---AI--Song-Consultant_R00287249": "2026-12-22",
-  "wd:adobe/external_experienced:AEM-Technical-Architect_R167994": "2026-12-24",
-  "wd:adobe/external_experienced:AEM-Technical-Architect_R173444": "2026-12-24",
-  "wd:adobe/external_experienced:AI-Studio---Content-Operations-Lead--GenStudio---Firefly-_R169730-1": "2026-12-24",
-  "wd:adobe/external_experienced:Applied-Scientist-4_R171067": "2026-12-24",
+  "wd:adobe/external_experienced:AEM-Technical-Architect_R167994": "2026-12-25",
+  "wd:adobe/external_experienced:AEM-Technical-Architect_R173444": "2026-12-25",
+  "wd:adobe/external_experienced:AI-Studio---Content-Operations-Lead--GenStudio---Firefly-_R169730-1": "2026-12-25",
+  "wd:adobe/external_experienced:Applied-Scientist-4_R171067": "2026-12-25",
   "wd:adobe/external_experienced:Computer-Scientist---II--C---_R172313": "2026-12-19",
-  "wd:adobe/external_experienced:Computer-Scientist--I--Java-_R173771": "2026-12-24",
-  "wd:adobe/external_experienced:Computer-Scientist-I--Python-_R173660": "2026-12-24",
-  "wd:adobe/external_experienced:Customer-Success-Account-Manager_R144410": "2026-12-24",
-  "wd:adobe/external_experienced:Customer-Success-Account-Manager_R173719": "2026-12-24",
-  "wd:adobe/external_experienced:Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685": "2026-12-24",
-  "wd:adobe/external_experienced:ERC-Generalist-2_R172276": "2026-12-24",
-  "wd:adobe/external_experienced:Engineering-Manager--C--_R171962": "2026-12-24",
-  "wd:adobe/external_experienced:Enterprise-Architect--AEP-_R174216": "2026-12-24",
-  "wd:adobe/external_experienced:Enterprise-Architect--Adobe-Experience-Manager-_R174215": "2026-12-24",
-  "wd:adobe/external_experienced:Enterprise-Architect--Martech---AI-_R169933": "2026-12-24",
-  "wd:adobe/external_experienced:Enterprise-Architect--Martech-_R172042": "2026-12-24",
-  "wd:adobe/external_experienced:Full-Stack-Engineer_R174197": "2026-12-24",
-  "wd:adobe/external_experienced:Group-Manager--Global-Customer-Operations---Growth_R171692": "2026-12-24",
-  "wd:adobe/external_experienced:Lead-Forward-Deployed-Engineer_R174234": "2026-12-24",
-  "wd:adobe/external_experienced:Manager--Firefly-FDE_R173028": "2026-12-24",
-  "wd:adobe/external_experienced:Mgr--Professional-Services-Consulting-4_R173708": "2026-12-24",
-  "wd:adobe/external_experienced:Mgr--Software-Development_R172270": "2026-12-24",
-  "wd:adobe/external_experienced:Principal-Scientist---Adobe-Brand-Intelligence_R170230-1": "2026-12-24",
-  "wd:adobe/external_experienced:Procurement---Technology---Cloud-Category-Manager_R166065": "2026-12-24",
-  "wd:adobe/external_experienced:Professional-Services-Account-Executive-AMER_R165481": "2026-12-24",
+  "wd:adobe/external_experienced:Computer-Scientist--I--Java-_R173771": "2026-12-25",
+  "wd:adobe/external_experienced:Computer-Scientist-I--Python-_R173660": "2026-12-25",
+  "wd:adobe/external_experienced:Customer-Success-Account-Manager_R144410": "2026-12-25",
+  "wd:adobe/external_experienced:Customer-Success-Account-Manager_R173719": "2026-12-25",
+  "wd:adobe/external_experienced:Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685": "2026-12-25",
+  "wd:adobe/external_experienced:ERC-Generalist-2_R172276": "2026-12-25",
+  "wd:adobe/external_experienced:Engineering-Manager--C--_R171962": "2026-12-25",
+  "wd:adobe/external_experienced:Enterprise-Architect--AEP-_R174216": "2026-12-25",
+  "wd:adobe/external_experienced:Enterprise-Architect--Adobe-Experience-Manager-_R174215": "2026-12-25",
+  "wd:adobe/external_experienced:Enterprise-Architect--Martech---AI-_R169933": "2026-12-25",
+  "wd:adobe/external_experienced:Enterprise-Architect--Martech-_R172042": "2026-12-25",
+  "wd:adobe/external_experienced:Full-Stack-Engineer_R174197": "2026-12-25",
+  "wd:adobe/external_experienced:Group-Manager--Global-Customer-Operations---Growth_R171692": "2026-12-25",
+  "wd:adobe/external_experienced:Lead-Forward-Deployed-Engineer_R174234": "2026-12-25",
+  "wd:adobe/external_experienced:Manager--Firefly-FDE_R173028": "2026-12-25",
+  "wd:adobe/external_experienced:Mgr--Professional-Services-Consulting-4_R173708": "2026-12-25",
+  "wd:adobe/external_experienced:Mgr--Software-Development_R172270": "2026-12-25",
+  "wd:adobe/external_experienced:Principal-Scientist---Adobe-Brand-Intelligence_R170230-1": "2026-12-25",
+  "wd:adobe/external_experienced:Procurement---Technology---Cloud-Category-Manager_R166065": "2026-12-25",
+  "wd:adobe/external_experienced:Professional-Services-Account-Executive-AMER_R165481": "2026-12-25",
   "wd:adobe/external_experienced:Professional-Services-Consultant-4_R173710": "2026-12-19",
   "wd:adobe/external_experienced:Professional-Services-Consultant-4_R173711": "2026-12-19",
-  "wd:adobe/external_experienced:Professional-Services-Consultant-4_R173712-1": "2026-12-24",
-  "wd:adobe/external_experienced:Professional-Services-Consultant-4_R173713": "2026-12-24",
-  "wd:adobe/external_experienced:Professional-Services-Sales---PSSi--Middle-East_R173775-1": "2026-12-24",
-  "wd:adobe/external_experienced:Program-Manager_R174218": "2026-12-24",
-  "wd:adobe/external_experienced:Program-Manager_R174219": "2026-12-24",
-  "wd:adobe/external_experienced:Purchasing-Analyst-3_R173909": "2026-12-24",
-  "wd:adobe/external_experienced:Regional-Manager-Licensing-Advisory_R173877": "2026-12-24",
-  "wd:adobe/external_experienced:Renewal-Sales-Specialist_R173883": "2026-12-24",
-  "wd:adobe/external_experienced:SPOT-Analyst_R173963": "2026-12-24",
-  "wd:adobe/external_experienced:Sales---Solutions-Specialist_R173917": "2026-12-24",
-  "wd:adobe/external_experienced:Senior-Computer-Scientist---C--_R171863": "2026-12-24",
-  "wd:adobe/external_experienced:Senior-Computer-Scientist--Architect-_R170641": "2026-12-24",
-  "wd:adobe/external_experienced:Senior-Digital-Strategist_R164692": "2026-12-24",
-  "wd:adobe/external_experienced:Senior-Manager--Risk-Advisory---Assurance-Services--JAPAC-_R170952": "2026-12-24",
+  "wd:adobe/external_experienced:Professional-Services-Consultant-4_R173712-1": "2026-12-25",
+  "wd:adobe/external_experienced:Professional-Services-Consultant-4_R173713": "2026-12-25",
+  "wd:adobe/external_experienced:Professional-Services-Sales---PSSi--Middle-East_R173775-1": "2026-12-25",
+  "wd:adobe/external_experienced:Program-Manager_R174218": "2026-12-25",
+  "wd:adobe/external_experienced:Program-Manager_R174219": "2026-12-25",
+  "wd:adobe/external_experienced:Purchasing-Analyst-3_R173909": "2026-12-25",
+  "wd:adobe/external_experienced:Regional-Manager-Licensing-Advisory_R173877": "2026-12-25",
+  "wd:adobe/external_experienced:Renewal-Sales-Specialist_R173883": "2026-12-25",
+  "wd:adobe/external_experienced:SPOT-Analyst_R173963": "2026-12-25",
+  "wd:adobe/external_experienced:Sales---Solutions-Specialist_R173917": "2026-12-25",
+  "wd:adobe/external_experienced:Senior-Computer-Scientist---C--_R171863": "2026-12-25",
+  "wd:adobe/external_experienced:Senior-Computer-Scientist--Architect-_R170641": "2026-12-25",
+  "wd:adobe/external_experienced:Senior-Digital-Strategist_R164692": "2026-12-25",
+  "wd:adobe/external_experienced:Senior-Manager--Risk-Advisory---Assurance-Services--JAPAC-_R170952": "2026-12-25",
   "wd:adobe/external_experienced:Senior-Media-Planner_R171612": "2026-12-19",
   "wd:adobe/external_experienced:Senior-Media-Planner_R171613-1": "2026-12-19",
-  "wd:adobe/external_experienced:Senior-Program-Manager_R173828-1": "2026-12-24",
-  "wd:adobe/external_experienced:Senior-Tax-Analyst_R173915": "2026-12-24",
-  "wd:adobe/external_experienced:Senior-Technical-Consultant--Adobe-Analytics-CJA-_R173703": "2026-12-24",
-  "wd:adobe/external_experienced:Senior-Technical-Consultant--Workfront_R167315": "2026-12-24",
-  "wd:adobe/external_experienced:Senior-Technical-Support-Engineer_R171852": "2026-12-24",
-  "wd:adobe/external_experienced:Software-Development-Engineer-3_R173668": "2026-12-24",
-  "wd:adobe/external_experienced:Software-Development-Engineer-3_R173673": "2026-12-24",
-  "wd:adobe/external_experienced:Software-Development-Engineer-3_R173715": "2026-12-24",
-  "wd:adobe/external_experienced:Solutions-Consultant-3_R168355-1": "2026-12-24",
-  "wd:adobe/external_experienced:Technical-Architect--Adobe-Analytics-_R173704": "2026-12-24",
-  "wd:adobe/external_experienced:Technical-Architect_R173707-1": "2026-12-24",
-  "wd:adobe/external_experienced:Technical-Architect_R173745-1": "2026-12-24",
-  "wd:adobe/external_experienced:Value-Analyst_R174248": "2026-12-24",
-  "wd:adobe/external_experienced:Workfront-Competency-manager_R168995": "2026-12-24",
-  "wd:adobe/external_experienced:XMLNAME-2027-Intern---Research-PhD-Intern_R173016": "2026-12-24",
+  "wd:adobe/external_experienced:Senior-Program-Manager_R173828-1": "2026-12-25",
+  "wd:adobe/external_experienced:Senior-Tax-Analyst_R173915": "2026-12-25",
+  "wd:adobe/external_experienced:Senior-Technical-Consultant--Adobe-Analytics-CJA-_R173703": "2026-12-25",
+  "wd:adobe/external_experienced:Senior-Technical-Consultant--Workfront_R167315": "2026-12-25",
+  "wd:adobe/external_experienced:Senior-Technical-Support-Engineer_R171852": "2026-12-25",
+  "wd:adobe/external_experienced:Software-Development-Engineer-3_R173668": "2026-12-25",
+  "wd:adobe/external_experienced:Software-Development-Engineer-3_R173673": "2026-12-25",
+  "wd:adobe/external_experienced:Software-Development-Engineer-3_R173715": "2026-12-25",
+  "wd:adobe/external_experienced:Solutions-Consultant-3_R168355-1": "2026-12-25",
+  "wd:adobe/external_experienced:Technical-Architect--Adobe-Analytics-_R173704": "2026-12-25",
+  "wd:adobe/external_experienced:Technical-Architect_R173707-1": "2026-12-25",
+  "wd:adobe/external_experienced:Technical-Architect_R173745-1": "2026-12-25",
+  "wd:adobe/external_experienced:Value-Analyst_R174248": "2026-12-25",
+  "wd:adobe/external_experienced:Workfront-Competency-manager_R168995": "2026-12-25",
+  "wd:adobe/external_experienced:XMLNAME-2027-Intern---Research-PhD-Intern_R173016": "2026-12-25",
   "wd:ghr/lateral-ba_continuum:Analyst---GBS---R_23014111": "2026-12-25",
   "wd:ghr/lateral-ba_continuum:Analyst_26029676": "2026-12-25",
   "wd:ghr/lateral-ba_continuum:Assistant-Manager_24000349": "2026-12-25",
@@ -12701,20 +12701,20 @@
    "initialized": true
   },
   "as:haptik": {
-   "fails": 40
+   "fails": 41
   },
   "as:harvey": {
    "fails": 0,
    "initialized": true
   },
   "as:hyperface": {
-   "fails": 40
+   "fails": 41
   },
   "as:karza": {
-   "fails": 40
+   "fails": 41
   },
   "as:krutrim": {
-   "fails": 40
+   "fails": 41
   },
   "as:linear": {
    "fails": 0,
@@ -12753,14 +12753,14 @@
    "initialized": true
   },
   "as:tartanhq": {
-   "fails": 40
+   "fails": 41
   },
   "as:vercel": {
    "fails": 0,
    "initialized": true
   },
   "gh:acko": {
-   "fails": 40
+   "fails": 41
   },
   "gh:affirm": {
    "fails": 0,
@@ -12779,16 +12779,16 @@
    "initialized": true
   },
   "gh:browserstack": {
-   "fails": 40
+   "fails": 41
   },
   "gh:cashfree": {
-   "fails": 40
+   "fails": 41
   },
   "gh:chargebee": {
-   "fails": 40
+   "fails": 41
   },
   "gh:cleartax": {
-   "fails": 40
+   "fails": 41
   },
   "gh:cleoindia": {
    "fails": 0,
@@ -12803,24 +12803,24 @@
    "initialized": true
   },
   "gh:coindcx": {
-   "fails": 40
+   "fails": 41
   },
   "gh:coinswitch": {
-   "fails": 40
+   "fails": 41
   },
   "gh:confluent": {
-   "fails": 40
+   "fails": 41
   },
   "gh:coupang": {
    "fails": 0,
    "initialized": true
   },
   "gh:coursera": {
-   "fails": 7,
+   "fails": 8,
    "initialized": true
   },
   "gh:darwinbox": {
-   "fails": 40
+   "fails": 41
   },
   "gh:databricks": {
    "fails": 0,
@@ -12831,13 +12831,13 @@
    "initialized": true
   },
   "gh:decentro": {
-   "fails": 40
+   "fails": 41
   },
   "gh:dhan": {
-   "fails": 40
+   "fails": 41
   },
   "gh:docusign": {
-   "fails": 40
+   "fails": 41
   },
   "gh:druva": {
    "fails": 0,
@@ -12848,7 +12848,7 @@
    "initialized": true
   },
   "gh:epifi": {
-   "fails": 40
+   "fails": 41
   },
   "gh:ethoslife": {
    "fails": 0,
@@ -12859,7 +12859,7 @@
    "initialized": true
   },
   "gh:finbox": {
-   "fails": 40
+   "fails": 41
   },
   "gh:gitlab": {
    "fails": 0,
@@ -12870,47 +12870,47 @@
    "initialized": true
   },
   "gh:gupshup": {
-   "fails": 40
+   "fails": 41
   },
   "gh:hasura": {
-   "fails": 40
+   "fails": 41
   },
   "gh:hyperverge": {
-   "fails": 40
+   "fails": 41
   },
   "gh:icertis": {
-   "fails": 40
+   "fails": 41
   },
   "gh:indmoney": {
-   "fails": 40
+   "fails": 41
   },
   "gh:jar": {
-   "fails": 40
+   "fails": 41
   },
   "gh:jupiter": {
-   "fails": 40
+   "fails": 41
   },
   "gh:juspay": {
-   "fails": 40
+   "fails": 41
   },
   "gh:kreditbee": {
-   "fails": 40
+   "fails": 41
   },
   "gh:leadsquared": {
-   "fails": 40
+   "fails": 41
   },
   "gh:legion": {
    "fails": 0,
    "initialized": true
   },
   "gh:lendingkart": {
-   "fails": 40
+   "fails": 41
   },
   "gh:m2pfintech": {
-   "fails": 40
+   "fails": 41
   },
   "gh:moneyview": {
-   "fails": 40
+   "fails": 41
   },
   "gh:mongodb": {
    "fails": 0,
@@ -12925,36 +12925,36 @@
    "initialized": true
   },
   "gh:okcredit": {
-   "fails": 40
+   "fails": 41
   },
   "gh:okta": {
    "fails": 0,
    "initialized": true
   },
   "gh:openfinancial": {
-   "fails": 40
+   "fails": 41
   },
   "gh:perfios": {
-   "fails": 40
+   "fails": 41
   },
   "gh:pinelabs": {
-   "fails": 40
+   "fails": 41
   },
   "gh:plaid": {
-   "fails": 40
+   "fails": 41
   },
   "gh:plumhq": {
-   "fails": 40
+   "fails": 41
   },
   "gh:postman": {
-   "fails": 40
+   "fails": 41
   },
   "gh:razorpaysoftwareprivatelimited": {
    "fails": 0,
    "initialized": true
   },
   "gh:rippling": {
-   "fails": 40
+   "fails": 41
   },
   "gh:robinhood": {
    "fails": 0,
@@ -12973,23 +12973,23 @@
    "initialized": true
   },
   "gh:setu": {
-   "fails": 40
+   "fails": 41
   },
   "gh:signzy": {
-   "fails": 40
+   "fails": 41
   },
   "gh:slice": {
    "fails": 0,
    "initialized": true
   },
   "gh:smallcase": {
-   "fails": 40
+   "fails": 41
   },
   "gh:splunk": {
-   "fails": 40
+   "fails": 41
   },
   "gh:sprinklr": {
-   "fails": 40
+   "fails": 41
   },
   "gh:stripe": {
    "fails": 0,
@@ -13000,68 +13000,68 @@
    "initialized": true
   },
   "gh:turtlemint": {
-   "fails": 40
+   "fails": 41
   },
   "gh:twilio": {
    "fails": 0,
    "initialized": true
   },
   "gh:uniphore": {
-   "fails": 40
+   "fails": 41
   },
   "gh:upstox": {
-   "fails": 40
+   "fails": 41
   },
   "gh:volopay": {
-   "fails": 40
+   "fails": 41
   },
   "gh:whatfix": {
-   "fails": 40
+   "fails": 41
   },
   "gh:yellowai": {
-   "fails": 40
+   "fails": 41
   },
   "gh:yubi": {
-   "fails": 40
+   "fails": 41
   },
   "gh:zendesk": {
-   "fails": 40
+   "fails": 41
   },
   "gh:zscaler": {
    "fails": 0,
    "initialized": true
   },
   "lv:1mg": {
-   "fails": 40
+   "fails": 41
   },
   "lv:atherenergy": {
-   "fails": 40
+   "fails": 41
   },
   "lv:blackbuck": {
-   "fails": 40
+   "fails": 41
   },
   "lv:cred": {
    "fails": 0,
    "initialized": true
   },
   "lv:curefit": {
-   "fails": 40
+   "fails": 41
   },
   "lv:dailyhunt": {
-   "fails": 40
+   "fails": 41
   },
   "lv:delhivery": {
-   "fails": 40
+   "fails": 41
   },
   "lv:fampay": {
    "fails": 0,
    "initialized": true
   },
   "lv:fareye": {
-   "fails": 40
+   "fails": 41
   },
   "lv:fourkites": {
-   "fails": 40
+   "fails": 41
   },
   "lv:greenlight": {
    "fails": 0,
@@ -13072,73 +13072,73 @@
    "initialized": true
   },
   "lv:jumbotail": {
-   "fails": 40
+   "fails": 41
   },
   "lv:khatabook": {
-   "fails": 40
+   "fails": 41
   },
   "lv:kukufm": {
-   "fails": 40
+   "fails": 41
   },
   "lv:licious": {
-   "fails": 40
+   "fails": 41
   },
   "lv:locus": {
-   "fails": 40
+   "fails": 41
   },
   "lv:medibuddy": {
-   "fails": 40
+   "fails": 41
   },
   "lv:meesho": {
    "fails": 0,
    "initialized": true
   },
   "lv:navi": {
-   "fails": 40
+   "fails": 41
   },
   "lv:ninjacart": {
-   "fails": 40
+   "fails": 41
   },
   "lv:paytm": {
    "fails": 0,
    "initialized": true
   },
   "lv:pharmeasy": {
-   "fails": 40
+   "fails": 41
   },
   "lv:porter": {
    "fails": 0,
    "initialized": true
   },
   "lv:practo": {
-   "fails": 40
+   "fails": 41
   },
   "lv:pratilipi": {
-   "fails": 40
+   "fails": 41
   },
   "lv:sharechat": {
-   "fails": 40
+   "fails": 41
   },
   "lv:shiprocket": {
-   "fails": 40
+   "fails": 41
   },
   "lv:tekion": {
-   "fails": 40
+   "fails": 41
   },
   "lv:udaan": {
-   "fails": 40
+   "fails": 41
   },
   "lv:ultrahuman": {
-   "fails": 40
+   "fails": 41
   },
   "lv:urbancompany": {
-   "fails": 40
+   "fails": 41
   },
   "lv:wakefit": {
-   "fails": 40
+   "fails": 41
   },
   "lv:zepto": {
-   "fails": 40
+   "fails": 41
   },
   "lv:zeta": {
    "fails": 0,
@@ -13212,7 +13212,7 @@
   "wd:https://adobe.wd5.myworkdayjobs.com/external_experienced": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-25T07:27:20.088463+00:00"
+   "last_try": "2026-12-25T15:19:02.155140+00:00"
   },
   "wd:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers": {
    "last_try": "2026-12-25T07:27:50.444233+00:00"
@@ -13230,45 +13230,45 @@
   "wd:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-25T00:56:49.669703+00:00"
+   "last_try": "2026-12-25T15:17:34.047609+00:00"
   },
   "wd:https://ms.wd5.myworkdayjobs.com/External": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-25T00:55:54.609724+00:00"
+   "last_try": "2026-12-25T15:16:39.058658+00:00"
   },
   "wd:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
-   "last_try": "2026-12-25T00:56:09.780586+00:00"
+   "last_try": "2026-12-25T15:16:54.411892+00:00"
   },
   "wd:https://paypal.wd1.myworkdayjobs.com/jobs": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-25T07:27:04.911455+00:00"
+   "last_try": "2026-12-25T15:18:40.066485+00:00"
   },
   "wd:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-25T00:56:34.388851+00:00"
+   "last_try": "2026-12-25T15:17:18.810896+00:00"
   },
   "wd:https://target.wd5.myworkdayjobs.com/targetcareers": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-25T07:27:35.276332+00:00"
+   "last_try": "2026-12-25T15:19:17.333564+00:00"
   },
   "wd:https://visa.wd5.myworkdayjobs.com/Visa": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-25T00:55:41.853830+00:00"
+   "last_try": "2026-12-25T15:16:23.687962+00:00"
   },
   "wd:https://walmart.wd504.myworkdayjobs.com/WalmartExternal": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-25T07:26:49.438138+00:00"
+   "last_try": "2026-12-25T15:18:24.867308+00:00"
   },
   "wd:https://workday.wd5.myworkdayjobs.com/Workday": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-25T07:26:14.157910+00:00"
+   "last_try": "2026-12-25T15:17:49.364109+00:00"
   }
  }
 }
