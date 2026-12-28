@@ -5,6 +5,7 @@ import re
 import smtplib
 import sys
 import time
+import uuid
 from email.message import EmailMessage
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
@@ -252,7 +253,7 @@ WORKDAY = [
     # ("Sabre", ""),
     # ("BlackLine", ""),
     # ("Vertex", ""),
-    # Goldman Sachs (higher.gs.com) and JPMorgan Chase (Oracle careers) are not on Workday.
+    # Goldman Sachs is read by goldman_jobs() above. JPMorgan Chase (Oracle careers) is not on Workday.
 ]
 
 # ---------- YOUR TIERS (a direction, not a rule; see the Company Tiers document) ----------
@@ -463,12 +464,74 @@ def workday_jobs(company, careers_url, deadline):
     return jobs
 
 
+# ---------- GOLDMAN SACHS (own careers site, higher.gs.com) ----------
+# Goldman is not on Greenhouse, Lever, Ashby or Workday. Its careers page asks a GraphQL
+# service for the job list. The query below is the same one the page itself sends
+# (seen in the browser's Network tab on 28 Dec 2026). If Goldman changes its site this
+# reader will fail and the usual "source is broken" alert will tell you.
+GS_API = "https://api-higher.gs.com/gateway/api/v1/graphql"
+GS_PAGE_SIZE = 20
+GS_MAX_PAGES = 15            # 300 jobs at most per run
+GS_DELAY = 2                 # seconds between requests
+GS_QUERY = ("query GetRoles($searchQueryInput: RoleSearchQueryInput!) {\n"
+            "  roleSearch(searchQueryInput: $searchQueryInput) {\n    totalCount\n    items {\n"
+            "      roleId\n      corporateTitle\n      jobTitle\n      jobFunction\n"
+            "      locations {\n        primary\n        state\n        country\n        city\n      }\n"
+            "      status\n      division\n      skills\n    }\n  }\n}")
+GS_INDIA = [{"filter": "India", "subFilters": [
+    {"filter": "Karnataka", "subFilters": [{"filter": "Bengaluru", "subFilters": []}]},
+    {"filter": "Maharashtra", "subFilters": [{"filter": "Mumbai", "subFilters": []}]},
+    {"filter": "Telangana", "subFilters": [{"filter": "Hyderabad", "subFilters": []}]}]}]
+
+
+def goldman_jobs(company):
+    jobs, seen_ids = [], set()
+    for page_number in range(GS_MAX_PAGES):
+        body = {"operationName": "GetRoles", "query": GS_QUERY, "variables": {"searchQueryInput": {
+            "page": {"pageSize": GS_PAGE_SIZE, "pageNumber": page_number},
+            "sort": {"sortStrategy": "RELEVANCE", "sortOrder": "DESC"},
+            "filters": [{"filterCategoryType": "LOCATION", "filters": GS_INDIA}],
+            "experiences": ["EARLY_CAREER", "PROFESSIONAL"], "searchTerm": ""}}}
+        headers = {"Content-Type": "application/json", "Origin": "https://higher.gs.com",
+                   "Referer": "https://higher.gs.com/",
+                   "x-higher-request-id": str(uuid.uuid4()), "x-higher-session-id": str(uuid.uuid4())}
+        time.sleep(GS_DELAY)
+        response = session.post(GS_API, json=body, headers=headers, timeout=30)
+        response.raise_for_status()
+        payload = response.json()
+        if payload.get("errors"):
+            raise ValueError(f"Goldman GraphQL error: {str(payload['errors'])[:200]}")
+        result = (payload.get("data") or {}).get("roleSearch") or {}
+        items = result.get("items") or []
+        for item in items:
+            role_id = str(item.get("roleId") or "")
+            if not role_id or role_id in seen_ids or item.get("status") not in (None, "POSTED", "OPEN"):
+                continue
+            seen_ids.add(role_id)
+            number = (item.get("externalSource") or {}).get("sourceId") or role_id.split("_")[0]
+            places = [", ".join(p for p in (loc.get("city"), loc.get("state"), loc.get("country")) if p)
+                      for loc in (item.get("locations") or [])]
+            # The level (Analyst, Associate, Vice President) goes into the title, so the normal
+            # title filter drops Vice President and above and keeps Analyst and Associate.
+            title = f"{item.get('jobTitle') or ''} ({item.get('corporateTitle') or ''}) - {item.get('jobFunction') or ''}"
+            info = " ".join(str(x) for x in (item.get("division"), item.get("jobFunction"),
+                                             " ".join(item.get("skills") or [])) if x)
+            job = make_job("gs", role_id, company, title, "; ".join(places) or "India",
+                           f"https://higher.gs.com/roles/{number}", desc=info)
+            job["skill_free"] = True  # the list has no full description: judge by title and level
+            jobs.append(job)
+        if len(items) < GS_PAGE_SIZE or len(seen_ids) >= (result.get("totalCount") or 0):
+            break
+    return jobs
+
+
 def board_sources():
     groups = (("gh", GREENHOUSE, greenhouse_jobs), ("lv", LEVER, lever_jobs),
               ("as", ASHBY, ashby_jobs), ("sr", SMARTRECRUITERS, smartrecruiters_jobs))
     return [(f"{prefix}:{slug}", company, partial(fetcher, slug, company))
             for prefix, companies, fetcher in groups
-            for slug, company in companies.items()]
+            for slug, company in companies.items()] + [
+        ("gs:higher.gs.com", "Goldman Sachs", partial(goldman_jobs, "Goldman Sachs"))]
 
 
 def workday_sources(deadline):
@@ -650,7 +713,8 @@ def process(jobs, state, started):
                 continue
 
         years = experience_range(job["desc"])
-        if (LOCATION_REGEX.search(job["location"]) and SKILL_DESC_REGEX.search(job["desc"])
+        if (LOCATION_REGEX.search(job["location"])
+                and (job.get("skill_free") or SKILL_DESC_REGEX.search(job["desc"]))
                 and experience_ok(years)):
             if not send_telegram(format_alert(job, years)):
                 continue  # not marked as seen, so it is retried next run
