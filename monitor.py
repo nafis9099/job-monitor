@@ -2,8 +2,10 @@ import html
 import json
 import os
 import re
+import smtplib
 import sys
 import time
+from email.message import EmailMessage
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from functools import partial
@@ -21,6 +23,12 @@ except ImportError:  # e.g. GitHub Actions, where only `requests` is installed
 
 TELEGRAM_BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"].strip().strip("\"'")
 TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"].strip().strip("\"'")
+# Optional email copy of every alert, so Claude can read the jobs through the Gmail connector.
+# Leave these three secrets unset and nothing changes: only Telegram is used.
+SMTP_USER = os.environ.get("SMTP_USER", "").strip()                 # sending Gmail address
+SMTP_APP_PASSWORD = os.environ.get("SMTP_APP_PASSWORD", "").replace(" ", "").strip()  # Gmail app password
+EMAIL_TO = os.environ.get("EMAIL_TO", "").strip()                   # the alerts-only address
+SENT_THIS_RUN = []           # (job, years) pairs that were sent to Telegram in this run
 STATE_FILE = "seen_jobs.json"
 MAX_ALERTS_PER_RUN = 30      # leftovers are sent on the next run (avoids Telegram rate limits)
 MAX_RETRIES = 3              # give up on a job whose description keeps failing to load
@@ -38,7 +46,7 @@ MAX_DESC_FETCHES_PER_RUN = 250  # cap on description downloads per run; the rest
 
 # ---------- EXPERIENCE FILTER (Tuned for 3 YOE) ----------
 MIN_YEARS = 2          # skip jobs whose MAXIMUM stated experience is below this
-MAX_YEARS = 5          # skip jobs whose MINIMUM stated experience is above this
+MAX_YEARS = 4          # skip jobs whose MINIMUM stated experience is above this
 ALLOW_UNKNOWN = True   # True: still alert when the posting doesn't state years of experience
 
 # ---------- HTTP session with retries ----------
@@ -71,7 +79,8 @@ ROLE_REGEX = re.compile(
 )
 EXCLUDE_REGEX = re.compile(
     r"\b(sales|account\s+executive|marketing|recruit\w*|counsel|legal|payroll|"
-    r"customer\s+success|solutions?\s+(architect|consultant))\b",
+    r"customer\s+success|solutions?\s+(architect|consultant)|"
+    r"test(er|ing)?|qa|sdet|quality\s+(assurance|engineer))\b",
     re.I,
 )
 JUNIOR_TITLE = re.compile(
@@ -86,7 +95,7 @@ TOO_SENIOR_TITLE = re.compile(
 
 # Strict Description Skill Filter: Must mention Java/Spring OR Agentic AI/LLM/Kafka
 SKILL_DESC_REGEX = re.compile(
-    r"\b(java|spring\s*boot|spring\s*ai|langchain4j|agentic|ai\s*agent|tool\s*calling|"
+    r"\b(java|spring(\s*(boot|ai|framework|mvc|data|security|cloud|batch))?|hibernate|jpa|langchain4j|agentic|ai\s*agent|tool\s*calling|"
     r"mcp|model\s*context\s*protocol|llm|generative\s*ai|\brag\b|pgvector|kafka|microservices)\b",
     re.I,
 )
@@ -295,7 +304,7 @@ WORKDAY = [
     ("Cisco", "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers"),
     ("Accenture", "https://accenture.wd103.myworkdayjobs.com/AccentureCareers"),
     ("Bank of America", "https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum"),
-    # Best guesses, not confirmed: run `python job_monitor.py --check`
+    # Best guesses, not confirmed: run `python monitor.py --check`
     ("Intel", "https://intel.wd1.myworkdayjobs.com/External"),
     ("Visa", "https://visa.wd5.myworkdayjobs.com/Visa"),
     ("Morgan Stanley", "https://ms.wd5.myworkdayjobs.com/External"),
@@ -306,6 +315,29 @@ WORKDAY = [
     # ("Vertex", ""),
     # Goldman Sachs (higher.gs.com) and JPMorgan Chase (Oracle careers) are not on Workday.
 ]
+
+# ---------- YOUR TIERS (a direction, not a rule; see the Company Tiers document) ----------
+# Shown on every alert so you can see at once where a job sits. Names must match the display
+# names used in the dictionaries above. Companies not listed here show as "Other".
+TIERS = {
+    "Tier 3 (top target)": {"Morgan Stanley", "Deutsche Bank", "Goldman Sachs", "JPMorgan Chase",
+        "Wells Fargo", "Bank of America", "PhonePe", "Razorpay", "CRED", "Visa", "PayPal",
+        "American Express"},
+    "Tier 2 (mid-range)": {"Citi", "HSBC", "Standard Chartered", "Barclays", "Fidelity", "BlackRock",
+        "Intuit", "Remitly", "Kotak Mahindra Bank", "IDFC FIRST Bank", "Pine Labs", "Juspay", "Zeta",
+        "Navi", "Groww", "Zerodha", "Paytm", "MobiKwik", "PolicyBazaar", "Perfios", "Signzy",
+        "Smallcase", "Mastercard"},
+    "Tier 1 (practice)": {"TCS", "Infosys", "Wipro", "HCLTech", "Tech Mahindra", "Cognizant",
+        "Capgemini", "Accenture", "EPAM Systems", "Publicis Sapient"},
+}
+
+
+def tier_of(company):
+    for label, names in TIERS.items():
+        if company in names:
+            return label
+    return "Other"
+
 
 # ---------- SAFETY ----------
 def redact(text: str) -> str:
@@ -570,10 +602,39 @@ def format_alert(job, years):
         low, high = years
         experience = f"{low}+ years" if high is None else f"{low}-{high} years"
     return (f"🆕 <b>{html.escape(job['title'])}</b>\n"
-            f"🏢 {html.escape(job['company'])}\n"
+            f"🏢 {html.escape(job['company'])}  ·  {tier_of(job['company'])}\n"
             f"📍 {html.escape(job['location'])}\n"
             f"🧭 Experience: {experience}\n"
             f"🔗 {html.escape(job['url'])}")
+
+
+def format_email_line(job, years):
+    if years is None:
+        experience = "not stated"
+    else:
+        low, high = years
+        experience = f"{low}+ years" if high is None else f"{low}-{high} years"
+    return (f"{job['title']}\nCompany: {job['company']} ({tier_of(job['company'])})\nLocation: {job['location']}\n"
+            f"Experience: {experience}\nLink: {job['url']}\n")
+
+
+def send_email_digest(items):
+    """One email per run with all new matching jobs. Does nothing unless the three secrets are set."""
+    if not (items and SMTP_USER and SMTP_APP_PASSWORD and EMAIL_TO):
+        return False
+    message = EmailMessage()
+    message["Subject"] = f"[JobAlert] {len(items)} new job(s)"
+    message["From"] = SMTP_USER
+    message["To"] = EMAIL_TO
+    message.set_content("\n".join(format_email_line(job, years) for job, years in items))
+    try:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as server:
+            server.login(SMTP_USER, SMTP_APP_PASSWORD)
+            server.send_message(message)
+        return True
+    except Exception as error:  # an email problem must never stop the Telegram alerts
+        print(str(error).replace(SMTP_APP_PASSWORD, "***"))
+        return False
 
 
 # ---------- MAIN ----------
@@ -654,6 +715,7 @@ def process(jobs, state, started):
             if not send_telegram(format_alert(job, years)):
                 continue  # not marked as seen, so it is retried next run
             sent += 1
+            SENT_THIS_RUN.append((job, years))
             time.sleep(1.1)
         state["seen"][job["id"]] = today()
         state["retries"].pop(job["id"], None)
@@ -680,6 +742,7 @@ def main():
     try:
         jobs, broken = collect(state)
         sent = process(jobs, state, started)
+        send_email_digest(SENT_THIS_RUN)
         if broken:
             names = "\n".join(html.escape(name) for name in broken)
             send_telegram(f"⚠️ Failed {FAIL_ALERT_AFTER} runs in a row:\n{names}")

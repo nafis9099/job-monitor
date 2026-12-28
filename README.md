@@ -1,6 +1,6 @@
 # Job Monitor
 
-A personal job alert bot. It checks the careers pages of a list of companies every 20 minutes using GitHub Actions, filters the postings by role, location and years of experience, and sends matching jobs to you on Telegram. It costs nothing to run and needs no server.
+A personal job alert bot. It checks the careers pages of a list of companies every 25 minutes using GitHub Actions, filters the postings by role, location and years of experience, and sends matching jobs to you on Telegram. It costs nothing to run and needs no server.
 
 ## How it works
 
@@ -34,8 +34,9 @@ The same role listed in several cities is merged into one alert.
 | `monitor.py` | The monitor itself. Company lists and filter settings are at the top. |
 | `check_slugs.py` | Tests that company slugs work and discovers which platform a company uses. |
 | `seen_jobs.json` | State: jobs already handled, retry counts and source failure counts. Auto-managed. |
-| `.github/workflows/job-monitor.yml` | Scheduled workflow that runs the monitor. |
-| `.github/workflows/check-slugs.yml` | Manual workflow that runs the slug checker. |
+| `.github/workflows/job_monitor.yml` | Scheduled workflow that runs the monitor. |
+| `.github/workflows/discover_slugs.yml` | Manual workflow that runs `discover.py`. |
+| `discover.py` | Finds the right job-board address for companies that fail with 404, and tries extra company names. Sends nothing. |
 
 ## Setup
 
@@ -56,18 +57,34 @@ Go to **Settings → Actions → General → Workflow permissions** and choose *
 ### 4. Add the files and run
 Push the files above to the repo, then open the **Actions** tab, pick **Job Monitor** and click **Run workflow**. After that it runs on its schedule.
 
+## Email copy (optional)
+
+Set three more repo secrets and the bot also sends one email per run that lists the new matching jobs. This lets Claude read them through its Gmail connector.
+
+| Secret | Value |
+|---|---|
+| `SMTP_USER` | The sending Gmail address (separate from the one that receives). |
+| `SMTP_APP_PASSWORD` | A Gmail app password for that sending address. Never put it in code or chat. |
+| `EMAIL_TO` | The alerts-only Gmail address. |
+
+If any of the three is missing, nothing is emailed and Telegram works as before.
+
+## Tier labels
+
+Each alert shows a tier (Tier 3 top target, Tier 2 mid-range, Tier 1 practice, or Other). The names are in the `TIERS` dictionary in `monitor.py`. A tier is a label only; every company still alerts.
+
 ## Settings
 
 All of these are constants at the top of `monitor.py`.
 
 | Setting | Default | Meaning |
 |---|---|---|
-| `MIN_YEARS` | `1` | Skip jobs whose maximum stated experience is below this. "0-2 years" still passes. |
+| `MIN_YEARS` | `2` | Skip jobs whose maximum stated experience is below this. "0-2 years" still passes. |
 | `MAX_YEARS` | `4` | Skip jobs whose minimum stated experience is above this. Use `99` for no limit. |
 | `ALLOW_UNKNOWN` | `True` | Still alert when the posting doesn't state years of experience. |
 | `BACKFILL_EXISTING` | `True` | Alert for matching roles that already exist when a company is first seen. `False` records them silently and alerts only on new postings. |
-| `MAX_ALERTS_PER_RUN` | `25` | Alerts sent per run. The rest are sent on later runs. |
-| `MAX_DESC_FETCHES_PER_RUN` | `150` | Cap on job descriptions downloaded per run. |
+| `MAX_ALERTS_PER_RUN` | `30` | Alerts sent per run. The rest are sent on later runs. |
+| `MAX_DESC_FETCHES_PER_RUN` | `250` | Cap on job descriptions downloaded per run. |
 | `MAX_RETRIES` | `3` | Runs to retry a job whose description fails to load, before giving up. |
 | `FAIL_ALERT_AFTER` | `3` | Telegram alert when a company source fails this many runs in a row. |
 | `PRUNE_AFTER_DAYS` | `45` | Forget job IDs not seen for this long. |

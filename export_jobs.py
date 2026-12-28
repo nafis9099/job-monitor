@@ -1,18 +1,30 @@
 import csv
-from monitor import *  # reuses your fetchers and filters; needs the Telegram env vars set
+from monitor import *  # needs the two Telegram env vars set, but sends nothing
 
 sources = (
-    [(fetch_greenhouse, (s, n)) for s, n in GREENHOUSE.items()]
-    + [(fetch_lever, (s, n)) for s, n in LEVER.items()]
-    + [(fetch_ashby, (s, n)) for s, n in ASHBY.items()]
-    + [(fetch_smartrecruiters, (s, n)) for s, n in SMARTRECRUITERS.items()]
-    + [(fetch_workday, cfg) for cfg in WORKDAY]
+    [(greenhouse_jobs, (s, n)) for s, n in GREENHOUSE.items()]
+    + [(lever_jobs, (s, n)) for s, n in LEVER.items()]
+    + [(ashby_jobs, (s, n)) for s, n in ASHBY.items()]
+    + [(smartrecruiters_jobs, (s, n)) for s, n in SMARTRECRUITERS.items()]
 )
+
+
+def matches(job):
+    """Same filters as the alerts, but only for jobs whose description is already loaded."""
+    if not title_ok(job["title"]) or not LOCATION_REGEX.search(job["location"]):
+        return False
+    if job["desc"] is None:
+        try:
+            job.update(job["fetch"]())
+        except Exception:
+            return False
+    return bool(SKILL_DESC_REGEX.search(job["desc"])) and experience_ok(experience_range(job["desc"]))
+
 
 rows = []
 for fn, args in sources:
     try:
-        rows += [j for j in fn(*args) if matches_filters(j)]
+        rows += [j for j in fn(*args) if matches(j)]
     except Exception as e:
         print("failed:", args[0], e)
 
