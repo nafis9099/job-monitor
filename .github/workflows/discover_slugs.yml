@@ -1,0 +1,21 @@
+name: Discover Job Slugs
+
+# Manual only. Reads public job-board APIs, sends nothing, changes no file.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Discover
+        run: python discover.py
