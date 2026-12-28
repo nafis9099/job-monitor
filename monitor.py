@@ -10,7 +10,7 @@ from email.message import EmailMessage
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from functools import partial
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse
 
 import requests
 from requests.adapters import HTTPAdapter
@@ -537,20 +537,21 @@ JPM_MAX_PAGES = 12           # 300 jobs at most per run
 JPM_DELAY = 2
 
 
-def jpmorgan_jobs(company):
+def oracle_jobs(company, host, site, location_id, page_size, job_url):
+    """Oracle Recruiting Cloud list (JPMorgan, American Express). job_url has {id} in it."""
     jobs, seen_ids, total = [], set(), None
     for page in range(JPM_MAX_PAGES):
-        finder = (f"findReqs;siteNumber={JPM_SITE},"
+        finder = (f"findReqs;siteNumber={site},"
                   "facetsList=WORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3B"
                   "ORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS%3BLOCATIONS,"
-                  f"limit={JPM_PAGE_SIZE},offset={page * JPM_PAGE_SIZE},locationId={JPM_INDIA},"
+                  f"limit={page_size},offset={page * page_size},locationId={location_id},"
                   "sortBy=POSTING_DATES_DESC")
-        url = (f"{JPM_HOST}/hcmRestApi/resources/latest/recruitingCEJobRequisitions"
+        url = (f"{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions"
                f"?onlyData=true&expand=requisitionList.workLocation,requisitionList.secondaryLocations"
                f"&finder={finder}")
         time.sleep(JPM_DELAY)
         response = session.get(url, timeout=30, headers={"Accept": "application/json",
-                                                         "Referer": JPM_HOST + "/"})
+                                                         "Referer": host + "/"})
         response.raise_for_status()
         entry = (response.json().get("items") or [{}])[0]
         total = entry.get("TotalJobsCount", total)
@@ -565,16 +566,115 @@ def jpmorgan_jobs(company):
             family = item.get("JobFamily") or ""
             # The job family goes into the title so the normal title filter can see it.
             # Titles with Lead, Director and similar words are dropped as too senior.
-            title = f"{item.get('Title') or ''} - {family}"
+            title = f"{item.get('Title') or ''} - {family}" if family else (item.get("Title") or "")
             info = " ".join(x for x in (family, item.get("JobFunction"),
                                         item.get("ShortDescriptionStr")) if x)
-            job = make_job("jp", job_id, company, title,
+            job = make_job("jp" if "jpmc" in host else "or", job_id, company, title,
                            "; ".join(p for p in places if p) or "India",
-                           f"{JPM_HOST}/hcmUI/CandidateExperience/en/sites/{JPM_SITE}/job/{job_id}",
-                           desc=info)
+                           job_url.format(id=job_id), desc=info)
             job["skill_free"] = True  # the list has only a short description: judge by title
             jobs.append(job)
-        if len(listing) < JPM_PAGE_SIZE or len(seen_ids) >= (total or 0):
+        if len(listing) < page_size or len(seen_ids) >= (total or 0):
+            break
+    return jobs
+
+
+def jpmorgan_jobs(company):
+    return oracle_jobs(company, JPM_HOST, JPM_SITE, JPM_INDIA, JPM_PAGE_SIZE,
+                       f"{JPM_HOST}/hcmUI/CandidateExperience/en/sites/{JPM_SITE}/job/{{id}}")
+
+
+# American Express: same Oracle system. Address seen in the user's Network tab on 28 Dec 2026.
+# locationId 300000000228786 is expected to be India (to be confirmed from the response).
+AMEX_HOST = "https://egug.fa.us2.oraclecloud.com"
+
+
+def amex_jobs(company):
+    return oracle_jobs(company, AMEX_HOST, "CX_1", "300000000228786", 10,
+                       "https://careers.americanexpress.com/en/sites/CX_1/jobs/preview/{id}")
+
+
+# ---------- HSBC (Eightfold careers platform, portal.careers.hsbc.com) ----------
+# The careers page asks this public Eightfold address for the job list (seen in the browser's
+# Network tab on 28 Dec 2026). The list has no description and no years of experience.
+HSBC_API = "https://portal.careers.hsbc.com/api/apply/v2/jobs"
+HSBC_PAGE_SIZE = 10
+HSBC_MAX_PAGES = 20          # 200 jobs at most per run
+HSBC_DELAY = 2
+
+
+def hsbc_jobs(company):
+    jobs, seen_ids, total = [], set(), None
+    for page in range(HSBC_MAX_PAGES):
+        params = {"domain": "hsbc.com", "start": page * HSBC_PAGE_SIZE, "num": HSBC_PAGE_SIZE,
+                  "location": "India", "sort_by": "relevance"}
+        time.sleep(HSBC_DELAY)
+        response = session.get(HSBC_API, params=params, timeout=30,
+                               headers={"Accept": "application/json"})
+        response.raise_for_status()
+        payload = response.json()
+        total = payload.get("count", total)
+        listing = payload.get("positions") or []
+        for item in listing:
+            job_id = str(item.get("id") or "")
+            if not job_id or job_id in seen_ids:
+                continue
+            seen_ids.add(job_id)
+            name = item.get("name") or item.get("posting_name") or ""
+            unit = item.get("department") or item.get("business_unit") or ""
+            place = item.get("location") or "; ".join(item.get("locations") or []) or "India"
+            url = item.get("canonicalPositionUrl") or f"https://portal.careers.hsbc.com/careers/job/{job_id}"
+            job = make_job("hs", job_id, company, name, place, url,
+                           desc=" ".join(x for x in (name, unit, item.get("business_unit")) if x))
+            job["skill_free"] = True  # no description in the list: judge by title
+            jobs.append(job)
+        if len(listing) < HSBC_PAGE_SIZE or len(seen_ids) >= (total or 0):
+            break
+    return jobs
+
+
+# ---------- STANDARD CHARTERED (SAP SuccessFactors career site, jobs.standardchartered.com) ----------
+# The search page asks this address for the job list with a POST (seen in the browser's Network
+# tab on 28 Dec 2026). Page numbers start at 0. The list has no years of experience.
+SC_HOST = "https://jobs.standardchartered.com"
+SC_API = SC_HOST + "/services/recruiting/v1/jobs"
+SC_MAX_PAGES = 30
+SC_DELAY = 2
+
+
+def standard_chartered_jobs(company):
+    jobs, seen_ids = [], set()
+    for page in range(SC_MAX_PAGES):
+        body = {"locale": "en_GB", "pageNumber": page, "sortBy": "", "keywords": "INDIA",
+                "location": "", "facetFilters": {}, "brand": "", "categoryId": 0,
+                "alertId": "", "rcmCandidateId": "", "skills": []}
+        time.sleep(SC_DELAY)
+        response = session.post(SC_API, json=body, timeout=30, headers={
+            "Content-Type": "application/json", "Origin": SC_HOST,
+            "Referer": SC_HOST + "/search/?q=INDIA&locationsearch=&skillsSearch=false"})
+        response.raise_for_status()
+        results = response.json().get("jobSearchResult") or []
+        new_on_page = 0
+        for entry in results:
+            item = entry.get("response") or {}
+            job_id = str(item.get("id") or "")
+            if not job_id or job_id in seen_ids:
+                continue
+            seen_ids.add(job_id)
+            new_on_page += 1
+            title = item.get("unifiedStandardTitle") or ""
+            area = " ".join(item.get("mfield1") or [])
+            place = "; ".join(x.strip() for x in (item.get("jobLocationShort") or [])) \
+                + " | " + ", ".join(item.get("jobLocationCountry") or [])
+            # Job page address format confirmed by the user: /job/<urlTitle>/<id>-en_GB
+            url_title = item.get("unifiedUrlTitle") or item.get("urlTitle")
+            link = (f"{SC_HOST}/job/{url_title}/{job_id}-en_GB" if url_title else
+                    f"{SC_HOST}/search/?q={quote(title)}&locationsearch=&skillsSearch=false")
+            job = make_job("sc", job_id, company, f"{title} - {area}".strip(" -"), place, link,
+                           desc=f"{title} {area}")
+            job["skill_free"] = True  # no description in the list: judge by title
+            jobs.append(job)
+        if not results or new_on_page == 0:
             break
     return jobs
 
@@ -586,7 +686,11 @@ def board_sources():
             for prefix, companies, fetcher in groups
             for slug, company in companies.items()] + [
         ("gs:higher.gs.com", "Goldman Sachs", partial(goldman_jobs, "Goldman Sachs")),
-        ("jp:jpmc.fa.oraclecloud.com", "JPMorgan Chase", partial(jpmorgan_jobs, "JPMorgan Chase"))]
+        ("jp:jpmc.fa.oraclecloud.com", "JPMorgan Chase", partial(jpmorgan_jobs, "JPMorgan Chase")),
+        ("hs:portal.careers.hsbc.com", "HSBC", partial(hsbc_jobs, "HSBC")),
+        ("or:egug.fa.us2.oraclecloud.com", "American Express", partial(amex_jobs, "American Express")),
+        ("sc:jobs.standardchartered.com", "Standard Chartered",
+         partial(standard_chartered_jobs, "Standard Chartered"))]
 
 
 def workday_sources(deadline):
@@ -724,7 +828,7 @@ def collect(state):
                 broken.append(f"{company} ({key})")
             continue
         info["fails"] = 0
-        if key.startswith(("gs:", "jp:")):
+        if key.startswith(("gs:", "jp:", "hs:", "sc:", "or:")):
             print(f"{company}: {len(jobs)} jobs read")
         first_time = not info.get("initialized")
         info["initialized"] = True
