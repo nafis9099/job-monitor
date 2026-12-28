@@ -37,8 +37,8 @@ PRUNE_AFTER_DAYS = 45        # forget job IDs not seen in any successful fetch f
 WORKDAY_MAX_JOBS = 200       # max postings read per Workday company (20 per page)
 RUN_BUDGET_SECONDS = 480     # after this, no new job-description downloads (rest wait for next run)
 WORKDAY_BUDGET_SECONDS = 200 # max time spent listing Workday companies per run
-WORKDAY_PER_RUN = 10         # Workday companies fetched per run (oldest first, round-robin)
-WORKDAY_DELAY = 2.5          # seconds between Workday requests
+WORKDAY_PER_RUN = 6          # Workday companies fetched per run (oldest first, round-robin)
+WORKDAY_DELAY = 4            # seconds between Workday requests
 WORKDAY_SEARCH = "India"     # keyword sent to Workday, so the 200-job limit isn't used up abroad
 BACKFILL_EXISTING = True     # True: alert for matching roles that ALREADY exist when a company is
                              # first seen. False: silently record them, alert only on new postings.
@@ -136,62 +136,16 @@ GREENHOUSE = {
     "legion": "Legion",
     "cleoindia": "Cleo",
     "superapp": "SuperApp",
-    "coursera": "Coursera",
     # Added ₹17 LPA+ FinTechs, SaaS & AI Companies
     "slice": "Slice",
-    "jupiter": "Jupiter",
-    "smallcase": "Smallcase",
     "bitgo": "BitGo",
-    "epifi": "Fi Money",
-    "jar": "Jar",
-    "cashfree": "Cashfree Payments",
-    "juspay": "Juspay",
-    "setu": "Setu",
-    "pinelabs": "Pine Labs",
-    "kreditbee": "KreditBee",
-    "moneyview": "MoneyView",
-    "lendingkart": "Lendingkart",
-    "perfios": "Perfios",
-    "upstox": "Upstox",
-    "dhan": "Dhan",
-    "indmoney": "INDmoney",
-    "plumhq": "Plum",
-    "acko": "Acko",
-    "turtlemint": "Turtlemint",
-    "m2pfintech": "M2P Fintech",
-    "coindcx": "CoinDCX",
-    "coinswitch": "CoinSwitch",
-    "cleartax": "Clear (ClearTax)",
-    "okcredit": "OkCredit",
-    "openfinancial": "Open Financial",
-    "yubi": "Yubi",
-    "hyperverge": "HyperVerge",
-    "finbox": "Finbox",
-    "volopay": "Volopay",
-    "signzy": "Signzy",
-    "decentro": "Decentro",
-    "postman": "Postman",
-    "browserstack": "BrowserStack",
-    "chargebee": "Chargebee",
-    "icertis": "Icertis",
     "druva": "Druva",
-    "sprinklr": "Sprinklr",
-    "hasura": "Hasura",
-    "yellowai": "Yellow.ai",
-    "gupshup": "Gupshup",
-    "uniphore": "Uniphore",
-    "whatfix": "Whatfix",
-    "darwinbox": "Darwinbox",
-    "leadsquared": "LeadSquared",
-    "confluent": "Confluent",
-    "zendesk": "Zendesk",
-    "docusign": "DocuSign",
-    "splunk": "Splunk",
     "cloudflare": "Cloudflare",
     "robinhood": "Robinhood",
-    "plaid": "Plaid",
     "affirm": "Affirm",
-    "rippling": "Rippling",
+    # Found by Discover Job Slugs (28 Dec)
+    "fourkites": "FourKites",
+    "ADYEN": "Adyen",
 }
 
 # ==============================================================================
@@ -206,35 +160,10 @@ LEVER = {
     "paytm": "Paytm",
     "fampay": "FamPay",
     # Added ₹17 LPA+ Startups, Commerce & Logistics
-    "navi": "Navi",
     "greenlight": "Greenlight",
-    "khatabook": "Khatabook",
-    "zepto": "Zepto",
-    "urbancompany": "Urban Company",
-    "sharechat": "ShareChat",
-    "dailyhunt": "Dailyhunt",
-    "pratilipi": "Pratilipi",
-    "udaan": "Udaan",
-    "ninjacart": "Ninjacart",
-    "jumbotail": "Jumbotail",
-    "licious": "Licious",
-    "curefit": "Cure.fit",
-    "wakefit": "Wakefit",
-    "atherenergy": "Ather Energy",
-    "ultrahuman": "Ultrahuman",
-    "kukufm": "Kuku FM",
     "porter": "Porter",
-    "delhivery": "Delhivery",
-    "blackbuck": "BlackBuck",
-    "shiprocket": "Shiprocket",
-    "locus": "Locus",
-    "fareye": "FarEye",
-    "fourkites": "FourKites",
-    "practo": "Practo",
-    "pharmeasy": "PharmEasy",
-    "1mg": "Tata 1mg",
-    "medibuddy": "MediBuddy",
-    "tekion": "Tekion",
+    # Found by Discover Job Slugs (28 Dec)
+    "nium": "Nium",
 }
 
 # ==============================================================================
@@ -255,15 +184,12 @@ ASHBY = {
     "overview": "Overview",
     # Added ₹17 LPA+ AI & Modern Tech
     "bureau": "Bureau",
-    "krutrim": "Krutrim",
-    "haptik": "Haptik",
-    "hyperface": "Hyperface",
-    "tartanhq": "TartanHQ",
-    "karza": "Karza Technologies",
     "linear": "Linear",
-    "vercel": "Vercel",
     "supabase": "Supabase",
     "perplexity": "Perplexity",
+    # Found by Discover Job Slugs (28 Dec)
+    "TEKION": "Tekion",
+    "AIRWALLEX": "Airwallex",
 }
 
 # ==============================================================================
@@ -280,13 +206,10 @@ SMARTRECRUITERS = {
     "BoschGroup": "Bosch",
     # Added ₹17 LPA+ GCCs & Digital Engineering
     "Experian": "Experian",
-    "Equifax": "Equifax",
-    "TransUnion": "TransUnion",
-    "WesternUnion": "Western Union",
-    "PublicisSapient": "Publicis Sapient",
-    "EPAMSystems": "EPAM Systems",
-    "Adidas": "Adidas Tech",
-    "IKEA": "IKEA Tech",
+    # Found by Discover Job Slugs (28 Dec)
+    "LENDINGKART": "Lendingkart",
+    "UPSTOX": "Upstox",
+    "TURTLEMINT": "Turtlemint",
 }
 
 # ==============================================================================
@@ -304,7 +227,23 @@ WORKDAY = [
     ("Cisco", "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers"),
     ("Accenture", "https://accenture.wd103.myworkdayjobs.com/AccentureCareers"),
     ("Bank of America", "https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum"),
-    # Best guesses, not confirmed: run `python monitor.py --check`
+    # Added 28 Dec from the Perufitlife Workday list (16 Nov 2026). Not yet tested on live sites.
+    ("Deutsche Bank", "https://db.wd3.myworkdayjobs.com/DBWebsite"),
+    ("Citi", "https://citi.wd5.myworkdayjobs.com/2"),
+    ("Barclays", "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays"),
+    ("BlackRock", "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional"),
+    ("Fidelity", "https://fmr.wd1.myworkdayjobs.com/fidelitycareers"),
+    ("State Street", "https://statestreet.wd1.myworkdayjobs.com/Global"),
+    ("Wells Fargo", "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs"),
+    ("Remitly", "https://remitly.wd5.myworkdayjobs.com/Remitly_Careers"),
+    ("Postman", "https://postman.wd108.myworkdayjobs.com/careers"),
+    ("Sprinklr", "https://sprinklr.wd1.myworkdayjobs.com/careers"),
+    ("Zendesk", "https://zendesk.wd1.myworkdayjobs.com/zendesk"),
+    ("TransUnion", "https://transunion.wd5.myworkdayjobs.com/transunion"),
+    ("BrowserStack", "https://browserstack.wd3.myworkdayjobs.com/External"),
+    ("Uniphore", "https://uniphore.wd503.myworkdayjobs.com/Uniphore"),
+    ("Equifax", "https://equifax.wd5.myworkdayjobs.com/External"),
+    # Intel, Visa and Morgan Stanley addresses are confirmed by the Perufitlife list; run: run `python monitor.py --check`
     ("Intel", "https://intel.wd1.myworkdayjobs.com/External"),
     ("Visa", "https://visa.wd5.myworkdayjobs.com/Visa"),
     ("Morgan Stanley", "https://ms.wd5.myworkdayjobs.com/External"),
@@ -326,9 +265,10 @@ TIERS = {
     "Tier 2 (mid-range)": {"Citi", "HSBC", "Standard Chartered", "Barclays", "Fidelity", "BlackRock",
         "Intuit", "Remitly", "Kotak Mahindra Bank", "IDFC FIRST Bank", "Pine Labs", "Juspay", "Zeta",
         "Navi", "Groww", "Zerodha", "Paytm", "MobiKwik", "PolicyBazaar", "Perfios", "Signzy",
-        "Smallcase", "Mastercard"},
+        "Smallcase", "Mastercard", "State Street", "Adyen", "Airwallex", "Nium", "Tekion"},
     "Tier 1 (practice)": {"TCS", "Infosys", "Wipro", "HCLTech", "Tech Mahindra", "Cognizant",
-        "Capgemini", "Accenture", "EPAM Systems", "Publicis Sapient"},
+        "Capgemini", "Accenture", "EPAM Systems", "Publicis Sapient", "Upstox", "Lendingkart",
+        "Turtlemint", "FourKites"},
 }
 
 
