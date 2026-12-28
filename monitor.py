@@ -253,7 +253,7 @@ WORKDAY = [
     # ("Sabre", ""),
     # ("BlackLine", ""),
     # ("Vertex", ""),
-    # Goldman Sachs is read by goldman_jobs() above. JPMorgan Chase (Oracle careers) is not on Workday.
+    # Goldman Sachs is read by goldman_jobs() above. JPMorgan Chase is read by jpmorgan_jobs().
 ]
 
 # ---------- YOUR TIERS (a direction, not a rule; see the Company Tiers document) ----------
@@ -525,13 +525,68 @@ def goldman_jobs(company):
     return jobs
 
 
+# ---------- JPMORGAN CHASE (Oracle Recruiting Cloud, jpmc.fa.oraclecloud.com) ----------
+# Not on Workday. The careers page asks an Oracle REST address for the job list. This is the
+# same address the page itself uses (seen in the browser's Network tab on 28 Dec 2026).
+# locationId 300000000289360 is "India" (confirmed from the page's own location list).
+JPM_HOST = "https://jpmc.fa.oraclecloud.com"
+JPM_SITE = "CX_1001"
+JPM_INDIA = "300000000289360"
+JPM_PAGE_SIZE = 25
+JPM_MAX_PAGES = 12           # 300 jobs at most per run
+JPM_DELAY = 2
+
+
+def jpmorgan_jobs(company):
+    jobs, seen_ids, total = [], set(), None
+    for page in range(JPM_MAX_PAGES):
+        finder = (f"findReqs;siteNumber={JPM_SITE},"
+                  "facetsList=WORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3B"
+                  "ORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS%3BLOCATIONS,"
+                  f"limit={JPM_PAGE_SIZE},offset={page * JPM_PAGE_SIZE},locationId={JPM_INDIA},"
+                  "sortBy=POSTING_DATES_DESC")
+        url = (f"{JPM_HOST}/hcmRestApi/resources/latest/recruitingCEJobRequisitions"
+               f"?onlyData=true&expand=requisitionList.workLocation,requisitionList.secondaryLocations"
+               f"&finder={finder}")
+        time.sleep(JPM_DELAY)
+        response = session.get(url, timeout=30, headers={"Accept": "application/json",
+                                                         "Referer": JPM_HOST + "/"})
+        response.raise_for_status()
+        entry = (response.json().get("items") or [{}])[0]
+        total = entry.get("TotalJobsCount", total)
+        listing = entry.get("requisitionList") or []
+        for item in listing:
+            job_id = str(item.get("Id") or "")
+            if not job_id or job_id in seen_ids:
+                continue
+            seen_ids.add(job_id)
+            places = [item.get("PrimaryLocation")] + [
+                loc.get("Name") for loc in (item.get("secondaryLocations") or [])]
+            family = item.get("JobFamily") or ""
+            # The job family goes into the title so the normal title filter can see it.
+            # Titles with Lead, Director and similar words are dropped as too senior.
+            title = f"{item.get('Title') or ''} - {family}"
+            info = " ".join(x for x in (family, item.get("JobFunction"),
+                                        item.get("ShortDescriptionStr")) if x)
+            job = make_job("jp", job_id, company, title,
+                           "; ".join(p for p in places if p) or "India",
+                           f"{JPM_HOST}/hcmUI/CandidateExperience/en/sites/{JPM_SITE}/job/{job_id}",
+                           desc=info)
+            job["skill_free"] = True  # the list has only a short description: judge by title
+            jobs.append(job)
+        if len(listing) < JPM_PAGE_SIZE or len(seen_ids) >= (total or 0):
+            break
+    return jobs
+
+
 def board_sources():
     groups = (("gh", GREENHOUSE, greenhouse_jobs), ("lv", LEVER, lever_jobs),
               ("as", ASHBY, ashby_jobs), ("sr", SMARTRECRUITERS, smartrecruiters_jobs))
     return [(f"{prefix}:{slug}", company, partial(fetcher, slug, company))
             for prefix, companies, fetcher in groups
             for slug, company in companies.items()] + [
-        ("gs:higher.gs.com", "Goldman Sachs", partial(goldman_jobs, "Goldman Sachs"))]
+        ("gs:higher.gs.com", "Goldman Sachs", partial(goldman_jobs, "Goldman Sachs")),
+        ("jp:jpmc.fa.oraclecloud.com", "JPMorgan Chase", partial(jpmorgan_jobs, "JPMorgan Chase"))]
 
 
 def workday_sources(deadline):
@@ -669,6 +724,8 @@ def collect(state):
                 broken.append(f"{company} ({key})")
             continue
         info["fails"] = 0
+        if key.startswith(("gs:", "jp:")):
+            print(f"{company}: {len(jobs)} jobs read")
         first_time = not info.get("initialized")
         info["initialized"] = True
         for job in jobs:
