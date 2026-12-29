@@ -638,7 +638,7 @@ def hsbc_jobs(company):
 # tab on 28 Dec 2026). Page numbers start at 0. The list has no years of experience.
 SC_HOST = "https://jobs.standardchartered.com"
 SC_API = SC_HOST + "/services/recruiting/v1/jobs"
-SC_MAX_PAGES = 30
+SC_MAX_PAGES = 60
 SC_DELAY = 2
 
 
@@ -676,6 +676,7 @@ def standard_chartered_jobs(company):
             jobs.append(job)
         if not results or new_on_page == 0:
             break
+    print(f"Standard Chartered: {page + 1} pages asked, {len(jobs)} unique jobs")
     return jobs
 
 
