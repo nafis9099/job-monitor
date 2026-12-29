@@ -218,7 +218,7 @@
   "as:AIRWALLEX:65ee1003-ab57-4a19-a929-bd8f39697c32": "2026-12-29",
   "as:AIRWALLEX:664bb020-bdda-4004-8e6e-b7d504123f9b": "2026-12-29",
   "as:AIRWALLEX:6666ed49-4ce4-4b09-bc47-c9d385a82f59": "2026-12-29",
-  "as:AIRWALLEX:67137690-437f-4945-8e72-052e90e96157": "2026-12-28",
+  "as:AIRWALLEX:67137690-437f-4945-8e72-052e90e96157": "2026-12-29",
   "as:AIRWALLEX:6740fbbf-da73-4d34-a0a6-056058bdcff2": "2026-12-29",
   "as:AIRWALLEX:6756a65a-c7ff-4596-be9c-e63474283e8d": "2026-12-29",
   "as:AIRWALLEX:6951af84-e9f9-45d8-a2dd-95daa4227a67": "2026-12-29",
@@ -643,7 +643,7 @@
   "as:elevenlabs:0547cf3a-856f-4db2-8307-73db634c4096": "2026-12-29",
   "as:elevenlabs:062dba92-e25b-47ee-b119-aeca540f515f": "2026-12-29",
   "as:elevenlabs:09936411-899b-466d-aae7-54f6873caea0": "2026-12-18",
-  "as:elevenlabs:0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf": "2026-12-23",
+  "as:elevenlabs:0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf": "2026-12-29",
   "as:elevenlabs:0ceda3d9-d02f-4daa-b9e6-c8d1ca1404bc": "2026-12-29",
   "as:elevenlabs:15eb4b53-fdd8-49e6-8c7c-0951f6e40b99": "2026-12-18",
   "as:elevenlabs:1713bfd7-a63b-4dd4-b6e7-b0b8b8560a4a": "2026-12-29",
@@ -687,7 +687,7 @@
   "as:elevenlabs:78fdf018-aa20-456b-8cc1-66eb7d4fed67": "2026-12-19",
   "as:elevenlabs:7a27a4f4-e32f-4ff2-a6b0-a01a5e187db0": "2026-12-29",
   "as:elevenlabs:7d01b1ec-511d-40bf-a6ed-88b212932edb": "2026-12-29",
-  "as:elevenlabs:8087977b-f97b-489e-b144-c9444e3d04ad": "2026-12-23",
+  "as:elevenlabs:8087977b-f97b-489e-b144-c9444e3d04ad": "2026-12-29",
   "as:elevenlabs:84447286-6ea6-4c13-a7f2-4857baf11b48": "2026-12-22",
   "as:elevenlabs:84a75f68-c964-4ad7-994d-a44506e333b2": "2026-12-29",
   "as:elevenlabs:8a573932-b1fb-4df7-9023-e13a6cecbbbb": "2026-12-29",
@@ -9368,7 +9368,7 @@
   "gh:samsara:8456509": "2026-12-29",
   "gh:samsara:8458559": "2026-12-23",
   "gh:samsara:8464987": "2026-12-29",
-  "gh:samsara:8472715": "2026-12-28",
+  "gh:samsara:8472715": "2026-12-29",
   "gh:samsara:8474444": "2026-12-29",
   "gh:samsara:8476334": "2026-12-29",
   "gh:samsara:8478587": "2026-12-29",
@@ -14452,6 +14452,12 @@
   "wd:transunion/transunion:Senior-Consultant--FinOps-Strategy--Governance---Value-Realization_19042427": "2026-12-28",
   "wd:transunion/transunion:Senior-Customer-Support-Lead_19041206": "2026-12-28",
   "wd:transunion/transunion:Sr-Manager---DSA--IT-_19043535-1": "2026-12-28",
+  "wd:uniphore/Uniphore:Director--Security-Engineering--Application---Cloud-Security-_JR101213": "2026-12-29",
+  "wd:uniphore/Uniphore:Principal-Security-Engineer-V--Incident-Response---Operations_JR100694": "2026-12-29",
+  "wd:uniphore/Uniphore:Senior-IT-Infrastructure-Lead_JR101224": "2026-12-29",
+  "wd:uniphore/Uniphore:Senior-Security-Engineer--Identity---Machine-Access_JR101110": "2026-12-29",
+  "wd:uniphore/Uniphore:Senior-Staff-Software-Engineer--SDET-_JR101144-1": "2026-12-29",
+  "wd:uniphore/Uniphore:VP--Product-Engineering_JR101126": "2026-12-29",
   "wd:visa/Visa:Accountant_REF088429W": "2026-12-25",
   "wd:visa/Visa:Analyst--Workday-Time-tracking-and-Payroll_REF091125W": "2026-12-25",
   "wd:visa/Visa:Associate-Accountant_REF091460W": "2026-12-24",
@@ -15336,7 +15342,7 @@
   "wd:https://accenture.wd103.myworkdayjobs.com/AccentureCareers": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-28T11:11:54.928848+00:00"
+   "last_try": "2026-12-29T16:59:38.358115+00:00"
   },
   "wd:https://adobe.wd5.myworkdayjobs.com/external_experienced": {
    "fails": 0,
@@ -15366,7 +15372,7 @@
    "last_try": "2026-12-29T01:47:16.276823+00:00"
   },
   "wd:https://equifax.wd5.myworkdayjobs.com/External": {
-   "last_try": "2026-12-28T11:11:15.740049+00:00"
+   "last_try": "2026-12-29T16:59:12.714476+00:00"
   },
   "wd:https://fmr.wd1.myworkdayjobs.com/fidelitycareers": {
    "fails": 0,
@@ -15376,12 +15382,12 @@
   "wd:https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-28T11:12:19.051518+00:00"
+   "last_try": "2026-12-29T17:00:11.349163+00:00"
   },
   "wd:https://intel.wd1.myworkdayjobs.com/External": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-28T11:12:43.184118+00:00"
+   "last_try": "2026-12-29T17:00:35.467456+00:00"
   },
   "wd:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
    "fails": 0,
@@ -15435,12 +15441,14 @@
    "last_try": "2026-12-29T08:54:56.095457+00:00"
   },
   "wd:https://uniphore.wd503.myworkdayjobs.com/Uniphore": {
-   "last_try": "2026-12-28T11:10:51.636546+00:00"
+   "fails": 0,
+   "initialized": true,
+   "last_try": "2026-12-29T16:58:48.611387+00:00"
   },
   "wd:https://visa.wd5.myworkdayjobs.com/Visa": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-28T17:59:37.414271+00:00"
+   "last_try": "2026-12-29T17:01:24.487847+00:00"
   },
   "wd:https://walmart.wd504.myworkdayjobs.com/WalmartExternal": {
    "fails": 0,
