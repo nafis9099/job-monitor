@@ -5654,7 +5654,7 @@
   "gh:coupang:8455793": "2026-12-21",
   "gh:coupang:8455797": "2026-12-29",
   "gh:coupang:8455803": "2026-12-29",
-  "gh:coupang:8455811": "2026-12-28",
+  "gh:coupang:8455811": "2026-12-29",
   "gh:coupang:8455818": "2026-12-29",
   "gh:coupang:8455828": "2026-12-29",
   "gh:coupang:8455844": "2026-12-29",
@@ -10928,6 +10928,7 @@
   "hs:563774612548270": "2026-12-29",
   "hs:563774612561894": "2026-12-29",
   "hs:563774612562737": "2026-12-29",
+  "hs:563774612577827": "2026-12-29",
   "hs:563774612583227": "2026-12-29",
   "hs:563774612583957": "2026-12-29",
   "hs:563774612587314": "2026-12-29",
@@ -11795,7 +11796,7 @@
   "sc:65841": "2026-12-29",
   "sc:66028": "2026-12-29",
   "sc:66129": "2026-12-29",
-  "sc:66188": "2026-12-28",
+  "sc:66188": "2026-12-29",
   "sc:66509": "2026-12-29",
   "sc:66647": "2026-12-29",
   "sc:66675": "2026-12-29",
@@ -11845,7 +11846,7 @@
   "sc:68028": "2026-12-29",
   "sc:68066": "2026-12-29",
   "sc:68067": "2026-12-29",
-  "sc:68078": "2026-12-28",
+  "sc:68078": "2026-12-29",
   "sc:68081": "2026-12-29",
   "sc:68083": "2026-12-29",
   "sc:68153": "2026-12-29",
@@ -11863,13 +11864,14 @@
   "sc:68216": "2026-12-29",
   "sc:68220": "2026-12-29",
   "sc:68222": "2026-12-29",
-  "sc:68230": "2026-12-28",
+  "sc:68230": "2026-12-29",
   "sc:68254": "2026-12-29",
   "sc:68258": "2026-12-29",
   "sc:68287": "2026-12-29",
   "sc:68292": "2026-12-29",
   "sc:68389": "2026-12-29",
   "sc:68431": "2026-12-29",
+  "sc:68489": "2026-12-29",
   "sc:68541": "2026-12-29",
   "sc:68542": "2026-12-29",
   "sc:68543": "2026-12-29",
@@ -13999,24 +14001,24 @@
   "wd:paypal/jobs:Staff-Software-Engineer--Back-End_R0138962": "2026-12-28",
   "wd:paypal/jobs:Staff-Software-Engineer_R0139038": "2026-12-28",
   "wd:paypal/jobs:Staff-Software-Engineer_R0139139-1": "2026-12-28",
-  "wd:postman/careers:Billing-Support-Specialist_JR1000140": "2026-12-28",
-  "wd:postman/careers:Customer-Success-Engineer_JR1000152-1": "2026-12-28",
-  "wd:postman/careers:Engineering-Manager_JR1000070": "2026-12-28",
-  "wd:postman/careers:Engineering-Manager_JR1000082": "2026-12-28",
-  "wd:postman/careers:Engineering-Manager_JR1000118": "2026-12-28",
-  "wd:postman/careers:Head-of-Engineering--Infrastructure---SRE_JR1000044": "2026-12-28",
-  "wd:postman/careers:Order-Management-Senior-Specialist_JR1000117": "2026-12-28",
-  "wd:postman/careers:Senior-Deal-Operations-Analyst_JR1000137": "2026-12-28",
-  "wd:postman/careers:Senior-Engineer---AI_JR1000054": "2026-12-28",
-  "wd:postman/careers:Senior-Engineer--API-Access-and-Sharing-Platform_JR1000103": "2026-12-28",
-  "wd:postman/careers:Senior-Engineer--IAM_JR1000041": "2026-12-28",
-  "wd:postman/careers:Senior-Engineer--Search_JR1000017": "2026-12-28",
-  "wd:postman/careers:Senior-Product-Manager_JR1000177": "2026-12-28",
-  "wd:postman/careers:Software-Engineer_JR1000159": "2026-12-28",
-  "wd:postman/careers:Solutions-Architect_JR1000160-1": "2026-12-28",
-  "wd:postman/careers:Staff-Engineer---Fabric-Gateway_JR1000146": "2026-12-28",
-  "wd:postman/careers:Staff-Engineer---Observability-Platform_JR1000032": "2026-12-28",
-  "wd:postman/careers:Staff-Engineer_JR1000195": "2026-12-28",
+  "wd:postman/careers:Billing-Support-Specialist_JR1000140": "2026-12-29",
+  "wd:postman/careers:Customer-Success-Engineer_JR1000152-1": "2026-12-29",
+  "wd:postman/careers:Engineering-Manager_JR1000070": "2026-12-29",
+  "wd:postman/careers:Engineering-Manager_JR1000082": "2026-12-29",
+  "wd:postman/careers:Engineering-Manager_JR1000118": "2026-12-29",
+  "wd:postman/careers:Head-of-Engineering--Infrastructure---SRE_JR1000044": "2026-12-29",
+  "wd:postman/careers:Order-Management-Senior-Specialist_JR1000117": "2026-12-29",
+  "wd:postman/careers:Senior-Deal-Operations-Analyst_JR1000137": "2026-12-29",
+  "wd:postman/careers:Senior-Engineer---AI_JR1000054": "2026-12-29",
+  "wd:postman/careers:Senior-Engineer--API-Access-and-Sharing-Platform_JR1000103": "2026-12-29",
+  "wd:postman/careers:Senior-Engineer--IAM_JR1000041": "2026-12-29",
+  "wd:postman/careers:Senior-Engineer--Search_JR1000017": "2026-12-29",
+  "wd:postman/careers:Senior-Product-Manager_JR1000177": "2026-12-29",
+  "wd:postman/careers:Software-Engineer_JR1000159": "2026-12-29",
+  "wd:postman/careers:Solutions-Architect_JR1000160-1": "2026-12-29",
+  "wd:postman/careers:Staff-Engineer---Fabric-Gateway_JR1000146": "2026-12-29",
+  "wd:postman/careers:Staff-Engineer---Observability-Platform_JR1000032": "2026-12-29",
+  "wd:postman/careers:Staff-Engineer_JR1000195": "2026-12-29",
   "wd:salesforce/External_Career_Site:AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191": "2026-12-28",
   "wd:salesforce/External_Career_Site:Account-Executive---Public-Sector_JR368339": "2026-12-28",
   "wd:salesforce/External_Career_Site:Account-Executive_JR350379": "2026-12-28",
@@ -14223,6 +14225,21 @@
   "wd:salesforce/External_Career_Site:Training-Strategy-Senior-Manager_JR363903": "2026-12-16",
   "wd:salesforce/External_Career_Site:Training-and-Communications-Manager--Global-Ethics---Integrity_JR367124": "2026-12-17",
   "wd:salesforce/External_Career_Site:VP--AMERS-Sales-Hub-Leader_JR372486": "2026-12-28",
+  "wd:sprinklr/careers:Deal-Operations-Analyst--Americas_113698-JOB": "2026-12-29",
+  "wd:sprinklr/careers:Internal-Communications-Manager_113430-JOB": "2026-12-29",
+  "wd:sprinklr/careers:Lead-Platinum-Support-Account-Manager_113492-JOB": "2026-12-29",
+  "wd:sprinklr/careers:Lead-Platinum-Support-Account-Manager_113632-JOB": "2026-12-29",
+  "wd:sprinklr/careers:Legal-Counsel---Procurement--Contract-_113684-JOB": "2026-12-29",
+  "wd:sprinklr/careers:Manager--Security-Business-Analysis_113631-JOB": "2026-12-29",
+  "wd:sprinklr/careers:Principal-ML-Engineer_113674-JOB": "2026-12-29",
+  "wd:sprinklr/careers:Senior-Helpdesk-Analyst_112834-JOB-1": "2026-12-29",
+  "wd:sprinklr/careers:Senior-Product-Security-Engineer_113444-JOB": "2026-12-29",
+  "wd:sprinklr/careers:Senior-Revenue-Accountant_113638-JOB": "2026-12-29",
+  "wd:sprinklr/careers:Sr-Implementation-Consultant---CCAAS--AMER-shift-_113089-JOB": "2026-12-29",
+  "wd:sprinklr/careers:Sr-Implementation-Consultant_111806-JOB-1": "2026-12-29",
+  "wd:sprinklr/careers:Sr-Managed-Services-Consultant--AMER-shift-_113091-JOB": "2026-12-29",
+  "wd:sprinklr/careers:Sr-Talent-Acquisition-Partner---Campus_113703-JOB": "2026-12-29",
+  "wd:sprinklr/careers:Support-Platform-Administrator_113324-JOB": "2026-12-29",
   "wd:target/targetcareers:Analyst---Marketplace-Partner-Experience_R0000480707-1": "2026-12-28",
   "wd:target/targetcareers:Apprentice---Retail-Ops_R0000483035": "2026-12-28",
   "wd:target/targetcareers:Apprentice---Technology_R0000483032-1": "2026-12-28",
@@ -15335,7 +15352,7 @@
    "last_try": "2026-12-29T07:00:28.176355+00:00"
   },
   "wd:https://browserstack.wd3.myworkdayjobs.com/External": {
-   "last_try": "2026-12-28T11:10:27.523635+00:00"
+   "last_try": "2026-12-29T08:55:21.659857+00:00"
   },
   "wd:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers": {
    "fails": 0,
@@ -15389,10 +15406,10 @@
   "wd:https://postman.wd108.myworkdayjobs.com/careers": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-28T10:50:16.114079+00:00"
+   "last_try": "2026-12-29T08:53:55.058411+00:00"
   },
   "wd:https://remitly.wd5.myworkdayjobs.com/Remitly_Careers": {
-   "last_try": "2026-12-28T10:50:11.805454+00:00"
+   "last_try": "2026-12-29T08:53:50.727089+00:00"
   },
   "wd:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
    "fails": 0,
@@ -15400,7 +15417,9 @@
    "last_try": "2026-12-28T18:01:01.369792+00:00"
   },
   "wd:https://sprinklr.wd1.myworkdayjobs.com/careers": {
-   "last_try": "2026-12-28T10:50:40.242092+00:00"
+   "fails": 0,
+   "initialized": true,
+   "last_try": "2026-12-29T08:54:07.788056+00:00"
   },
   "wd:https://statestreet.wd1.myworkdayjobs.com/Global": {
    "last_try": "2026-12-29T07:01:16.487912+00:00"
@@ -15413,7 +15432,7 @@
   "wd:https://transunion.wd5.myworkdayjobs.com/transunion": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-28T10:51:16.956407+00:00"
+   "last_try": "2026-12-29T08:54:56.095457+00:00"
   },
   "wd:https://uniphore.wd503.myworkdayjobs.com/Uniphore": {
    "last_try": "2026-12-28T11:10:51.636546+00:00"
@@ -15437,7 +15456,7 @@
    "last_try": "2026-12-28T18:01:49.689935+00:00"
   },
   "wd:https://zendesk.wd1.myworkdayjobs.com/zendesk": {
-   "last_try": "2026-12-28T10:51:04.386170+00:00"
+   "last_try": "2026-12-29T08:54:31.938601+00:00"
   }
  }
 }
