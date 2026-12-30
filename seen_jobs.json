@@ -11829,7 +11829,7 @@
   "sc:67626": "2026-12-30",
   "sc:67699": "2026-12-30",
   "sc:67776": "2026-12-30",
-  "sc:67777": "2026-12-29",
+  "sc:67777": "2026-12-30",
   "sc:67778": "2026-12-30",
   "sc:67829": "2026-12-30",
   "sc:67876": "2026-12-30",
@@ -11877,7 +11877,7 @@
   "sc:68541": "2026-12-30",
   "sc:68542": "2026-12-30",
   "sc:68543": "2026-12-30",
-  "sc:68545": "2026-12-29",
+  "sc:68545": "2026-12-30",
   "sc:68568": "2026-12-30",
   "sc:68584": "2026-12-30",
   "sc:68630": "2026-12-30",
@@ -15544,7 +15544,7 @@
   "wd:https://accenture.wd103.myworkdayjobs.com/AccentureCareers": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-29T16:59:38.358115+00:00"
+   "last_try": "2026-12-30T23:54:19.983153+00:00"
   },
   "wd:https://adobe.wd5.myworkdayjobs.com/external_experienced": {
    "fails": 0,
@@ -15574,7 +15574,7 @@
    "last_try": "2026-12-30T03:06:58.432060+00:00"
   },
   "wd:https://equifax.wd5.myworkdayjobs.com/External": {
-   "last_try": "2026-12-29T16:59:12.714476+00:00"
+   "last_try": "2026-12-30T23:53:54.130657+00:00"
   },
   "wd:https://fmr.wd1.myworkdayjobs.com/fidelitycareers": {
    "fails": 0,
@@ -15584,12 +15584,12 @@
   "wd:https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-29T17:00:11.349163+00:00"
+   "last_try": "2026-12-30T23:54:44.378594+00:00"
   },
   "wd:https://intel.wd1.myworkdayjobs.com/External": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-29T17:00:35.467456+00:00"
+   "last_try": "2026-12-30T23:55:08.774446+00:00"
   },
   "wd:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
    "fails": 0,
@@ -15599,7 +15599,7 @@
   "wd:https://ms.wd5.myworkdayjobs.com/External": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-29T22:40:54.044113+00:00"
+   "last_try": "2026-12-30T23:55:57.403291+00:00"
   },
   "wd:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
    "fails": 0,
@@ -15654,7 +15654,7 @@
   "wd:https://visa.wd5.myworkdayjobs.com/Visa": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2026-12-29T17:01:24.487847+00:00"
+   "last_try": "2026-12-30T23:55:33.170870+00:00"
   },
   "wd:https://walmart.wd504.myworkdayjobs.com/WalmartExternal": {
    "fails": 0,
