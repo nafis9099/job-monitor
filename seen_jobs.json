@@ -11835,15 +11835,15 @@
   "sc:67622": "2026-12-30",
   "sc:67626": "2027-01-02",
   "sc:67699": "2027-01-02",
-  "sc:67776": "2027-01-01",
-  "sc:67777": "2027-01-01",
+  "sc:67776": "2027-01-02",
+  "sc:67777": "2027-01-02",
   "sc:67778": "2027-01-02",
   "sc:67829": "2027-01-01",
   "sc:67876": "2026-12-31",
   "sc:67879": "2027-01-01",
   "sc:67881": "2027-01-02",
   "sc:67882": "2027-01-02",
-  "sc:67884": "2027-01-01",
+  "sc:67884": "2027-01-02",
   "sc:67889": "2027-01-02",
   "sc:67897": "2027-01-02",
   "sc:67924": "2026-12-31",
@@ -11884,7 +11884,7 @@
   "sc:68541": "2027-01-02",
   "sc:68542": "2027-01-02",
   "sc:68543": "2027-01-02",
-  "sc:68545": "2027-01-01",
+  "sc:68545": "2027-01-02",
   "sc:68568": "2027-01-02",
   "sc:68584": "2027-01-02",
   "sc:68630": "2027-01-02",
@@ -14682,12 +14682,12 @@
   "wd:transunion/transunion:Senior-Consultant--FinOps-Strategy--Governance---Value-Realization_19042427": "2027-01-01",
   "wd:transunion/transunion:Senior-Customer-Support-Lead_19041206": "2027-01-01",
   "wd:transunion/transunion:Sr-Manager---DSA--IT-_19043535-1": "2026-12-28",
-  "wd:uniphore/Uniphore:Director--Security-Engineering--Application---Cloud-Security-_JR101213": "2027-01-01",
-  "wd:uniphore/Uniphore:Principal-Security-Engineer-V--Incident-Response---Operations_JR100694": "2027-01-01",
-  "wd:uniphore/Uniphore:Senior-IT-Infrastructure-Lead_JR101224": "2027-01-01",
-  "wd:uniphore/Uniphore:Senior-Security-Engineer--Identity---Machine-Access_JR101110": "2027-01-01",
-  "wd:uniphore/Uniphore:Senior-Staff-Software-Engineer--SDET-_JR101144-1": "2027-01-01",
-  "wd:uniphore/Uniphore:VP--Product-Engineering_JR101126": "2027-01-01",
+  "wd:uniphore/Uniphore:Director--Security-Engineering--Application---Cloud-Security-_JR101213": "2027-01-02",
+  "wd:uniphore/Uniphore:Principal-Security-Engineer-V--Incident-Response---Operations_JR100694": "2027-01-02",
+  "wd:uniphore/Uniphore:Senior-IT-Infrastructure-Lead_JR101224": "2027-01-02",
+  "wd:uniphore/Uniphore:Senior-Security-Engineer--Identity---Machine-Access_JR101110": "2027-01-02",
+  "wd:uniphore/Uniphore:Senior-Staff-Software-Engineer--SDET-_JR101144-1": "2027-01-02",
+  "wd:uniphore/Uniphore:VP--Product-Engineering_JR101126": "2027-01-02",
   "wd:visa/Visa:Accountant_REF088429W": "2026-12-25",
   "wd:visa/Visa:Analyst--Workday-Time-tracking-and-Payroll_REF091125W": "2026-12-25",
   "wd:visa/Visa:Associate-Accountant_REF091460W": "2026-12-24",
@@ -15590,7 +15590,7 @@
   "wd:https://accenture.wd103.myworkdayjobs.com/AccentureCareers": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2027-01-01T08:57:56.562257+00:00"
+   "last_try": "2027-01-02T10:08:53.128127+00:00"
   },
   "wd:https://adobe.wd5.myworkdayjobs.com/external_experienced": {
    "fails": 0,
@@ -15606,7 +15606,7 @@
    "last_try": "2027-01-01T22:52:19.162015+00:00"
   },
   "wd:https://browserstack.wd3.myworkdayjobs.com/External": {
-   "last_try": "2027-01-01T01:44:33.739620+00:00"
+   "last_try": "2027-01-02T10:07:58.935818+00:00"
   },
   "wd:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers": {
    "fails": 0,
@@ -15622,7 +15622,7 @@
   "wd:https://equifax.wd5.myworkdayjobs.com/External": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2027-01-01T01:44:55.962513+00:00"
+   "last_try": "2027-01-02T10:08:27.454077+00:00"
   },
   "wd:https://fmr.wd1.myworkdayjobs.com/fidelitycareers": {
    "fails": 0,
@@ -15692,12 +15692,12 @@
   "wd:https://transunion.wd5.myworkdayjobs.com/transunion": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2027-01-01T01:44:08.465231+00:00"
+   "last_try": "2027-01-02T10:07:33.275861+00:00"
   },
   "wd:https://uniphore.wd503.myworkdayjobs.com/Uniphore": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2027-01-01T01:44:46.178084+00:00"
+   "last_try": "2027-01-02T10:08:03.263919+00:00"
   },
   "wd:https://visa.wd5.myworkdayjobs.com/Visa": {
    "fails": 0,
@@ -15720,7 +15720,7 @@
   "wd:https://zendesk.wd1.myworkdayjobs.com/zendesk": {
    "fails": 0,
    "initialized": true,
-   "last_try": "2027-01-01T01:44:03.815796+00:00"
+   "last_try": "2027-01-02T10:07:09.035013+00:00"
   }
  }
 }
